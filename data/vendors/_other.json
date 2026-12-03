@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T08:46:13+00:00",
+  "generated_at": "2026-12-03T11:17:40+00:00",
   "vendor": "_other",
-  "count": 3435,
+  "count": 3451,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -16526,7 +16526,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.46828,
+      "probability_score": 0.46,
       "kev": {
         "cveID": "CVE-2023-49105",
         "vendorProject": "ownCloud",
@@ -21543,7 +21543,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.41409,
+      "probability_score": 0.52468,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -22128,7 +22128,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.02612,
+      "probability_score": 0.02657,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -22169,7 +22169,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.04768,
+      "probability_score": 0.04951,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -32718,7 +32718,7 @@
         "vendor:hp inc."
       ],
       "active_threat": false,
-      "probability_score": 0.01015,
+      "probability_score": 0.0104,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -33364,7 +33364,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.88111,
+      "probability_score": 0.88121,
       "kev": {
         "cveID": "CVE-2022-27593",
         "vendorProject": "QNAP",
@@ -38748,7 +38748,7 @@
         "vendor:github.com/ipld/go-codec-dagpb"
       ],
       "active_threat": false,
-      "probability_score": 0.00771,
+      "probability_score": 0.00786,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -39991,7 +39991,7 @@
         "vendor:git-for-windows"
       ],
       "active_threat": false,
-      "probability_score": 0.00322,
+      "probability_score": 0.00329,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -42458,7 +42458,7 @@
         "vendor:php group"
       ],
       "active_threat": false,
-      "probability_score": 0.44302,
+      "probability_score": 0.51133,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -47195,7 +47195,7 @@
         "vendor:github.com/peterzen/goresolver"
       ],
       "active_threat": false,
-      "probability_score": 0.00258,
+      "probability_score": 0.00268,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -53934,6 +53934,46 @@
         ],
         "cpe_count": 0,
         "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2022-50996",
+      "description": "WWW::Form::UrlEncoded::XS versions before 0.28 for Perl write past the end of the Perl argument stack when parse_urlencoded returns many pairs.\n\nparse_urlencoded returns its result as a list, pushing each decoded key and value onto the argument stack without first extending the stack to fit them. parse_urlencoded_arrayref returns an array reference and is not affected.\n\nA remote client that sends a query string or request body with many pairs to an application parsing it with parse_urlencoded can corrupt memory and crash the process.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.28",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00373,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -63152,6 +63192,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-122093",
+      "description": "Strong::Random versions through 0.96 for Perl allow every later rand output to be predicted from three earlier ones.\n\nThe generator keeps its state in a single number. Each call multiplies the state by a factor derived from it, and the returned digits encode that factor, so three consecutive outputs determine the state however the generator was seeded. Outputs are also biased: the first digit after the decimal point is never zero, so rand(256) never returns 1 to 24.\n\nAn attacker who sees three consecutive outputs can predict the tokens, passwords or key bytes that the same object later issues to other users.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "0.96",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00548,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-327"
+        ],
+        "cpe_count": 0,
+        "reference_count": 10
+      }
+    },
+    {
       "cve_id": "CVE-2026-123655",
       "description": "A flaw was found in Moodle. Insufficient access control checks on H5P content files allow unauthenticated remote attackers to view restricted materials, including content stored in the system context and files belonging to hidden or unavailable course modules. This issue results in unauthorized information disclosure of protected content.",
       "cvss_score": 7.5,
@@ -64111,6 +64191,86 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136795",
+      "description": "Crypt::JWT versions before 0.037_1 for Perl allow memory exhaustion via unbounded inflation of zip DEF payloads.\n\nWhen a token header sets \"zip\" to \"DEF\", decode_jwt inflates the payload with no limit on the output size. A signed token is inflated after its signature verifies. An encrypted token is inflated after decryption, and with RSA-OAEP or ECDH-ES key management anyone who holds the recipient's public key can produce a token that decrypts.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.037_1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00299,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-409"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136796",
+      "description": "Crypt::JWT versions before 0.037_1 for Perl allow CPU exhaustion via an unbounded PBES2 iteration count.\n\nFor a token using a PBES2 key management algorithm, decode_jwt passes the p2c header parameter to PBKDF2 as the iteration count without a range check, and derives the key before any integrity check. Unless accepted_alg rules it out, a token can select PBES2 whenever decode_jwt is given a symmetric key.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.037_1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00299,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-606"
         ],
         "cpe_count": 0,
         "reference_count": 3
@@ -67008,6 +67168,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-8748",
+      "description": "Crypt::JWT versions before 0.037_1 for Perl compare HMAC signatures and JWE authentication tags in non-constant time.\n\ndecode_jwt compares HS256, HS384 and HS512 signatures, and the authentication tag of A128CBC-HS256, A192CBC-HS384 and A256CBC-HS512 encrypted tokens, against the computed value with Perl's eq operator. Its run time depends on the number of matching leading bytes.\n\nAn attacker who can submit many candidate tokens and measure the timing precisely enough may recover the expected signature or tag byte by byte and forge a token that verifies.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.037_1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00341,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-208"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-92288",
       "description": "Lemonldap::NG::Portal versions from 2.20.0 before 2.21.6, from 2.22.0 before 2.23.4 for Perl allow unauthenticated OAuth2 token introspection because checkEndPointAuthenticationCredentials does not verify the client secret of a public Relying Party.\n\ncheckEndPointAuthenticationCredentials() skips the secret comparison for a Relying Party marked public and still returns the authentication method deduced from the request, client_secret_basic or client_secret_post. introspection() rejects a caller only when that method is missing or none, so a request carrying a public client_id and an arbitrary or empty secret passes the endpoint's authentication check.\n\nAn attacker who holds an access token and knows the client_id of any public Relying Party can confirm the token is active and read its metadata, including scope, audience, expiry and the sub claim. The sub claim is computed with the calling Relying Party's user identifier attribute, so an attacker can translate a user identifier from one Relying Party to another, defeating per-client and pseudonymous identifiers.",
       "cvss_score": 9.1,
@@ -68954,7 +69154,7 @@
         "vendor:phpgurukul"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -68995,7 +69195,7 @@
         "vendor:phpgurukul"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -69036,7 +69236,7 @@
         "vendor:phpgurukul"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -69077,7 +69277,7 @@
         "vendor:phpgurukul"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -69118,7 +69318,7 @@
         "vendor:phpgurukul"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -70630,7 +70830,18 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00398,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-16011",
@@ -70687,7 +70898,18 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00377,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-201"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-16012",
@@ -70732,7 +70954,18 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0036,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-602"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18377",
@@ -70777,7 +71010,18 @@
         "vendor:abb"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00609,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2023-0870",
@@ -72848,6 +73092,116 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137601",
+      "description": "Improper authentication in the external identity provider (Microsoft Entra ID) sign-in flow in Devolutions Server 2026.3.15.0 and earlier allows an authenticated low-privileged user to access another user's account via a client-controlled user name that is not bound to the provider-validated identity.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "devolutions",
+          "product": "server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026.3.16",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "devolutions",
+          "product": "server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026.2.26",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:server",
+        "vendor:devolutions"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138114",
+      "description": "Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an unauthenticated attacker to log in as a domain user via an invalid password.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "devolutions",
+          "product": "server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026.3.16",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "devolutions",
+          "product": "server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026.2.26",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:server",
+        "vendor:devolutions"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -75285,7 +75639,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.84289,
+      "probability_score": 0.85283,
       "kev": {
         "cveID": "CVE-2026-81578",
         "vendorProject": "PaperCut",
@@ -75348,7 +75702,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.60891,
+      "probability_score": 0.63047,
       "kev": {
         "cveID": "CVE-2026-82078",
         "vendorProject": "PaperCut",
@@ -81053,7 +81407,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01752,
+      "probability_score": 0.01822,
       "kev": {
         "cveID": "CVE-2026-103406",
         "vendorProject": "Hewlett Packard Enterprise (HPE)",
@@ -95785,7 +96139,7 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.00312,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -95828,7 +96182,7 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.01159,
+      "probability_score": 0.01169,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -95872,7 +96226,7 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.01132,
+      "probability_score": 0.01141,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -95916,7 +96270,7 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.01132,
+      "probability_score": 0.01141,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -95960,7 +96314,7 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.01072,
+      "probability_score": 0.01081,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -99761,7 +100115,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.931,
+      "probability_score": 0.93852,
       "kev": {
         "cveID": "CVE-2026-1731",
         "vendorProject": "BeyondTrust",
@@ -109096,7 +109450,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.05981,
+      "probability_score": 0.06452,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
@@ -109116,7 +109470,7 @@
         "cwe_ids": [
           "CWE-338"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 4
       }
     },
@@ -109341,7 +109695,7 @@
         "vendor:redisbloom"
       ],
       "active_threat": false,
-      "probability_score": 0.01361,
+      "probability_score": 0.01414,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -109631,7 +109985,7 @@
         "vendor:zoom communications, inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00606,
+      "probability_score": 0.00602,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -113860,7 +114214,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00302,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -113913,7 +114267,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00425,
+      "probability_score": 0.00404,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -113966,7 +114320,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00317,
+      "probability_score": 0.00329,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -114855,12 +115209,12 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.2124,
+      "probability_score": 0.22743,
       "kev": {
         "cveID": "CVE-2026-120705",
         "vendorProject": "OSGeo",
@@ -114912,7 +115266,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -118284,6 +118638,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-142202",
+      "description": "PHPOffice PHPWord through 1.4.0 contains a path traversal vulnerability in Element\\Image::getImageString() and Writer\\AbstractWriter::addFileToPackage() that allows attackers to read and delete arbitrary files via crafted zip entry names. Attackers can submit a docx whose image relationship targets and zip entries contain ../ sequences, exposing server files in converted output and unlinking files writable by the web server.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "phpoffice",
+          "product": "phpword",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "1.4.0",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:phpword",
+        "vendor:phpoffice"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-34084",
       "description": "PhpSpreadsheet is a library for reading and writing spreadsheet files. In versions 1.30.2 and earlier, 2.0.0 through 2.1.14, 2.2.0 through 2.4.3, 3.3.0 through 3.10.3, and 4.0.0 through 5.5.0, when the filename argument to IOFactory::load() is user-controlled, an attacker can supply a PHP stream wrapper path (such as phar://, ftp://, or ssh2.sftp://) that passes the is_file() check in File::assertFile(). The phar:// wrapper triggers deserialization of the PHAR metadata, which can lead to remote code execution if a suitable gadget chain is available in the application. The ftp:// and ssh2.sftp:// wrappers can be used for server-side request forgery. This issue has been fixed in versions 1.30.3, 2.1.15, 2.4.4, 3.10.4, and 5.6.0.",
       "cvss_score": 9.2,
@@ -118327,7 +118724,7 @@
         "vendor:phpoffice"
       ],
       "active_threat": false,
-      "probability_score": 0.00712,
+      "probability_score": 0.00739,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -119953,7 +120350,7 @@
         "vendor:wordpress foundation"
       ],
       "active_threat": true,
-      "probability_score": 0.08054,
+      "probability_score": 0.57072,
       "kev": {
         "cveID": "CVE-2026-119977",
         "vendorProject": "WordPress",
@@ -120287,7 +120684,7 @@
         "vendor:redistimeseries"
       ],
       "active_threat": false,
-      "probability_score": 0.0128,
+      "probability_score": 0.0133,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -121878,6 +122275,96 @@
       }
     },
     {
+      "cve_id": "CVE-2026-142610",
+      "description": "Laravel is a web application framework. Prior to 12.74.0 and 13.44.1, The multiple_of validation rule, and the gt, gte, lt and lte rules when they compare against another numeric field, expand numeric input using arbitrary-precision arithmetic without bounding its exponent. A request containing a very small or very large exponent value, such as one in scientific notation, can cause excessive memory and CPU use and may exhaust PHP's memory limit. Applications are affected when these rules are applied to an unbounded numeric field, with no preceding bounding rule such as min, max or between combined with bail. Comparisons against literal numbers, and the min, max, between and size rules, are not affected. This issue is fixed in versions 12.74.0 and 13.44.1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "laravel",
+          "product": "framework",
+          "versions": [
+            {
+              "version": "< 12.74.0",
+              "status": "affected"
+            },
+            {
+              "version": ">= 13.0.0, < 13.44.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:framework",
+        "vendor:laravel"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142612",
+      "description": "Laravel is a web application framework. Prior to 13.38.0 and 12.74.0, A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline. This issue is fixed in versions 13.38.0 and 12.74.0.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "laravel",
+          "product": "framework",
+          "versions": [
+            {
+              "version": ">= 13.0.0, < 13.38.0",
+              "status": "affected"
+            },
+            {
+              "version": "< 12.74.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:framework",
+        "vendor:laravel"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
+    },
+    {
       "cve_id": "CVE-2026-48019",
       "description": "Laravel is a web application framework. Prior to versions 12.60.0 and 13.10.0, a CRLF injection vulnerability in Laravel's email validation, in combination with how Symfony Mailer and Symfony Mime handle certain character sequences, may allow an unauthenticated attacker to interfere with outbound email processing in applications that send mail to user-supplied addresses. This issue has been patched in versions 12.60.0 and 13.10.0.",
       "cvss_score": 8.9,
@@ -122306,6 +122793,73 @@
         ],
         "cpe_count": 0,
         "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142239",
+      "description": "SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, and 7.0.0-rc6 contains a signature verification bypass in HTTPRedirect::receive(), which checks signatures against a public test key. Remote unauthenticated attackers can sign SAMLRequest or SAMLResponse query strings with the publicly distributed private key to forge LogoutRequests or AuthnRequests attributed to trusted peers.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "simplesamlphp",
+          "product": "saml2",
+          "versions": [
+            {
+              "version": "5.0.0",
+              "versionType": "semver",
+              "status": "affected",
+              "lessThan": "5.0.14"
+            },
+            {
+              "version": "6.0.0",
+              "versionType": "semver",
+              "status": "affected",
+              "lessThan": "6.1.11"
+            },
+            {
+              "version": "6.2.0",
+              "versionType": "semver",
+              "status": "affected",
+              "lessThan": "6.2.9"
+            },
+            {
+              "version": "6.3.0",
+              "versionType": "semver",
+              "status": "affected",
+              "lessThan": "6.3.5"
+            },
+            {
+              "version": "7.0.0-rc1",
+              "versionType": "semver",
+              "status": "affected",
+              "lessThan": "7.0.0-rc6"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:saml2",
+        "vendor:simplesamlphp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-321"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
       }
     },
     {
@@ -123581,6 +124135,49 @@
         ],
         "cpe_count": 1,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142196",
+      "description": "PyTorch Lightning through 2.6.6 contains an insecure deserialization vulnerability in FSDPStrategy.load_checkpoint that ignores weights_only=True when loading local single-file checkpoints. Attackers who supply a crafted checkpoint can embed a pickle payload that _LazyLoadingUnpickler resolves through unrestricted find_class, executing code as the training user.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "lightning-ai",
+          "product": "pytorch lightning",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "2.6.6",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:pytorch lightning",
+        "vendor:lightning-ai"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -136621,7 +137218,18 @@
         "vendor:autodesk"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00281,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-88913",
@@ -136653,7 +137261,18 @@
         "vendor:autodesk"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00281,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2025-10314",
@@ -140376,6 +140995,146 @@
       }
     },
     {
+      "cve_id": "CVE-2026-124827",
+      "description": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\n`django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Mohammed Fathy for reporting this issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "djangoproject",
+          "product": "django",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.1",
+              "lessThan": "6.1.4",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "6.1.4",
+              "versionType": "python"
+            },
+            {
+              "status": "affected",
+              "version": "6.0",
+              "lessThan": "6.0.11",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "6.0.11",
+              "versionType": "python"
+            },
+            {
+              "status": "affected",
+              "version": "5.2",
+              "lessThan": "5.2.20",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.2.20",
+              "versionType": "python"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:django",
+        "vendor:djangoproject"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-132092",
+      "description": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe `range` and `in` lookups are subject to SQL injection in a query involving aliases or key transforms containing percent signs.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cristian Panaro for reporting this issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "djangoproject",
+          "product": "django",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.1",
+              "lessThan": "6.1.4",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "6.1.4",
+              "versionType": "python"
+            },
+            {
+              "status": "affected",
+              "version": "6.0",
+              "lessThan": "6.0.11",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "6.0.11",
+              "versionType": "python"
+            },
+            {
+              "status": "affected",
+              "version": "5.2",
+              "lessThan": "5.2.20",
+              "versionType": "python"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.2.20",
+              "versionType": "python"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:django",
+        "vendor:djangoproject"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
+    },
+    {
       "cve_id": "CVE-2026-15307",
       "description": "An issue was discovered in Django 5.2 before 5.2.17 and 6.0 before 6.0.8.\nGeoDjango spatial lookups optimistically parse the right-hand-side value as a raster by passing it to the `django.contrib.gis.gdal.GDALRaster` constructor. Any value used in a spatial lookup against a `GeometryField` or `RasterField` reaches this constructor, including untrusted input, for example a spatial-field filter submitted through the Django admin changelist query string by a staff user with view permission. A `dict`, or a `str` holding its JSON representation, is opened in write mode regardless of the constructor's `write=False` default, allowing a file with an attacker-chosen name and contents to be written through a file-backed GDAL driver. Any other `str` is treated as a datasource, allowing an outbound network request through a GDAL virtual filesystem handler. Writing a file to a location later imported by the application can result in remote code execution.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Bence Nagy, localhost-detect, and kimchunbok_ for reporting this issue.",
       "cvss_score": 8.8,
@@ -141190,7 +141949,7 @@
         "vendor:mojoomla"
       ],
       "active_threat": false,
-      "probability_score": 0.00401,
+      "probability_score": 0.0043,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -145642,7 +146401,7 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00435,
+      "probability_score": 0.00533,
       "nvd": {
         "cvss_v3_score": 5.9,
         "cvss_v3_severity": "MEDIUM",
@@ -145652,7 +146411,7 @@
           "CWE-1321"
         ],
         "cpe_count": 0,
-        "reference_count": 5
+        "reference_count": 6
       }
     },
     {
@@ -147601,6 +148360,47 @@
       }
     },
     {
+      "cve_id": "CVE-2026-35224",
+      "description": "Joomla Extension - rsjoomla.com - Cross-site request forgery in backend tasks in RSForm!Pro extension < 3.5.0 - Multiple backend controller tasks lack anti-CSRF token checks, allowing an attacker to perform administrative actions on behalf of an authenticated backend user. As form field properties may contain PHP code evaluated by the component, this can lead to remote code execution.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rsjoomla.com",
+          "product": "rsform!pro extension for joomla",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-3.4.10"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:rsform!pro extension for joomla",
+        "vendor:rsjoomla.com"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-352"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-57827",
       "description": "Joomla Extension - rsjoomla.com - Unauthenticated file upload in RSFiles component < 1.17.12 - The Joomla extension RSFiles is vulnerable to an unauthenticated arbitrary file upload that allows uploading executable files and leads to full RCE.",
       "cvss_score": 10.0,
@@ -148546,7 +149346,7 @@
         "vendor:remix-run"
       ],
       "active_threat": false,
-      "probability_score": 0.00773,
+      "probability_score": 0.00962,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -157130,7 +157930,7 @@
         "vendor:edge-themes"
       ],
       "active_threat": false,
-      "probability_score": 0.00469,
+      "probability_score": 0.00587,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -157566,7 +158366,7 @@
         "vendor:wordpress contact form 7 database addon cfdb7 by arshid"
       ],
       "active_threat": false,
-      "probability_score": 0.00329,
+      "probability_score": 0.00332,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -158313,7 +159113,18 @@
         "vendor:fasterxml"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00967,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-789"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-104016",
@@ -158473,7 +159284,18 @@
         "vendor:fasterxml"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00967,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-789"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-104895",
@@ -159766,7 +160588,7 @@
           "CWE-346"
         ],
         "cpe_count": 0,
-        "reference_count": 3
+        "reference_count": 4
       }
     },
     {
@@ -160778,7 +161600,7 @@
         "vendor:freepbx"
       ],
       "active_threat": false,
-      "probability_score": 0.00528,
+      "probability_score": 0.00532,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -164362,7 +165184,7 @@
         "vendor:netscaler"
       ],
       "active_threat": true,
-      "probability_score": 0.33262,
+      "probability_score": 0.74238,
       "kev": {
         "cveID": "CVE-2026-19490",
         "vendorProject": "Citrix",
@@ -165459,7 +166281,7 @@
         "vendor:wireless tsukamoto co., ltd."
       ],
       "active_threat": false,
-      "probability_score": 0.00162,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -170791,7 +171613,7 @@
           "CWE-639"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -170839,7 +171661,7 @@
           "CWE-639"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -170983,7 +171805,7 @@
           "CWE-943"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -171031,7 +171853,7 @@
           "CWE-287"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -173687,6 +174509,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142294",
+      "description": "Nginx Proxy Manager before 2.17.0 contains an authentication bypass vulnerability that allows attackers with stolen tokens to evade password-change revocation through the token refresh endpoint. Attackers can call GET /api/tokens, which skips the Access.init() revocation check, to mint long-lived tokens and retain full account or administrator access.",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "nginxproxymanager",
+          "product": "nginx proxy manager",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.17.0",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx proxy manager",
+        "vendor:nginxproxymanager"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 6.8,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
       }
     },
     {
@@ -182130,7 +182995,7 @@
     },
     {
       "cve_id": "CVE-2026-110478",
-      "description": "In Teltonika Networks RUTOS devices a vulnerability exists that may allow a remote attacker to achieve root-level code execution via crafted SMS messages. This issue affects RUT: from 7.13.0 through 7.26.0; RUTX: from 7.13.0 through 7.26.0; RUTM: from 7.13.0 through 7.26.0; RUTC: from 7.13.0 through 7.26.0; ATRM: from 7.16.1 through 7.26.0; CAP: from 7.20.3 through 7.24.8; TRB: from 7.13.0 through 7.24.9; OTD: from 7.13.0 through 7.24.8; TAP: from 7.13.0 through 7.26.0; OXA: from 7.24.2 through 7.24.8; DAP: from 7.13.0 through 7.24.8.",
+      "description": "In Teltonika Networks RUTOS devices a vulnerability exists that may allow a remote attacker to achieve root-level code execution via crafted SMS messages. This issue affects RUT: from 7.13.0 through 7.26.3; RUTX: from 7.13.0 through 7.26.3; RUTM: from 7.13.0 through 7.26.3; RUTC: from 7.13.0 through 7.26.3; ATRM: from 7.16.1 through 7.26.3; CAP: from 7.20.3 through 7.24.8; TRB: from 7.13.0 through 7.24.8; OTD: from 7.13.0 through 7.24.8; OXA: from 7.24.2 through 7.24.8.",
       "cvss_score": 7.7,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -182142,7 +183007,7 @@
             {
               "status": "affected",
               "version": "7.13.0",
-              "lessThanOrEqual": "7.26.0",
+              "lessThanOrEqual": "7.26.3",
               "versionType": "semver"
             }
           ]
@@ -182154,7 +183019,7 @@
             {
               "status": "affected",
               "version": "7.13.0",
-              "lessThanOrEqual": "7.26.0",
+              "lessThanOrEqual": "7.26.3",
               "versionType": "semver"
             }
           ]
@@ -182166,7 +183031,7 @@
             {
               "status": "affected",
               "version": "7.13.0",
-              "lessThanOrEqual": "7.26.0",
+              "lessThanOrEqual": "7.26.3",
               "versionType": "semver"
             }
           ]
@@ -182178,7 +183043,7 @@
             {
               "status": "affected",
               "version": "7.13.0",
-              "lessThanOrEqual": "7.26.0",
+              "lessThanOrEqual": "7.26.3",
               "versionType": "semver"
             }
           ]
@@ -182190,7 +183055,7 @@
             {
               "status": "affected",
               "version": "7.16.1",
-              "lessThanOrEqual": "7.26.0",
+              "lessThanOrEqual": "7.26.3",
               "versionType": "semver"
             }
           ]
@@ -182214,7 +183079,7 @@
             {
               "status": "affected",
               "version": "7.13.0",
-              "lessThanOrEqual": "7.24.9",
+              "lessThanOrEqual": "7.24.8",
               "versionType": "semver"
             }
           ]
@@ -182233,35 +183098,11 @@
         },
         {
           "vendor": "teltonika networks",
-          "product": "tap",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "7.13.0",
-              "lessThanOrEqual": "7.26.0",
-              "versionType": "semver"
-            }
-          ]
-        },
-        {
-          "vendor": "teltonika networks",
           "product": "oxa",
           "versions": [
             {
               "status": "affected",
               "version": "7.24.2",
-              "lessThanOrEqual": "7.24.8",
-              "versionType": "semver"
-            }
-          ]
-        },
-        {
-          "vendor": "teltonika networks",
-          "product": "dap",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "7.13.0",
               "lessThanOrEqual": "7.24.8",
               "versionType": "semver"
             }
@@ -182278,7 +183119,18 @@
         "vendor:teltonika networks"
       ],
       "active_threat": false,
-      "probability_score": 0.00463
+      "probability_score": 0.00463,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-114224",
@@ -182438,7 +183290,18 @@
         "vendor:teltonika networks"
       ],
       "active_threat": false,
-      "probability_score": 0.01299
+      "probability_score": 0.00702,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-75826",
@@ -183372,7 +184235,18 @@
         "vendor:omnios"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.01226,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-114586",
@@ -183464,7 +184338,20 @@
         "vendor:omnios"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00268,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-195",
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-134177",
@@ -183556,7 +184443,19 @@
         "vendor:omnios"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0115,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476",
+          "CWE-908"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-136235",
@@ -183624,7 +184523,19 @@
         "vendor:omnios"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00288,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-129",
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-136236",
@@ -183692,7 +184603,18 @@
         "vendor:omnios"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00279,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-191"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-15422",
@@ -184627,7 +185549,7 @@
         "vendor:eclipse foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00761,
+      "probability_score": 0.00905,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -185103,7 +186025,17 @@
           "product": "ecto",
           "versions": [
             {
-              "lessThan": "eef014ad090d27d1a5b69c0e32a50eabd44ab3bb",
+              "changes": [
+                {
+                  "at": "d0e97d8a6e274c81c25fbf08087da8d8b9bae0ea",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "eef014ad090d27d1a5b69c0e32a50eabd44ab3bb",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "*",
               "status": "affected",
               "version": "cb2f03964dac324a9771f84f5088e395326e6de8",
               "versionType": "git"
@@ -187774,7 +188706,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01119,
+      "probability_score": 0.00857,
       "kev": {
         "cveID": "CVE-2026-125160",
         "vendorProject": "TYPO3",
@@ -187787,14 +188719,14 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-209"
         ],
-        "cpe_count": 0,
+        "cpe_count": 5,
         "reference_count": 5
       }
     },
@@ -188899,9 +189831,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:nginxpulse",
         "vendor:likaia"
@@ -189899,7 +190831,18 @@
         "vendor:joomlacontenteditor.net"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00843,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-136330",
@@ -189933,7 +190876,18 @@
         "vendor:joomlacontenteditor.net"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00881,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-48907",
@@ -190845,7 +191799,7 @@
         "vendor:black-06"
       ],
       "active_threat": false,
-      "probability_score": 0.0028,
+      "probability_score": 0.00489,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -190855,7 +191809,7 @@
           "CWE-22"
         ],
         "cpe_count": 0,
-        "reference_count": 5
+        "reference_count": 6
       }
     },
     {
@@ -191121,7 +192075,7 @@
         "vendor:sidorares"
       ],
       "active_threat": false,
-      "probability_score": 0.00626,
+      "probability_score": 0.00781,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -191250,7 +192204,18 @@
         "vendor:alpine linux"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00726,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-552"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-14544",
@@ -195880,7 +196845,7 @@
         "vendor:lexiforest"
       ],
       "active_threat": false,
-      "probability_score": 0.00492,
+      "probability_score": 0.00526,
       "nvd": {
         "cvss_v3_score": 8.6,
         "cvss_v3_severity": "HIGH",

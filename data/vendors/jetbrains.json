@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T08:46:13+00:00",
+  "generated_at": "2026-12-03T11:17:40+00:00",
   "vendor": "jetbrains",
-  "count": 229,
+  "count": 234,
   "items": [
     {
       "cve_id": "CVE-2022-28650",
@@ -3730,7 +3730,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00338,
+      "probability_score": 0.00361,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -4719,7 +4719,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00173,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -8789,6 +8789,221 @@
       }
     },
     {
+      "cve_id": "CVE-2026-135284",
+      "description": "In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform dependency metadata",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "kotlin",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "2.5.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kotlin",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-23"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136858",
+      "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "teamcity",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "2026.3, 2026.2.3, 2026.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:teamcity",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142043",
+      "description": "In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet web resources",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "ktor",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "3.6.2, 3.5.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ktor",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-552"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142044",
+      "description": "In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "ktor",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "3.6.2, 3.5.3, 3.4.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ktor",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-303"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142046",
+      "description": "In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authentication blocks",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "ktor",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "3.6.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ktor",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-303"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-25847",
       "description": "In JetBrains PyCharm before 2025.3.2 a DOM-based XSS on Jupyter viewer page was possible",
       "cvss_score": 8.2,
@@ -8818,7 +9033,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00231,
+      "probability_score": 0.00229,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",

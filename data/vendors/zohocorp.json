@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T08:46:13+00:00",
+  "generated_at": "2026-12-03T11:17:40+00:00",
   "vendor": "zohocorp",
-  "count": 86,
+  "count": 94,
   "items": [
     {
       "cve_id": "CVE-2025-10020",
@@ -637,6 +637,307 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125666",
+      "description": "Zohocorp ManageEngine ADManager Plus version below 8050\u00a0was affected\u00a0by a missing authorization vulnerability in the AD Delegation module, allowing unauthorized users to apply delegation templates and potentially escalate privileges beyond their intended permissions.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8050",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125670",
+      "description": "Zohocorp ManageEngine ADManager Plus version below 8050\u00a0was affected\u00a0by\u00a0an authorization bypass vulnerability in the Mobile App management actions, allowing authenticated technicians to bypass OU-scoped delegation restrictions and perform unauthorized operations on objects outside their assigned scope.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8050",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125682",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08043\u00a0was affected\u00a0by\u00a0an authenticated PowerShell command injection vulnerability in the GPO Management module, allowing specially crafted input during the Copy GPO operation to execute arbitrary commands on the server.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8043",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125684",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08043\u00a0was affected\u00a0by\u00a0authenticated XML External Entity (XXE) injection and broken access control vulnerability in the GPO Migration module, potentially allowing unauthorized access to sensitive server-side resources.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8043",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125692",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08043\u00a0was affected\u00a0by a privilege escalation vulnerability that allowed low-privileged authenticated technicians without GPO management delegation to create and link Group Policy Objects (GPOs) to organizational units and modify the link state of existing GPOs, potentially enabling unauthorized changes to domain-wide Group Policy settings.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8043",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125693",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08050\u00a0was affected by\u00a0high-privilege\u00a0arbitrary code execution vulnerability in the Orchestration module, allowing execution of arbitrary code through the custom script action.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8050",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125737",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08043\u00a0was affected by a authorization vulnerability in the Custom Functions module, allowing unauthorized authenticated users to access the script testing functionality.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8043",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -1767,6 +2068,49 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-18764",
+      "description": "Zohocorp ManageEngine ADManager Plus version below\u00a08042\u00a0was affected\u00a0by an authenticated command injection vulnerability, allowing users with Custom Functions privileges to execute arbitrary system commands.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "zohocorp",
+          "product": "admanager plus",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "8042",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:admanager plus",
+        "vendor:zohocorp"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
         ],
         "cpe_count": 0,
         "reference_count": 1
