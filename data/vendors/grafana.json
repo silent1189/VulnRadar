@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:17:40+00:00",
+  "generated_at": "2026-12-04T07:48:46+00:00",
   "vendor": "grafana",
-  "count": 57,
+  "count": 66,
   "items": [
     {
       "cve_id": "CVE-2022-23498",
@@ -1151,7 +1151,7 @@
         "vendor:grafana"
       ],
       "active_threat": false,
-      "probability_score": 0.00555,
+      "probability_score": 0.00565,
       "nvd": {
         "cvss_v3_score": 8.3,
         "cvss_v3_severity": "HIGH",
@@ -1666,6 +1666,70 @@
       }
     },
     {
+      "cve_id": "CVE-2026-106473",
+      "description": "A user with query access to an Azure Data Explorer data source can override its cluster URL in a query or resource request, making the plugin send the request and the data source's Azure access token to a host they choose (server-side request forgery). This is fixed in Azure Data Explorer plugin 8.0.0.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "azure data explorer datasource",
+          "versions": [
+            {
+              "lessThan": "8.0.0",
+              "status": "affected",
+              "version": "4.9.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:azure data explorer datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-106474",
+      "description": "A user with query access to an OpenSearch data source can use its resource proxy to send requests with arbitrary methods and paths to OpenSearch using the data source's stored credentials, letting them change index mappings or reach APIs outside its configured path (improper authorization). This is fixed in OpenSearch plugin 2.34.7.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "opensearch datasource",
+          "versions": [
+            {
+              "lessThan": "2.34.7",
+              "status": "affected",
+              "version": "2.19.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:opensearch datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-106475",
       "description": "The Elasticsearch data source resource proxy forwards the request method and path to Elasticsearch using the data source's own credentials, without restricting them to the operations the plugin needs. A user who can query the data source can alter index mappings or reach other indices on the cluster. [Improper authorization / path validation]",
       "cvss_score": 7.1,
@@ -1770,6 +1834,303 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-106476",
+      "description": "A user with query access to an Amazon Managed Service for Prometheus data source can use its resource proxy to call arbitrary paths on the Prometheus endpoint with requests signed by the data source's AWS credentials, not just the query APIs the plugin needs (server-side request forgery). This is fixed in plugin 3.3.5.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "amazon managed prometheus datasource",
+          "versions": [
+            {
+              "lessThanOrEqual": "1.0.5",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThanOrEqual": "2.4.0",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.3.5",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:amazon managed prometheus datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-106477",
+      "description": "A user with query access to an Azure Monitor Managed Service for Prometheus data source can use its resource proxy to call arbitrary paths on the Prometheus endpoint with the data source's Azure credentials, not just the query APIs the plugin needs (server-side request forgery). This is fixed in plugin 1.0.11.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "azure managed prometheus datasource",
+          "versions": [
+            {
+              "lessThan": "1.0.11",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:azure managed prometheus datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-106478",
+      "description": "A user with query access to a Datadog data source can use its resource proxy to send GET requests to other Datadog API paths with the data source's API and application keys, and read any data those keys can reach (unintended proxy). This is fixed in Datadog plugin 3.17.11.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "datadog datasource",
+          "versions": [
+            {
+              "lessThan": "3.17.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:datadog datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-106480",
+      "description": "A user with query access to a Dynatrace data source can use its resource proxy to send GET requests to any path on the configured Dynatrace environment with the data source's API token, and read whatever that token can see (unintended proxy). This is fixed in Dynatrace plugin 3.27.11.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "dynatrace datasource",
+          "versions": [
+            {
+              "lessThan": "3.27.11",
+              "status": "affected",
+              "version": "3.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dynatrace datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-106481",
+      "description": "A user with query access to a Wavefront data source can use its resource proxy to send GET requests to any path on the configured Wavefront instance with the data source's API token, and read whatever that token can see (unintended proxy). This is fixed in Wavefront plugin 2.5.27.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "wavefront datasource",
+          "versions": [
+            {
+              "lessThan": "2.5.27",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:wavefront datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107561",
+      "description": "A user with permission to test contact points but not to change their protected fields can send a contact point's stored credentials to a destination of their choice, or read them from the error response, by testing the integration under a different integration type or a legacy schema version (incorrect authorization).",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana oss",
+          "versions": [
+            {
+              "lessThan": "12.4.16",
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.0.14",
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.1.11",
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.2.7",
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.3.2",
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "grafana",
+          "product": "grafana enterprise",
+          "versions": [
+            {
+              "lessThan": "12.4.16",
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.0.14",
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.1.11",
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.2.7",
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.3.2",
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grafana enterprise",
+        "product:grafana oss",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00667
+    },
+    {
+      "cve_id": "CVE-2026-110338",
+      "description": "A user with query access to a Zabbix data source can use its resource proxy to call Zabbix API methods with the data source's stored credentials, without the plugin checking their Grafana role. This lets a Viewer run existing Zabbix scripts against monitored hosts. In versions before 6.1.0, any Zabbix API method could be called. The impact is bounded by the permissions of the Zabbix user configured on the data source. This is fixed in Zabbix plugin 6.10.3.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "zabbix datasource",
+          "versions": [
+            {
+              "lessThan": "6.10.3",
+              "status": "affected",
+              "version": "4.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:zabbix datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-111000",
@@ -3870,6 +4231,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-96433",
+      "description": "A user with query access to a Snowflake data source can wrap PUT or GET commands in a SQL macro to get past the file-transfer check added for CVE-2026-28381 and write files on the Grafana server, which can lead to script execution in an administrator's browser (incomplete protection mechanism). This is fixed in Snowflake plugin 1.17.0.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "snowflake datasource",
+          "versions": [
+            {
+              "lessThan": "1.17.0",
+              "status": "affected",
+              "version": "1.15.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:snowflake datasource",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-9029",
       "description": "A user with Editor permissions can place a malicious script in the attribution field of a Geomap panel's XYZ tile layer via a template variable. The script then executes in the browser of any user who views the affected dashboard (stored cross-site scripting).",
       "cvss_score": 7.3,
@@ -4016,49 +4409,6 @@
       ],
       "active_threat": false,
       "probability_score": 0.00202,
-      "nvd": {
-        "cvss_v3_score": 7.1,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-284"
-        ],
-        "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2026-9765",
-      "description": "Note: The CVE and blog post don't exist because we determined this is actually a cloud-only issue.\n\nAccess Controls are \u201cBroken\u201d when a user can access resources they are not authorized to access. An attacker can bypass any access control mechanisms in a web application, and gain unauthorized access to resources that are not available with their permissions. \n\nBroken access control can allow attackers to:\nAccess resources only accessible to certain users, thus allowing unauthorized access to data\nPerform operations on behalf of other users, leading to account takeovers in the worst cases\nAttempt privilege escalation\nAttempt to take over an account",
-      "cvss_score": 7.1,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
-      "affected": [
-        {
-          "vendor": "grafana",
-          "product": "grafana irm",
-          "versions": [
-            {
-              "version": "1.0.0",
-              "status": "affected",
-              "versionType": "semver",
-              "lessThanOrEqual": "1.164.0"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:grafana irm",
-        "vendor:grafana"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00287,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",

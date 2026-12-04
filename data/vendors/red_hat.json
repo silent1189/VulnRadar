@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:17:40+00:00",
+  "generated_at": "2026-12-04T07:48:46+00:00",
   "vendor": "red_hat",
-  "count": 386,
+  "count": 387,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -4360,7 +4360,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01124,
+      "probability_score": 0.01115,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -4435,7 +4435,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01118,
+      "probability_score": 0.01109,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -55483,7 +55483,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00682,
+      "probability_score": 0.00676,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -64332,7 +64332,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00907,
+      "probability_score": 0.00944,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -67662,7 +67662,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00984,
+      "probability_score": 0.00978,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -76947,7 +76947,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0173,
+      "probability_score": 0.01804,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -86506,7 +86506,14 @@
         {
           "vendor": "red hat",
           "product": "red hat enterprise linux 10",
-          "versions": null
+          "versions": [
+            {
+              "version": "0:2.90-8.el10_3.1",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
         },
         {
           "vendor": "red hat",
@@ -86882,7 +86889,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01142,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -87151,7 +87158,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.0097,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -87409,7 +87416,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01403,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -87678,7 +87685,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01403,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -87714,7 +87721,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01193,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -87935,7 +87942,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01193,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -88101,7 +88108,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00929,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -106281,7 +106288,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.0013,
+      "probability_score": 0.00136,
       "nvd": {
         "cvss_v3_score": 8.3,
         "cvss_v3_severity": "HIGH",
@@ -114326,7 +114333,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.21457,
+      "probability_score": 0.20783,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -114785,7 +114792,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00151,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -122638,6 +122645,519 @@
         ],
         "cpe_count": 0,
         "reference_count": 8
+      }
+    },
+    {
+      "cve_id": "CVE-2026-78367",
+      "description": "A vulnerability was found in RPM's rpmbuild tarball processing. When processing a crafted source archive, the getTarSpec() function in tools/rpmbuild.cc passes an attacker-controlled tar archive member name to rpmExpand() as part of a %{basename:...} macro expression. A specially crafted .spec member name can therefore inject RPM macros, including Lua expressions, resulting in arbitrary code execution with the privileges of the user running rpmbuild. This can be exploited when a victim or automated build system processes an attacker-controlled source tarball using rpmbuild tarball mode (such as -ts, -ta, or -tb).",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10",
+          "versions": [
+            {
+              "version": "0:4.19.1.1-29.el10_3",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10.0 extended update support",
+          "versions": [
+            {
+              "version": "0:4.19.1.1-12.el10_0.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 10.2 extended update support",
+          "versions": [
+            {
+              "version": "0:4.19.1.1-23.el10_2.3",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 7 extended lifecycle support",
+          "versions": [
+            {
+              "version": "0:4.11.3-48.el7_9.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": [
+            {
+              "version": "0:4.14.3-34.el8_10",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8",
+          "versions": [
+            {
+              "version": "0:4.14.3-34.el8_10",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.4 advanced mission critical update support",
+          "versions": [
+            {
+              "version": "0:4.14.3-14.el8_4.5",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.4 extended update support long-life add-on",
+          "versions": [
+            {
+              "version": "0:4.14.3-14.el8_4.5",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.6 advanced mission critical update support",
+          "versions": [
+            {
+              "version": "0:4.14.3-26.el8_6.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.6 extended update support long-life add-on",
+          "versions": [
+            {
+              "version": "0:4.14.3-26.el8_6.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.8 telecommunications update service",
+          "versions": [
+            {
+              "version": "0:4.14.3-28.el8_8.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 8.8 update services for sap solutions",
+          "versions": [
+            {
+              "version": "0:4.14.3-28.el8_8.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-43.el9_9",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-43.el9_9",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9.2 update services for sap solutions",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-24.el9_2.3",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9.4 update services for sap solutions",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-29.el9_4.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9.6 extended update support",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-37.el9_6.2",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 9.8 extended update support",
+          "versions": [
+            {
+              "version": "0:4.16.1.3-40.el9_8.3",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat discovery 2",
+          "versions": [
+            {
+              "version": "1795537005",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat discovery 2",
+          "versions": [
+            {
+              "version": "1795539844",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat hardened images",
+          "versions": [
+            {
+              "version": "6.1.0-1.3.hum1",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat update infrastructure 5",
+          "versions": [
+            {
+              "version": "1795506874",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat update infrastructure 5",
+          "versions": [
+            {
+              "version": "1795506877",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat update infrastructure 5",
+          "versions": [
+            {
+              "version": "1795454666",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat update infrastructure 5",
+          "versions": [
+            {
+              "version": "1795506876",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat update infrastructure 5",
+          "versions": [
+            {
+              "version": "1795506954",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat enterprise linux 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat advanced cluster management for kubernetes 2",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00277,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 19
       }
     },
     {

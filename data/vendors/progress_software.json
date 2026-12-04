@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:17:40+00:00",
+  "generated_at": "2026-12-04T07:48:46+00:00",
   "vendor": "progress_software",
-  "count": 126,
+  "count": 128,
   "items": [
     {
       "cve_id": "CVE-2024-0219",
@@ -1495,7 +1495,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00389,
+      "probability_score": 0.00392,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -3465,6 +3465,70 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-138702",
+      "description": "Telerik UI for Blazor versions 1.0.0 through 16.0.0 contain a memory leak in aggregate data operations, including Grid aggregates. If an application exposes these operations to untrusted users, repeated requests can exhaust server memory and make the application unavailable. The application controls whether authentication is required. A fix is planned for version 16.1.0.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "progress software",
+          "product": "telerik ui for blazor",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "lessThan": "16.1.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:telerik ui for blazor",
+        "vendor:progress software"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-138703",
+      "description": "In Telerik.DataSource, versions prior to v4.1.2, an uncontrolled recursion vulnerability exists in the text filter parser which can exhaust the stack and terminate the hosting process, leading to denial of service.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "progress software",
+          "product": "telerik.datasource",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "lessThanOrEqual": "4.1.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:telerik.datasource",
+        "vendor:progress software"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-13181",

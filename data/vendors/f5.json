@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:17:40+00:00",
+  "generated_at": "2026-12-04T07:48:46+00:00",
   "vendor": "f5",
-  "count": 233,
+  "count": 234,
   "items": [
     {
       "cve_id": "CVE-2022-1388",
@@ -1449,7 +1449,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00521,
+      "probability_score": 0.00534,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1516,7 +1516,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1583,7 +1583,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1656,7 +1656,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1791,7 +1791,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1858,7 +1858,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1925,7 +1925,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00739,
+      "probability_score": 0.00757,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -1992,7 +1992,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00784,
+      "probability_score": 0.00803,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2059,7 +2059,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00482,
+      "probability_score": 0.00493,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -2145,7 +2145,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.0069,
+      "probability_score": 0.00707,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2212,7 +2212,7 @@
         "vendor:f5"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.00934,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -13149,6 +13149,50 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-144468",
+      "description": "NGINX Unit 1.29.0 through 1.35.0 and the FreeUnit fork before 1.37.2 contain an OS command injection vulnerability in the tools/setup-unit helper, where unit_cmd() takes the unitd command line from the bracketed text in the title of any process whose ps output contains 'unit: main', without checking who owns that process. unit_sock_find() and unit_ctl_welcome() run that text as a command, and from 1.31.0 unit_restart() passes it to eval. Local unprivileged users can start a process titled like the unitd main process, so that an administrator who runs setup-unit as root, for example 'setup-unit ctl' without -s, 'sock find' or 'restart', executes a program or shell commands chosen by the attacker as root.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "nginx unit",
+          "versions": [
+            {
+              "version": "1.29.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "1.35.0"
+            }
+          ]
+        },
+        {
+          "vendor": "freeunitorg",
+          "product": "freeunit",
+          "versions": [
+            {
+              "version": "1.35.1",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.37.2"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx unit",
+        "vendor:f5"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15176",

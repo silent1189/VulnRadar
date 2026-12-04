@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:17:40+00:00",
+  "generated_at": "2026-12-04T07:48:46+00:00",
   "vendor": "_other",
-  "count": 3451,
+  "count": 3472,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -330,7 +330,7 @@
         "vendor:google llc"
       ],
       "active_threat": false,
-      "probability_score": 0.01613,
+      "probability_score": 0.016,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3842,7 +3842,7 @@
         "vendor:flipped-aurora"
       ],
       "active_threat": false,
-      "probability_score": 0.01097,
+      "probability_score": 0.01133,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -10133,7 +10133,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.35679,
+      "probability_score": 0.33374,
       "kev": {
         "cveID": "CVE-2025-21042",
         "vendorProject": "Samsung",
@@ -10182,7 +10182,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02216,
+      "probability_score": 0.02047,
       "kev": {
         "cveID": "CVE-2025-21043",
         "vendorProject": "Samsung",
@@ -21414,6 +21414,70 @@
       }
     },
     {
+      "cve_id": "CVE-2026-87887",
+      "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.9.3.1031",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup plugin for cpanel & whm",
+          "versions": [
+            {
+              "version": "1.9.4",
+              "status": "affected",
+              "lessThanOrEqual": "1.9.4.1022",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "acronis",
+          "product": "acronis backup extension for plesk",
+          "versions": [
+            {
+              "version": "unspecified",
+              "status": "affected",
+              "lessThan": "1.8.12.659",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-87887",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-03",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-17",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2022-24816",
       "description": "JAI-EXT is an open-source project which aims to extend the Java Advanced Imaging (JAI) API. Programs allowing Jiffle script to be provided via network request can lead to a Remote Code Execution as the Jiffle script is compiled into Java code via Janino, and executed. In particular, this affects the downstream GeoServer project. Version 1.2.22 will contain a patch that disables the ability to inject malicious code into the resulting script. Users unable to upgrade may negate the ability to compile Jiffle scripts from the final application, by removing janino-x.y.z.jar from the classpath.",
       "cvss_score": 10.0,
@@ -21909,7 +21973,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.06474,
+      "probability_score": 0.06678,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -22003,7 +22067,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.01191,
+      "probability_score": 0.01197,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -22044,7 +22108,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.83161,
+      "probability_score": 0.80789,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -22128,7 +22192,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.02657,
+      "probability_score": 0.03134,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -22169,7 +22233,7 @@
         "vendor:redis"
       ],
       "active_threat": false,
-      "probability_score": 0.04951,
+      "probability_score": 0.05831,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -22458,7 +22522,7 @@
         "vendor:codingjoe"
       ],
       "active_threat": false,
-      "probability_score": 0.00331,
+      "probability_score": 0.00328,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -29138,7 +29202,7 @@
         "vendor:meta"
       ],
       "active_threat": false,
-      "probability_score": 0.01533,
+      "probability_score": 0.01557,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -43581,7 +43645,7 @@
         "vendor:nvidia"
       ],
       "active_threat": false,
-      "probability_score": 0.00284,
+      "probability_score": 0.00282,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -45116,7 +45180,7 @@
         "vendor:openstack"
       ],
       "active_threat": false,
-      "probability_score": 0.00227,
+      "probability_score": 0.00225,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -53676,7 +53740,7 @@
         "vendor:kubernetes"
       ],
       "active_threat": false,
-      "probability_score": 0.07147,
+      "probability_score": 0.07044,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -53963,7 +54027,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00373,
+      "probability_score": 0.01,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -57626,7 +57690,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.05015,
+      "probability_score": 0.04974,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -57804,7 +57868,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00283,
+      "probability_score": 0.00281,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -64223,7 +64287,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00299,
+      "probability_score": 0.0085,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -64263,7 +64327,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00299,
+      "probability_score": 0.00632,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -67194,7 +67258,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00341,
+      "probability_score": 0.00519,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -72697,7 +72761,7 @@
         "vendor:devolutions"
       ],
       "active_threat": false,
-      "probability_score": 0.00376,
+      "probability_score": 0.00385,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -73139,7 +73203,7 @@
         "vendor:devolutions"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00539,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -73194,7 +73258,7 @@
         "vendor:devolutions"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00609,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -82681,6 +82745,230 @@
       }
     },
     {
+      "cve_id": "CVE-2026-107664",
+      "description": "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to escalate privileges to the Veeam ONE service account. The log collection function follows links created in a user-writable log directory.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107665",
+      "description": "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitrary code as the Veeam ONE service account after the service restarts.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107666",
+      "description": "A vulnerability allowing a low-privileged local user to write arbitrary files with the privileges of the Veeam ONE service account, which can be leveraged to execute arbitrary code as that account.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107667",
+      "description": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account by supplying a modified satellite package that the service installs and runs.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107668",
+      "description": "A vulnerability allowing a low-privileged local user to write arbitrary files on the Veeam ONE server with the privileges of the Veeam ONE Analytics Service, which can be leveraged to escalate privileges.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107669",
+      "description": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE service account by placing a malicious executable in a writable directory used by the LogAnalyzer component.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-107670",
+      "description": "A vulnerability allowing a low-privileged local user to execute arbitrary commands with the privileges of the Veeam ONE Data Collection Service account.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-107671",
       "description": "A vulnerability allowing an attacker with valid Administrator credentials to bypass multi-factor authentication by disabling it globally before completing MFA verification.",
       "cvss_score": 8.5,
@@ -82722,6 +83010,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-108137",
+      "description": "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account. The satellite package integrity check accepts unsigned files whose names do not match a limited set of patterns, allowing a DLL planted in a user-writable satellite directory to be loaded by a privileged satellite process.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "one",
+          "versions": [
+            {
+              "version": "13.0",
+              "status": "affected",
+              "lessThan": "13.1.0.7940",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:one",
+        "vendor:veeam"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-58074",
@@ -87014,7 +87334,7 @@
         "vendor:pytorch"
       ],
       "active_threat": false,
-      "probability_score": 0.00637,
+      "probability_score": 0.00631,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -87979,7 +88299,7 @@
         "vendor:jupyterhub"
       ],
       "active_threat": false,
-      "probability_score": 0.00638,
+      "probability_score": 0.00633,
       "nvd": {
         "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
@@ -88061,7 +88381,7 @@
         "vendor:aio-libs"
       ],
       "active_threat": false,
-      "probability_score": 0.01094,
+      "probability_score": 0.01085,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -88143,7 +88463,7 @@
         "vendor:aio-libs"
       ],
       "active_threat": false,
-      "probability_score": 0.00391,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -89933,7 +90253,7 @@
         "vendor:mongodb inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00468,
+      "probability_score": 0.00488,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -89988,7 +90308,7 @@
         "vendor:mongodb inc"
       ],
       "active_threat": false,
-      "probability_score": 0.00361,
+      "probability_score": 0.00376,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -90706,7 +91026,7 @@
         "vendor:mongodb inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00126,
+      "probability_score": 0.00131,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -93839,7 +94159,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02089,
+      "probability_score": 0.02571,
       "kev": {
         "cveID": "CVE-2023-6448",
         "vendorProject": "Unitronics",
@@ -96605,6 +96925,338 @@
       }
     },
     {
+      "cve_id": "CVE-2026-111586",
+      "description": "Improper limitation of a pathname to a restricted directory in the remote file transfer functionality of TeamViewer Full Client and TeamViewer Host for Linux prior to version 15.84 allows a malicious remote session participant to write attacker-controlled files outside the user-selected destination directory. Exploitation requires the victim to connect to an attacker-controlled TeamViewer client. Insufficient validation of symbolic link targets and intermediate path components causes subsequent file writes to follow the received link. Successful exploitation may lead to arbitrary code execution with the privileges of the affected user. The vulnerability does not itself grant elevated privileges.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.154021",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "host",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.154021",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:host",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00479
+    },
+    {
+      "cve_id": "CVE-2026-125686",
+      "description": "Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\\SYSTEM.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.80",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "host",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.80",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:host",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00208
+    },
+    {
+      "cve_id": "CVE-2026-125687",
+      "description": "Improper access control in the local inter-process communication (IPC) interface of the TeamViewer Service (TeamViewer_Service.exe) in TeamViewer Full Client and Host for Windows prior to version 15.84 allows a local authenticated attacker with low privileges to manipulate the log directory configuration and escalate privileges to NT AUTHORITY\\SYSTEM. Successful exploitation requires local access to the affected system.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "15.64.0  (Legacy Windows 7 & 8)",
+              "lessThan": "15.64.11 (Legacy Windows 7 & 8)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.36232",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "host",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "15.64.0  (Legacy Windows 7 & 8)",
+              "lessThan": "15.64.11 (Legacy Windows 7 & 8)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.36232",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:host",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00158
+    },
+    {
+      "cve_id": "CVE-2026-125688",
+      "description": "An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for Linux prior to version 15.84 allows a remote attacker to corrupt heap memory and potentially execute arbitrary code in the context of the current user. Exploitation requires the user to open a specially crafted session recording (.tvs) file or to connect to an attacker-controlled device in a remote control session.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2",
+              "lessThan": "13.2.154021",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00507
+    },
+    {
+      "cve_id": "CVE-2026-125689",
+      "description": "An out-of-bounds write vulnerability in TeamViewer Full Client prior to version 15.84 has been identified in the viewer-side frame decoding functionality. A remote attacker may exploit improper validation of attacker-controlled data to write beyond the bounds of an allocated memory buffer. Successful exploitation could result in a crash, memory corruption, or potentially arbitrary code execution. User interaction is required to establish a remote session.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "15.64.0 (Legacy Windows 7 & 8)",
+              "lessThan": "15.64.11 (Legacy Windows 7 & 8)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0 (Windows)",
+              "lessThan": "14.7.48879 (Windows)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0 (Linux)",
+              "lessThan": "14.7.48879",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0 (MacOS)",
+              "lessThan": "14.7.48879 (MacOS)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0 (Windows)",
+              "lessThan": "13.2.36232 (Windows)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0 (Linux)",
+              "lessThan": "13.2.154021 (Linux)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0 (MacOS)",
+              "lessThan": "13.2.154020 (MacOS)",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "portable",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.84",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "15.64.0 (Legacy Windows 7 & 8)",
+              "lessThan": "15.64.11 (Legacy Windows 7 & 8)",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:portable",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00507
+    },
+    {
       "cve_id": "CVE-2026-12703",
       "description": "TeamViewer Full Client and Host\u00a0for macOS before version 15.80\u00a0contain\u00a0a business logic error that can allow an authenticated attacker to bypass\u00a0a\u00a0configured 2FA\u00a0for\u00a0Connections approval flow\u00a0via\u00a0Unattended\u00a0Access\u00a0and\u00a0establish\u00a0a remote connection to an affected macOS host.",
       "cvss_score": 8.0,
@@ -97506,6 +98158,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-92373",
+      "description": "Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in local privilege escalation.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "remote management - backup",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "26.11.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:remote management - backup",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00175
     },
     {
       "cve_id": "CVE-2026-92374",
@@ -99932,7 +100616,7 @@
         "vendor:beyondtrust"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.002,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -107806,7 +108490,7 @@
         "vendor:0xjacky"
       ],
       "active_threat": false,
-      "probability_score": 0.00337,
+      "probability_score": 0.0034,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -109450,7 +110134,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06452,
+      "probability_score": 0.5532,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
@@ -110450,7 +111134,7 @@
         "vendor:zoom communications inc."
       ],
       "active_threat": false,
-      "probability_score": 0.00099,
+      "probability_score": 0.00102,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -111670,7 +112354,7 @@
         "vendor:django-wiki"
       ],
       "active_threat": false,
-      "probability_score": 0.0061,
+      "probability_score": 0.00605,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -114002,7 +114686,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00165,
+      "probability_score": 0.00171,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -114055,7 +114739,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00165,
+      "probability_score": 0.00171,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -114108,7 +114792,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00151,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -114161,7 +114845,7 @@
         "vendor:masacms"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00162,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -118667,7 +119351,7 @@
         "vendor:phpoffice"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00684,
       "nvd": {
         "cvss_v3_score": 8.3,
         "cvss_v3_severity": "HIGH",
@@ -122306,7 +122990,7 @@
         "vendor:laravel"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00677,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -122351,7 +123035,7 @@
         "vendor:laravel"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00643,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -122849,7 +123533,7 @@
         "vendor:simplesamlphp"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00777,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -123604,7 +124288,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.54836,
+      "probability_score": 0.93667,
       "kev": {
         "cveID": "CVE-2025-25181",
         "vendorProject": "Advantive",
@@ -124167,7 +124851,7 @@
         "vendor:lightning-ai"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00408,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -135291,6 +135975,80 @@
       }
     },
     {
+      "cve_id": "CVE-2026-138002",
+      "description": "Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged sync-in or sync-out operations to read, overwrite or delete files outside the container. In Docker Desktop with Enhanced Container Isolation, the affected host is the Desktop Linux VM. The issue is fixed in Sysbox Community Edition 0.7.2, Sysbox Enterprise Edition 0.7.10 and Docker Desktop 4.101.0.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "nestybox",
+          "product": "sysbox community edition",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "0.7.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "0.7.2",
+              "status": "unaffected",
+              "lessThan": "*",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "docker",
+          "product": "sysbox enterprise edition",
+          "versions": [
+            {
+              "version": "0.2.0",
+              "status": "affected",
+              "lessThan": "0.7.10",
+              "versionType": "semver"
+            },
+            {
+              "version": "0.7.10",
+              "status": "unaffected",
+              "lessThan": "*",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "docker",
+          "product": "docker desktop",
+          "versions": [
+            {
+              "version": "4.13.0",
+              "status": "affected",
+              "lessThan": "4.101.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "4.101.0",
+              "status": "unaffected",
+              "lessThan": "*",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:docker desktop",
+        "vendor:docker"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-17106",
       "description": "The tar extraction routines in moby/go-archive (Unpack, UnpackLayer, Untar/UntarUncompressed, and the ApplyLayer helpers) do not confine filesystem operations to the destination directory. The extractor decides where each archive entry lands using lexical string checks and then performs the filesystem operation on a path that is resolved by the OS, so links introduced by the archive can be followed out of the destination directory. An attacker who controls the contents of an archive can create or overwrite files at arbitrary paths writable by the extracting process.",
       "cvss_score": 7.1,
@@ -141051,7 +141809,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.02885,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -141121,7 +141879,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00735,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -141392,7 +142150,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.00816,
+      "probability_score": 0.00873,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -141462,7 +142220,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.00453,
+      "probability_score": 0.00485,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -141532,7 +142290,7 @@
         "vendor:djangoproject"
       ],
       "active_threat": false,
-      "probability_score": 0.00477,
+      "probability_score": 0.0051,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -146064,7 +146822,7 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.01196,
+      "probability_score": 0.01291,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -147173,6 +147931,124 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-144407",
+      "description": "Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 and 12.0.0-alpha.4 until 12.0.0-alpha.10, sanitizeTranslatedHtml() in packages/shared/src/sanitize.ts parses attributes with regular expressions that disagree with the browser tokenizer when an unquoted attribute value contains a quote. When escapeParameter is enabled and an attacker-controlled translation is rendered as HTML through v-html or server rendering, the translation can cause the sanitizer to consume the opening quote of a real href or src attribute as part of a false attribute, leaving a javascript: URL unchecked. The browser then recognizes the executable URL, which can produce DOM XSS in the application origin, including an iframe form that requires no user interaction. Escaped interpolation parameters alone cannot create the required value shape. This issue is fixed in versions 11.4.19 and 12.0.0-alpha.10.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "intlify",
+          "product": "vue-i18n",
+          "versions": [
+            {
+              "version": "= 9.14.5",
+              "status": "affected"
+            },
+            {
+              "version": "= 10.0.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 11.1.10, < 11.4.19",
+              "status": "affected"
+            },
+            {
+              "version": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vue-i18n",
+        "vendor:intlify"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144408",
+      "description": "Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 and 12.0.0-alpha.4 until 12.0.0-alpha.10, sanitizeTranslatedHtml() in packages/shared/src/sanitize.ts fails to inspect a javascript: URL when escapeParameter is enabled and an attacker-controlled translation ends with an unterminated href or src attribute value. When that translation is rendered as HTML during SSR, the browser continues tokenizing the value into later page markup, closes it at a later quote, and emits the element with the executable URL. This can cause stored XSS in the application origin, including an iframe variant that needs no user interaction. Client-only innerHTML fragment parsing is not affected because the incomplete tag is dropped at the end of the fragment. This issue is fixed in versions 11.4.19 and 12.0.0-alpha.10.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "intlify",
+          "product": "vue-i18n",
+          "versions": [
+            {
+              "version": "= 9.14.5",
+              "status": "affected"
+            },
+            {
+              "version": "= 10.0.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 11.1.10, < 11.4.19",
+              "status": "affected"
+            },
+            {
+              "version": ">= 12.0.0-alpha.4, < 12.0.0-alpha.10",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vue-i18n",
+        "vendor:intlify"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144409",
+      "description": "Vue I18n is the internationalization plugin for Vue.js. From 7.0.0 until 11.4.14 and from 12.0.0-alpha.1 until 12.0.0-alpha.5, locale-indexed merge and setter APIs use attacker-controlled locale names without requiring own properties or rejecting names inherited from Object.prototype. In modern releases, mergeLocaleMessage() can write into Object.prototype through the special double-underscore proto accessor. The related setters can replace the prototype of shared message or format containers through the double-underscore proto accessor, allowing cross-instance or cross-request resource injection. Applications that pass untrusted locale values or locale-keyed resource objects can experience prototype pollution, built-in modification, denial of service, bypassed checks, or stronger gadget-dependent effects. This issue is fixed in versions 11.4.14 and 12.0.0-alpha.5.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "intlify",
+          "product": "vue-i18n",
+          "versions": [
+            {
+              "version": ">= 7.0.0, < 11.4.14",
+              "status": "affected"
+            },
+            {
+              "version": ">= 12.0.0-alpha.1, < 12.0.0-alpha.5",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vue-i18n",
+        "vendor:intlify"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2025-27603",
@@ -148387,7 +149263,7 @@
         "vendor:rsjoomla.com"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00532,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -149437,7 +150313,7 @@
         "vendor:remix-run"
       ],
       "active_threat": false,
-      "probability_score": 0.00531,
+      "probability_score": 0.00526,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -152252,7 +153128,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.3119,
+      "probability_score": 0.69162,
       "kev": {
         "cveID": "CVE-2026-55255",
         "vendorProject": "Langflow",
@@ -154174,7 +155050,7 @@
         "vendor:https://github.com/yrutschle/sslh/releases/tag/v2.2.4"
       ],
       "active_threat": false,
-      "probability_score": 0.00436,
+      "probability_score": 0.00443,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -154352,7 +155228,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.12152,
+      "probability_score": 0.53363,
       "kev": {
         "cveID": "CVE-2025-48927",
         "vendorProject": "TeleMessage",
@@ -174541,7 +175417,7 @@
         "vendor:nginxproxymanager"
       ],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00817,
       "nvd": {
         "cvss_v3_score": 6.8,
         "cvss_v3_severity": "MEDIUM",
@@ -184146,6 +185022,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-112767",
+      "description": "A privileged executable search-path vulnerability in the UpdateParam.bat script included with Silicon Labs CP210x Universal Windows Driver version 11.6.0 allows a local attacker with sufficient filesystem access to execute arbitrary code with elevated privileges when an administrator runs the script. The script invokes regedit.exe without specifying an absolute trusted path, potentially causing an attacker-controlled executable placed in the driver package directory to execute instead of the legitimate Windows registry editor. The corrected version is 11.6.0 02-OCT-2026 release.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "silicon labs",
+          "product": "cp210x universal windows driver",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "11.6.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:cp210x universal windows driver",
+        "vendor:silicon labs"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-113880",
       "description": "An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt kernel memory. xdr_inline_decode_nfs_fh3() in usr/src/uts/common/fs/nfs/nfs3_xdr.c checks the lengths of the two variable-length fields of an NFSv3 file handle against the total size of the handle. It does not check them against the 26-byte (NFS_FH3MAXDATA) arrays that they are copied into, so a crafted file handle overflows the decoded handle by up to 16 bytes. The arguments of requests such as LOOKUP are a file handle followed by a name. For these requests, the overflow overwrites the pointer to the buffer that receives the name. The name supplied in the same request is then copied to an address chosen by the attacker. Arguments are decoded before the request is authenticated or matched against an export. A remote, unauthenticated attacker who can send requests to the NFS server can therefore write chosen data to a chosen kernel address. This may lead to arbitrary code execution in the kernel. Where the NFS server runs in a non-global zone, the impact extends beyond that zone to the entire system. The NFSv4 file handle decoder, xdr_inline_decode_nfs_fh4(), lacks the same check. NFSv4 is much less affected, because its file handle is allocated separately and the overflow can only corrupt nearby kernel heap memory. The flaw has existed since 2006 (illumos-gate commit 27242a7c), and affects any illumos distribution prior to illumos-gate commit c440d1a5.",
       "cvss_score": 9.5,
@@ -189839,7 +190747,7 @@
         "vendor:likaia"
       ],
       "active_threat": false,
-      "probability_score": 0.00548,
+      "probability_score": 0.01941,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -190516,7 +191424,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13979,
+      "probability_score": 0.14544,
       "kev": {
         "cveID": "CVE-2026-132165",
         "vendorProject": "Drupal",
@@ -190968,7 +191876,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.6275,
+      "probability_score": 0.62874,
       "kev": {
         "cveID": "CVE-2026-133968",
         "vendorProject": "Project MONAI",
@@ -196888,7 +197796,7 @@
         "vendor:github.com/jackc/pgx/v5"
       ],
       "active_threat": false,
-      "probability_score": 0.00643,
+      "probability_score": 0.00687,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -196931,7 +197839,7 @@
         "vendor:github.com/jackc/pgx/v5"
       ],
       "active_threat": false,
-      "probability_score": 0.00643,
+      "probability_score": 0.00687,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -197935,7 +198843,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0109,
+      "probability_score": 0.13541,
       "kev": {
         "cveID": "CVE-2026-59822",
         "vendorProject": "BerriAI",
@@ -206279,7 +207187,7 @@
         "vendor:digital knowledge"
       ],
       "active_threat": false,
-      "probability_score": 0.01024,
+      "probability_score": 0.01046,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -210092,6 +211000,88 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-88253",
+      "description": "Memory Corruption when processing a malformed JPEG image due to a missing bounds check.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "unisoc (shanghai) technologies co., ltd.",
+          "product": "android",
+          "versions": [
+            {
+              "version": "SC9863A",
+              "status": "affected"
+            },
+            {
+              "version": "T310",
+              "status": "affected"
+            },
+            {
+              "version": "T610",
+              "status": "affected"
+            },
+            {
+              "version": "T618",
+              "status": "affected"
+            },
+            {
+              "version": "T7200",
+              "status": "affected"
+            },
+            {
+              "version": "T7225",
+              "status": "affected"
+            },
+            {
+              "version": "T7250",
+              "status": "affected"
+            },
+            {
+              "version": "T7255",
+              "status": "affected"
+            },
+            {
+              "version": "T7280",
+              "status": "affected"
+            },
+            {
+              "version": "T8100",
+              "status": "affected"
+            },
+            {
+              "version": "T9100",
+              "status": "affected"
+            },
+            {
+              "version": "T8200",
+              "status": "affected"
+            },
+            {
+              "version": "T7300",
+              "status": "affected"
+            },
+            {
+              "version": "T8300",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:android",
+        "vendor:unisoc (shanghai) technologies co., ltd."
+      ],
+      "active_threat": false,
+      "probability_score": 0.00521
     },
     {
       "cve_id": "CVE-2026-88817",
