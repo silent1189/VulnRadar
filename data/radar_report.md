@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-04T07:48:51+00:00`
+Generated: `2026-12-04T16:54:40+00:00`
 
 ## Executive Summary
 
@@ -38,11 +38,11 @@ Top critical items:
 
 ## Summary
 
-- Total items: **41648**
-- Watchlist hits: **41306**
+- Total items: **41770**
+- Watchlist hits: **41428**
 - CISA KEVs: **891**
-- Exploit Intel (PoC): **1120**
-- Exploit Intel + Watchlist (CRITICAL): **779**
+- Exploit Intel (PoC): **1121**
+- Exploit Intel + Watchlist (CRITICAL): **780**
 
 ## Top Findings (max 200)
 
@@ -145,7 +145,7 @@ Top critical items:
 | [CVE-2024-38475](https://www.cve.org/CVERecord?id=CVE-2024-38475) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-05-22 | 1.000 | 9.1 | ✅ | Improper escaping of output in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows an attacker to map URLs to filesystem locations that are permitted t… |
 | [CVE-2024-6670](https://www.cve.org/CVERecord?id=CVE-2024-6670) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-07 | 0.929 | 9.8 | ✅ | In WhatsUp Gold versions released before 2024.0.0, a SQL Injection vulnerability allows an unauthenticated attacker to retrieve the users encrypted password. |
 | [CVE-2022-42475](https://www.cve.org/CVERecord?id=CVE-2022-42475) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-01-03 | 0.975 | 9.3 | ✅ | A heap-based buffer overflow vulnerability [CWE-122] in FortiOS SSL-VPN 7.2.0 through 7.2.2, 7.0.0 through 7.0.8, 6.4.0 through 6.4.10, 6.2.0 through 6.2.11, 6… |
-| [CVE-2022-24706](https://www.cve.org/CVERecord?id=CVE-2022-24706) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.925 | 9.8 | ✅ | In Apache CouchDB prior to 3.2.2, an attacker can access an improperly secured default installation without authenticating and gain admin privileges. The Couch… |
+| [CVE-2022-24706](https://www.cve.org/CVERecord?id=CVE-2022-24706) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.924 | 9.8 | ✅ | In Apache CouchDB prior to 3.2.2, an attacker can access an improperly secured default installation without authenticating and gain admin privileges. The Couch… |
 | [CVE-2023-40044](https://www.cve.org/CVERecord?id=CVE-2023-40044) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-10-26 | 0.903 | 10.0 | ✅ | In WS_FTP Server versions prior to 8.7.4 and 8.8.2, a pre-authenticated attacker could leverage a .NET deserialization vulnerability in the Ad Hoc Transfer mod… |
 | [CVE-2026-34910](https://www.cve.org/CVERecord?id=CVE-2026-34910) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-26 | 0.900 | 10.0 | ✅ | A malicious actor with access to the network could exploit an Improper Input Validation vulnerability found in UniFi OS devices to execute a Command Injection. |
 | [CVE-2025-22457](https://www.cve.org/CVERecord?id=CVE-2025-22457) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-04-11 | 1.000 | 9.0 | ✅ | A stack-based buffer overflow in Ivanti Connect Secure before version 22.7R2.6, Ivanti Policy Secure before version 22.7R1.4, and Ivanti ZTA Gateways before ve… |
@@ -207,7 +207,6 @@ Top critical items:
 | [CVE-2023-21839](https://www.cve.org/CVERecord?id=CVE-2023-21839) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-05-22 | 0.999 | 7.5 | ✅ | Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.3.0, 12.2.1… |
 | [CVE-2023-38205](https://www.cve.org/CVERecord?id=CVE-2023-38205) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-10 | 0.998 | 7.5 | ✅ | Adobe ColdFusion versions 2018u18 (and earlier), 2021u8 (and earlier) and 2023u2 (and earlier) are affected by an Improper Access Control vulnerability that co… |
 | [CVE-2023-29298](https://www.cve.org/CVERecord?id=CVE-2023-29298) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-10 | 0.998 | 7.5 | ✅ | Adobe ColdFusion versions 2018u16 (and earlier), 2021u6 (and earlier) and 2023.0.0.330468 (and earlier) are affected by an Improper Access Control vulnerabilit… |
-| [CVE-2026-48356](https://www.cve.org/CVERecord?id=CVE-2026-48356) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-10 | 0.816 | 9.3 | ✅ | Adobe Commerce is affected by an Unrestricted Upload of File with Dangerous Type vulnerability that could result in arbitrary code execution in the context of … |
 | [CVE-2026-20230](https://www.cve.org/CVERecord?id=CVE-2026-20230) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-28 | 0.885 | 8.6 | ✅ | A vulnerability in Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could… |
 | [CVE-2025-20337](https://www.cve.org/CVERecord?id=CVE-2025-20337) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-08-18 | 0.745 | 10.0 | ✅ | A vulnerability in a specific API of Cisco ISE and Cisco ISE-PIC could allow an unauthenticated, remote attacker to execute arbitrary code on the underlying op… |
 | [CVE-2023-36884](https://www.cve.org/CVERecord?id=CVE-2023-36884) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-29 | 0.994 | 7.5 | ✅ | Windows Search Remote Code Execution Vulnerability |
@@ -229,6 +228,7 @@ Top critical items:
 | [CVE-2025-61884](https://www.cve.org/CVERecord?id=CVE-2025-61884) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-11-10 | 0.962 | 7.5 | ✅ | Vulnerability in the Oracle Configurator product of Oracle E-Business Suite (component: Runtime UI).  Supported versions that are affected are 12.2.3-12.2.14. … |
 | [CVE-2022-0847](https://www.cve.org/CVERecord?id=CVE-2022-0847) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-05-16 | 0.928 | 7.8 | ✅ | A flaw was found in the way the "flags" member of the new pipe buffer structure was lacking proper initialization in copy_page_to_iter_pipe and push_pipe funct… |
 | [CVE-2026-123158](https://www.cve.org/CVERecord?id=CVE-2026-123158) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-12 | 0.896 | 8.1 | ✅ | sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretati… |
+| [CVE-2026-48356](https://www.cve.org/CVERecord?id=CVE-2026-48356) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-10 | 0.762 | 9.3 | ✅ | Adobe Commerce is affected by an Unrestricted Upload of File with Dangerous Type vulnerability that could result in arbitrary code execution in the context of … |
 | [CVE-2026-9198](https://www.cve.org/CVERecord?id=CVE-2026-9198) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-07 | 0.709 | 9.8 | ✅ | IBM Langflow OSS 1.0.0 through 1.10.0 allows unauthenticated attackers to chain /api/v1/auto_login (mints SUPERUSER tokens to any network caller) with /api/v1/… |
 | [CVE-2026-25089](https://www.cve.org/CVERecord?id=CVE-2026-25089) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-19 | 0.767 | 9.1 | ✅ | A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiSandbox 5.0.0 through 5.0.5, FortiS… |
 | [CVE-2026-19490](https://www.cve.org/CVERecord?id=CVE-2026-19490) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-12 | 0.742 | 9.3 | ✅ | Vulnerability in NetScaler ADC and NetScaler Gateway.  This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through … |
@@ -237,7 +237,7 @@ Top critical items:
 | [CVE-2025-14847](https://www.cve.org/CVERecord?id=CVE-2025-14847) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-01-19 | 0.785 | 8.7 | ✅ | Mismatched length fields in Zlib compressed protocol headers may allow a read of uninitialized heap memory by an unauthenticated client. This issue affects all… |
 | [CVE-2023-20273](https://www.cve.org/CVERecord?id=CVE-2023-20273) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-10-27 | 0.929 | 7.2 | ✅ | A vulnerability in the web UI feature of Cisco IOS XE Software could allow an authenticated, remote attacker to inject commands with the privileges of root. Th… |
 | [CVE-2022-41080](https://www.cve.org/CVERecord?id=CVE-2022-41080) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-01-31 | 0.769 | 8.8 | ✅ | Microsoft Exchange Server Elevation of Privilege Vulnerability |
-| [CVE-2025-49706](https://www.cve.org/CVERecord?id=CVE-2025-49706) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-07-23 | 0.999 | 6.5 | ✅ | Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network. |
+| [CVE-2025-49706](https://www.cve.org/CVERecord?id=CVE-2025-49706) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-07-23 | 0.998 | 6.5 | ✅ | Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network. |
 | [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-21 | 0.666 | 9.8 | ✅ | ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fau… |
 | [CVE-2024-9474](https://www.cve.org/CVERecord?id=CVE-2024-9474) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-12-09 | 0.938 | 6.9 | ✅ | A privilege escalation vulnerability in Palo Alto Networks PAN-OS software allows a PAN-OS administrator with access to the management web interface to perform… |
 | [CVE-2026-76504](https://www.cve.org/CVERecord?id=CVE-2026-76504) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-10-03 | 0.640 | 9.8 | ✅ | A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could allow an unauthenticated, remote attacker to access a… |
@@ -283,24 +283,24 @@ Top critical items:
 | Nov 28 | [CVE-2026-85252](https://www.cve.org/CVERecord?id=CVE-2026-85252) | 🆕 New |
 | Nov 28 | [CVE-2026-85258](https://www.cve.org/CVERecord?id=CVE-2026-85258) | 🆕 New |
 | Nov 28 | [CVE-2026-124981](https://www.cve.org/CVERecord?id=CVE-2026-124981) | 🆕 New |
-| Nov 27 | [CVE-2026-134880](https://www.cve.org/CVERecord?id=CVE-2026-134880) | 🆕 New |
-| Nov 27 | [CVE-2026-103886](https://www.cve.org/CVERecord?id=CVE-2026-103886) | 🆕 New |
-| Nov 27 | [CVE-2026-137491](https://www.cve.org/CVERecord?id=CVE-2026-137491) | 🆕 New |
-| Nov 27 | [CVE-2026-137492](https://www.cve.org/CVERecord?id=CVE-2026-137492) | 🆕 New |
-| Nov 27 | [CVE-2026-137493](https://www.cve.org/CVERecord?id=CVE-2026-137493) | 🆕 New |
-| Nov 27 | [CVE-2026-137494](https://www.cve.org/CVERecord?id=CVE-2026-137494) | 🆕 New |
-| Nov 27 | [CVE-2026-137495](https://www.cve.org/CVERecord?id=CVE-2026-137495) | 🆕 New |
-| Nov 27 | [CVE-2026-137496](https://www.cve.org/CVERecord?id=CVE-2026-137496) | 🆕 New |
-| Nov 27 | [CVE-2026-137497](https://www.cve.org/CVERecord?id=CVE-2026-137497) | 🆕 New |
-| Nov 27 | [CVE-2026-137498](https://www.cve.org/CVERecord?id=CVE-2026-137498) | 🆕 New |
-| Nov 27 | [CVE-2026-137499](https://www.cve.org/CVERecord?id=CVE-2026-137499) | 🆕 New |
-| Nov 27 | [CVE-2026-137500](https://www.cve.org/CVERecord?id=CVE-2026-137500) | 🆕 New |
-| Nov 27 | [CVE-2026-137501](https://www.cve.org/CVERecord?id=CVE-2026-137501) | 🆕 New |
-| Nov 27 | [CVE-2026-137503](https://www.cve.org/CVERecord?id=CVE-2026-137503) | 🆕 New |
-| Nov 27 | [CVE-2026-132165](https://www.cve.org/CVERecord?id=CVE-2026-132165) | 🔴 In CISA KEV |
-| Nov 27 | [CVE-2026-112788](https://www.cve.org/CVERecord?id=CVE-2026-112788) | 🆕 New |
-| Nov 27 | [CVE-2026-78102](https://www.cve.org/CVERecord?id=CVE-2026-78102) | 🆕 New |
-| Nov 27 | [CVE-2026-82442](https://www.cve.org/CVERecord?id=CVE-2026-82442) | 🆕 New |
-| Nov 27 | [CVE-2026-82445](https://www.cve.org/CVERecord?id=CVE-2026-82445) | 🆕 New |
-| Nov 27 | [CVE-2026-96296](https://www.cve.org/CVERecord?id=CVE-2026-96296) | 🆕 New |
-| ... | | _and 455 more_ |
+| Nov 27 | [CVE-2026-136716](https://www.cve.org/CVERecord?id=CVE-2026-136716) | 🔴 In CISA KEV |
+| Dec 04 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | 🔴 In CISA KEV |
+| Dec 04 | [CVE-2026-107664](https://www.cve.org/CVERecord?id=CVE-2026-107664) | 🆕 New |
+| Dec 04 | [CVE-2026-107665](https://www.cve.org/CVERecord?id=CVE-2026-107665) | 🆕 New |
+| Dec 04 | [CVE-2026-107666](https://www.cve.org/CVERecord?id=CVE-2026-107666) | 🆕 New |
+| Dec 04 | [CVE-2026-107667](https://www.cve.org/CVERecord?id=CVE-2026-107667) | 🆕 New |
+| Dec 04 | [CVE-2026-107668](https://www.cve.org/CVERecord?id=CVE-2026-107668) | 🆕 New |
+| Dec 04 | [CVE-2026-107669](https://www.cve.org/CVERecord?id=CVE-2026-107669) | 🆕 New |
+| Dec 04 | [CVE-2026-107670](https://www.cve.org/CVERecord?id=CVE-2026-107670) | 🆕 New |
+| Dec 04 | [CVE-2026-108137](https://www.cve.org/CVERecord?id=CVE-2026-108137) | 🆕 New |
+| Dec 04 | [CVE-2026-111586](https://www.cve.org/CVERecord?id=CVE-2026-111586) | 🆕 New |
+| Dec 04 | [CVE-2026-125686](https://www.cve.org/CVERecord?id=CVE-2026-125686) | 🆕 New |
+| Dec 04 | [CVE-2026-125687](https://www.cve.org/CVERecord?id=CVE-2026-125687) | 🆕 New |
+| Dec 04 | [CVE-2026-125688](https://www.cve.org/CVERecord?id=CVE-2026-125688) | 🆕 New |
+| Dec 04 | [CVE-2026-125689](https://www.cve.org/CVERecord?id=CVE-2026-125689) | 🆕 New |
+| Dec 04 | [CVE-2026-92373](https://www.cve.org/CVERecord?id=CVE-2026-92373) | 🆕 New |
+| Dec 04 | [CVE-2026-138002](https://www.cve.org/CVERecord?id=CVE-2026-138002) | 🆕 New |
+| Dec 04 | [CVE-2026-144407](https://www.cve.org/CVERecord?id=CVE-2026-144407) | 🆕 New |
+| Dec 04 | [CVE-2026-144408](https://www.cve.org/CVERecord?id=CVE-2026-144408) | 🆕 New |
+| Dec 04 | [CVE-2026-144409](https://www.cve.org/CVERecord?id=CVE-2026-144409) | 🆕 New |
+| ... | | _and 528 more_ |
