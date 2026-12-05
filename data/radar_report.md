@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-05T07:23:44+00:00`
+Generated: `2026-12-05T17:05:19+00:00`
 
 ## Executive Summary
 
@@ -86,8 +86,8 @@ Top critical items:
 | [CVE-2024-32113](https://www.cve.org/CVERecord?id=CVE-2024-32113) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-08-28 | 0.999 | 9.8 | ✅ | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Apache OFBiz.This issue affects Apache OFBiz: before 18.12.13. … |
 | [CVE-2022-22963](https://www.cve.org/CVERecord?id=CVE-2022-22963) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.999 | 9.8 | ✅ | In Spring Cloud Function versions 3.1.6, 3.2.2 and older unsupported versions, when using routing functionality it is possible for a user to provide a speciall… |
 | [CVE-2025-20281](https://www.cve.org/CVERecord?id=CVE-2025-20281) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-08-18 | 0.978 | 10.0 | ✅ | A vulnerability in a specific API of Cisco ISE and Cisco ISE-PIC could allow an unauthenticated, remote attacker to execute arbitrary code on the underlying op… |
-| [CVE-2022-1040](https://www.cve.org/CVERecord?id=CVE-2022-1040) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-04-21 | 0.998 | 9.8 | ✅ | An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older. |
 | [CVE-2025-61882](https://www.cve.org/CVERecord?id=CVE-2025-61882) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-10-27 | 0.998 | 9.8 | ✅ | Vulnerability in the Oracle Concurrent Processing product of Oracle E-Business Suite (component: BI Publisher Integration).  Supported versions that are affect… |
+| [CVE-2022-1040](https://www.cve.org/CVERecord?id=CVE-2022-1040) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-04-21 | 0.998 | 9.8 | ✅ | An authentication bypass vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v18.5 MR3 and older. |
 | [CVE-2023-3519](https://www.cve.org/CVERecord?id=CVE-2023-3519) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-09 | 0.997 | 9.8 | ✅ | Unauthenticated remote code execution |
 | [CVE-2022-22965](https://www.cve.org/CVERecord?id=CVE-2022-22965) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-04-25 | 0.996 | 9.8 | ✅ | A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires t… |
 | [CVE-2024-38856](https://www.cve.org/CVERecord?id=CVE-2024-38856) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-09-17 | 0.995 | 9.8 | ✅ | Incorrect Authorization vulnerability in Apache OFBiz.  This issue affects Apache OFBiz: through 18.12.14.  Users are recommended to upgrade to version 18.12.1… |
@@ -213,7 +213,7 @@ Top critical items:
 | [CVE-2026-21962](https://www.cve.org/CVERecord?id=CVE-2026-21962) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-27 | 0.743 | 10.0 | ✅ | Vulnerability in the Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: Weblogic Server Proxy Plug-in for… |
 | [CVE-2026-0257](https://www.cve.org/CVERecord?id=CVE-2026-0257) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-01 | 0.961 | 7.8 | ✅ | Authentication bypass vulnerabilities in the GlobalProtect portal and gateway of Palo Alto Networks PAN-OS® software allows the attacker to bypass security res… |
 | [CVE-2024-29059](https://www.cve.org/CVERecord?id=CVE-2024-29059) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-02-25 | 0.986 | 7.5 | ✅ | .NET Framework Information Disclosure Vulnerability |
-| [CVE-2026-34486](https://www.cve.org/CVERecord?id=CVE-2026-34486) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-07 | 0.985 | 7.5 | ✅ | Missing Encryption of Sensitive Data vulnerability in Apache Tomcat due to the fix for CVE-2026-29146 allowing the bypass of the EncryptInterceptor.  This issu… |
+| [CVE-2026-34486](https://www.cve.org/CVERecord?id=CVE-2026-34486) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-07 | 0.984 | 7.5 | ✅ | Missing Encryption of Sensitive Data vulnerability in Apache Tomcat due to the fix for CVE-2026-29146 allowing the bypass of the EncryptInterceptor.  This issu… |
 | [CVE-2026-1603](https://www.cve.org/CVERecord?id=CVE-2026-1603) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-23 | 0.873 | 8.6 | ✅ | An authentication bypass in Ivanti Endpoint Manager before version 2024 SU5 allows a remote unauthenticated attacker to leak specific stored credential data. |
 | [CVE-2024-3273](https://www.cve.org/CVERecord?id=CVE-2024-3273) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-05-02 | 1.000 | 7.3 | ✅ | ** UNSUPPORTED WHEN ASSIGNED ** A vulnerability, which was classified as critical, was found in D-Link DNS-320L, DNS-325, DNS-327L and DNS-340L up to 20240403.… |
 | [CVE-2024-27199](https://www.cve.org/CVERecord?id=CVE-2024-27199) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-04 | 1.000 | 7.3 | ✅ | In JetBrains TeamCity before 2023.11.4 path traversal allowing to perform limited admin actions  was possible |
@@ -271,6 +271,19 @@ Top critical items:
 | Nov 30 | [CVE-2026-132784](https://www.cve.org/CVERecord?id=CVE-2026-132784) | 🆕 New |
 | Nov 30 | [CVE-2026-61500](https://www.cve.org/CVERecord?id=CVE-2026-61500) | 🔴 In CISA KEV |
 | Nov 30 | [CVE-2026-125160](https://www.cve.org/CVERecord?id=CVE-2026-125160) | 🔴 In CISA KEV |
+| Dec 05 | [CVE-2026-144962](https://www.cve.org/CVERecord?id=CVE-2026-144962) | 🆕 New |
+| Dec 05 | [CVE-2026-144591](https://www.cve.org/CVERecord?id=CVE-2026-144591) | 🆕 New |
+| Dec 05 | [CVE-2026-144579](https://www.cve.org/CVERecord?id=CVE-2026-144579) | 🆕 New |
+| Dec 05 | [CVE-2026-145153](https://www.cve.org/CVERecord?id=CVE-2026-145153) | 🆕 New |
+| Dec 05 | [CVE-2026-129974](https://www.cve.org/CVERecord?id=CVE-2026-129974) | 🆕 New |
+| Dec 05 | [CVE-2026-130019](https://www.cve.org/CVERecord?id=CVE-2026-130019) | 🆕 New |
+| Dec 05 | [CVE-2026-144743](https://www.cve.org/CVERecord?id=CVE-2026-144743) | 🆕 New |
+| Dec 05 | [CVE-2026-144884](https://www.cve.org/CVERecord?id=CVE-2026-144884) | 🆕 New |
+| Dec 05 | [CVE-2026-135458](https://www.cve.org/CVERecord?id=CVE-2026-135458) | 🆕 New |
+| Dec 05 | [CVE-2025-2843](https://www.cve.org/CVERecord?id=CVE-2025-2843) | 🆕 New |
+| Dec 05 | [CVE-2026-121827](https://www.cve.org/CVERecord?id=CVE-2026-121827) | 🆕 New |
+| Dec 05 | [CVE-2026-123027](https://www.cve.org/CVERecord?id=CVE-2026-123027) | 🆕 New |
+| Dec 05 | [CVE-2026-125736](https://www.cve.org/CVERecord?id=CVE-2026-125736) | 🆕 New |
 | Dec 04 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | 🔴 In CISA KEV |
 | Dec 04 | [CVE-2026-107664](https://www.cve.org/CVERecord?id=CVE-2026-107664) | 🆕 New |
 | Dec 04 | [CVE-2026-107665](https://www.cve.org/CVERecord?id=CVE-2026-107665) | 🆕 New |
@@ -290,17 +303,4 @@ Top critical items:
 | Dec 04 | [CVE-2026-144407](https://www.cve.org/CVERecord?id=CVE-2026-144407) | 🆕 New |
 | Dec 04 | [CVE-2026-144408](https://www.cve.org/CVERecord?id=CVE-2026-144408) | 🆕 New |
 | Dec 04 | [CVE-2026-144409](https://www.cve.org/CVERecord?id=CVE-2026-144409) | 🆕 New |
-| Dec 04 | [CVE-2026-112767](https://www.cve.org/CVERecord?id=CVE-2026-112767) | 🆕 New |
-| Dec 04 | [CVE-2026-88253](https://www.cve.org/CVERecord?id=CVE-2026-88253) | 🆕 New |
-| Dec 04 | [CVE-2026-107485](https://www.cve.org/CVERecord?id=CVE-2026-107485) | 🆕 New |
-| Dec 04 | [CVE-2026-109128](https://www.cve.org/CVERecord?id=CVE-2026-109128) | 🆕 New |
-| Dec 04 | [CVE-2026-109130](https://www.cve.org/CVERecord?id=CVE-2026-109130) | 🆕 New |
-| Dec 04 | [CVE-2026-109146](https://www.cve.org/CVERecord?id=CVE-2026-109146) | 🆕 New |
-| Dec 04 | [CVE-2026-110481](https://www.cve.org/CVERecord?id=CVE-2026-110481) | 🆕 New |
-| Dec 04 | [CVE-2026-111476](https://www.cve.org/CVERecord?id=CVE-2026-111476) | 🆕 New |
-| Dec 04 | [CVE-2026-112194](https://www.cve.org/CVERecord?id=CVE-2026-112194) | 🆕 New |
-| Dec 04 | [CVE-2026-112253](https://www.cve.org/CVERecord?id=CVE-2026-112253) | 🆕 New |
-| Dec 04 | [CVE-2026-115278](https://www.cve.org/CVERecord?id=CVE-2026-115278) | 🆕 New |
-| Dec 04 | [CVE-2026-115689](https://www.cve.org/CVERecord?id=CVE-2026-115689) | 🆕 New |
-| Dec 04 | [CVE-2026-119026](https://www.cve.org/CVERecord?id=CVE-2026-119026) | 🆕 New |
-| ... | | _and 639 more_ |
+| ... | | _and 652 more_ |
