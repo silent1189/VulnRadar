@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T23:50:18+00:00",
+  "generated_at": "2026-12-05T07:23:41+00:00",
   "vendor": "_other",
-  "count": 3491,
+  "count": 3495,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -109436,6 +109436,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144962",
+      "description": "Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#;'. Attackers can submit crafted content through the config API, site and stream saves, or MCP tools to load njs or perl modules and gain code execution in the nginx worker.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "0xjacky",
+          "product": "nginx ui",
+          "versions": [
+            {
+              "version": "2.4.1",
+              "lessThan": "2.9.2",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx ui",
+        "vendor:0xjacky"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-27944",
       "description": "Nginx UI is a web user interface for the Nginx web server. Prior to version 2.3.3, the /api/backup endpoint is accessible without authentication and discloses the encryption keys required to decrypt the backup in the X-Backup-Security response header. This allows an unauthenticated attacker to download a full system backup containing sensitive data (user credentials, session tokens, SSL private keys, Nginx configurations) and decrypt it immediately. This issue has been patched in version 2.3.3.",
       "cvss_score": 9.8,
@@ -120377,6 +120409,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144591",
+      "description": "PhpSpreadsheet through 5.12.0 contains a server-side request forgery vulnerability that allows attackers to reach internal addresses because writers re-fetch external drawing URLs with file_get_contents() following redirects. Attackers can supply a spreadsheet whose image host serves a valid image to the reader and then redirects the writer's fetch to internal endpoints, leaking response data in generated xlsx, ods, xls or html files.",
+      "cvss_score": 8.9,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "phpoffice",
+          "product": "phpspreadsheet",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "5.12.0",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:phpspreadsheet",
+        "vendor:phpoffice"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00556,
+      "nvd": {
+        "cvss_v3_score": 6.8,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -154940,7 +155015,7 @@
     },
     {
       "cve_id": "CVE-2025-41016",
-      "description": "Inadequate access control vulnerability in Davantis DFUSION v6.177.7, which allows unauthorised actors to extract images and videos related to alarm events through access to \u201c/alarms/<ALARM_ID>/<MEDIA>\u201d, where the \u201cMEDIA\u201d parameter can take the value of \u201csnapshot\u201d or \u201cvideo.mp4\u201d. These media files contain images recorded by security cameras in response to triggered alerts.",
+      "description": "Inadequate access control vulnerability in Davantis DFUSION 177.7, which allows unauthorised actors to extract images and videos related to alarm events through access to \u201c/alarms/<ALARM_ID>/<MEDIA>\u201d, where the \u201cMEDIA\u201d parameter can take the value of \u201csnapshot\u201d or \u201cvideo.mp4\u201d. These media files contain images recorded by security cameras in response to triggered alerts.",
       "cvss_score": 8.7,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
@@ -154951,7 +155026,9 @@
           "versions": [
             {
               "status": "affected",
-              "version": "prior to 6.186.1"
+              "version": "0",
+              "lessThan": "186.1",
+              "versionType": "custom"
             }
           ]
         }
@@ -188158,7 +188235,7 @@
     },
     {
       "cve_id": "CVE-2026-119561",
-      "description": "phpMyAdmin through 5.2.3 contains an authentication bypass vulnerability in CustomServer::parseAndValidateAssertionResponse() that never verifies WebAuthn assertion signatures against stored public keys. Attackers holding a victim's MySQL credentials can POST a crafted webauthn_request_response with matching challenge, origin, and rpIdHash to bypass the second factor and gain database privileges.",
+      "description": "phpMyAdmin through 5.2.3 without the web-auth/webauthn-lib library contains an authentication bypass vulnerability because CustomServer never verifies WebAuthn assertion signatures against stored public keys. Attackers holding a victim's MySQL credentials can POST a crafted webauthn_request_response with matching challenge, origin and rpIdHash to bypass the second factor.",
       "cvss_score": 7.6,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
@@ -194198,6 +194275,484 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144579",
+      "description": "curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because is_internal_ip() omits 0.0.0.0 and IPv4-mapped IPv6 addresses. Malicious remote servers can redirect requests to 0.0.0.0 or ::ffff:-prefixed addresses to reach loopback services or cloud instance metadata and read the responses.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "lexiforest",
+          "product": "curl_cffi",
+          "versions": [
+            {
+              "version": "0.15.0",
+              "lessThanOrEqual": "0.17.0",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl_cffi",
+        "vendor:lexiforest"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00653,
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-33752",
+      "description": "curl_cffi is the a Python binding for curl. Prior to 0.15.0, curl_cffi does not restrict requests to internal IP ranges, and follows redirects automatically via the underlying libcurl. Because of this, an attacker-controlled URL can redirect requests to internal services such as cloud metadata endpoints. In addition, curl_cffi\u2019s TLS impersonation feature can make these requests appear as legitimate browser traffic, which may bypass certain network controls. This vulnerability is fixed in 0.15.0.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "lexiforest",
+          "product": "curl_cffi",
+          "versions": [
+            {
+              "version": "< 0.15.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl_cffi",
+        "vendor:lexiforest"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00526,
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 5,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145153",
+      "description": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-pgvector",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.5.4-beta11"
+            },
+            {
+              "version": "1.5.4-beta11",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-pgvector",
+          "versions": [
+            {
+              "version": "1.6.0-beta12",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.11.12-beta19"
+            },
+            {
+              "version": "1.11.12-beta19",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-pgvector",
+          "versions": [
+            {
+              "version": "1.12.1-beta21",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-pgvector",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mariadb",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.5.4-beta11"
+            },
+            {
+              "version": "1.5.4-beta11",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mariadb",
+          "versions": [
+            {
+              "version": "1.6.0-beta12",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.11.12-beta19"
+            },
+            {
+              "version": "1.11.12-beta19",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mariadb",
+          "versions": [
+            {
+              "version": "1.12.1-beta21",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mariadb",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.5.4-beta11"
+            },
+            {
+              "version": "1.5.4-beta11",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus",
+          "versions": [
+            {
+              "version": "1.6.0-beta12",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.11.12-beta19"
+            },
+            {
+              "version": "1.11.12-beta19",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus",
+          "versions": [
+            {
+              "version": "1.12.1-beta21",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mongodb-atlas",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.5.4-beta11"
+            },
+            {
+              "version": "1.5.4-beta11",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mongodb-atlas",
+          "versions": [
+            {
+              "version": "1.6.0-beta12",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.11.12-beta19"
+            },
+            {
+              "version": "1.11.12-beta19",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mongodb-atlas",
+          "versions": [
+            {
+              "version": "1.12.1-beta21",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-mongodb-atlas",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-chroma",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.5.4-beta11"
+            },
+            {
+              "version": "1.5.4-beta11",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-chroma",
+          "versions": [
+            {
+              "version": "1.6.0-beta12",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.11.12-beta19"
+            },
+            {
+              "version": "1.11.12-beta19",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-chroma",
+          "versions": [
+            {
+              "version": "1.12.1-beta21",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-chroma",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus-v2",
+          "versions": [
+            {
+              "version": "1.19.0-beta29",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.19.4-beta29"
+            },
+            {
+              "version": "1.19.4-beta29",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "langchain4j",
+          "product": "langchain4j-milvus-v2",
+          "versions": [
+            {
+              "version": "1.20.0-beta30",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThan": "1.23.0-beta33"
+            },
+            {
+              "version": "1.23.0-beta33",
+              "status": "unaffected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:langchain4j-mongodb-atlas",
+        "vendor:langchain4j"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-14544",
       "description": "A flaw was found in HPLIP (HP Linux Imaging and Printing Software). This vulnerability, an incomplete fix for CVE-2026-8631, may allow a remote attacker to escalate privileges or achieve arbitrary code execution. This can occur through an integer overflow in the hpcups processing path when handling specially crafted print data.",
       "cvss_score": 9.8,
@@ -198794,47 +199349,6 @@
           "CWE-502"
         ],
         "cpe_count": 1,
-        "reference_count": 2
-      }
-    },
-    {
-      "cve_id": "CVE-2026-33752",
-      "description": "curl_cffi is the a Python binding for curl. Prior to 0.15.0, curl_cffi does not restrict requests to internal IP ranges, and follows redirects automatically via the underlying libcurl. Because of this, an attacker-controlled URL can redirect requests to internal services such as cloud metadata endpoints. In addition, curl_cffi\u2019s TLS impersonation feature can make these requests appear as legitimate browser traffic, which may bypass certain network controls. This vulnerability is fixed in 0.15.0.",
-      "cvss_score": 8.6,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-      "affected": [
-        {
-          "vendor": "lexiforest",
-          "product": "curl_cffi",
-          "versions": [
-            {
-              "version": "< 0.15.0",
-              "status": "affected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:curl_cffi",
-        "vendor:lexiforest"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00526,
-      "nvd": {
-        "cvss_v3_score": 8.6,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-918"
-        ],
-        "cpe_count": 5,
         "reference_count": 2
       }
     },

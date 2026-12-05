@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:50:18+00:00",
+  "generated_at": "2026-12-05T07:23:41+00:00",
   "vendor": "red_hat",
   "count": 387,
   "items": [
@@ -70634,6 +70634,66 @@
       }
     },
     {
+      "cve_id": "CVE-2025-2843",
+      "description": "A flaw was found in the Observability Operator. The Operator creates a ServiceAccount with *ClusterRole* upon deployment of the *Namespace-Scoped* Custom Resource MonitorStack. This issue allows an adversarial Kubernetes Account with only namespaced-level roles, for example, a tenant controlling a namespace, to create a MonitorStack in the authorized namespace and then elevate permission to the cluster level by impersonating the ServiceAccount created by the Operator, resulting in privilege escalation and other issues.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "rhobs",
+          "product": "observability-operator",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.3.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "cluster observability operator 1.3.1",
+          "versions": [
+            {
+              "version": "1.3.0-1762825457",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat advanced cluster management for kubernetes 2",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0036,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-266"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2025-32049",
       "description": "A flaw was found in libsoup. The SoupWebsocketConnection may accept a large WebSocket message, which may cause libsoup to allocate memory and lead to a denial of service (DoS).",
       "cvss_score": 7.5,
@@ -130621,255 +130681,6 @@
         "cpe_count": 0,
         "reference_count": 2
       }
-    },
-    {
-      "cve_id": "CVE-2026-93558",
-      "description": "A flaw was found in Netty's WebSocketServerExtensionHandler. A remote, unauthenticated attacker can exploit this vulnerability by using HTTP/1.1 pipelining to send requests faster than the application can respond. This leads to an unbounded growth of a per-connection queue, consuming excessive memory. Eventually, this can cause the Java Virtual Machine (JVM) to exhaust its heap, resulting in a Denial of Service (DoS) for the affected server.",
-      "cvss_score": 7.5,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "affected": [
-        {
-          "vendor": "red hat",
-          "product": "red hat amq broker 7.14.2",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of apache camel 3.33.3.sp2",
-          "versions": [
-            {
-              "version": "4.1.138.Final-redhat-00001",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of debezium 3.6",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.4",
-          "versions": [
-            {
-              "version": "26.4.17-2",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.4",
-          "versions": [
-            {
-              "version": "26.4-29",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.4",
-          "versions": [
-            {
-              "version": "26.4-30",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.4.17",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.6",
-          "versions": [
-            {
-              "version": "26.6.8-2",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.6",
-          "versions": [
-            {
-              "version": "26.6-24",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.6",
-          "versions": [
-            {
-              "version": "26.6-24",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of keycloak 26.6.8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of quarkus 3.27.5.sp2",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of quarkus 3.33.3.sp2",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 8.1.9.ga",
-          "versions": [
-            {
-              "version": "4.1.138.Final-redhat-00001",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhel-9 based middleware containers",
-          "versions": [
-            {
-              "version": "3.3.4.r1-5",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhel-9 based middleware containers",
-          "versions": [
-            {
-              "version": "3.3.4-4",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhel-9 based middleware containers",
-          "versions": [
-            {
-              "version": "3.3.4-5",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhel-9 based middleware containers",
-          "versions": [
-            {
-              "version": "3.3.4-4",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "rhel-9 based middleware containers",
-          "versions": [
-            {
-              "version": "3.3.4-4",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat amq clients",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of apache camel for spring boot 4",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat build of apicurio registry 3",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat data grid 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat fuse 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 7",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat single sign-on 7",
-          "versions": null
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:red hat build of apache camel for spring boot 4",
-        "product:red hat jboss enterprise application platform 7",
-        "product:red hat jboss enterprise application platform 8",
-        "product:red hat jboss enterprise application platform 8.1.9.ga",
-        "vendor:red hat"
-      ],
-      "active_threat": false,
-      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-93560",
