@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-06T13:14:52+00:00`
+Generated: `2026-12-06T21:50:40+00:00`
 
 ## Executive Summary
 
@@ -283,24 +283,24 @@ Top critical items:
 | Dec 06 | [CVE-2026-143463](https://www.cve.org/CVERecord?id=CVE-2026-143463) | 🆕 New |
 | Dec 06 | [CVE-2026-143464](https://www.cve.org/CVERecord?id=CVE-2026-143464) | 🆕 New |
 | Dec 06 | [CVE-2026-143465](https://www.cve.org/CVERecord?id=CVE-2026-143465) | 🆕 New |
-| Dec 05 | [CVE-2026-144962](https://www.cve.org/CVERecord?id=CVE-2026-144962) | 🆕 New |
-| Dec 05 | [CVE-2026-144591](https://www.cve.org/CVERecord?id=CVE-2026-144591) | 🆕 New |
-| Dec 05 | [CVE-2026-144579](https://www.cve.org/CVERecord?id=CVE-2026-144579) | 🆕 New |
-| Dec 05 | [CVE-2026-145153](https://www.cve.org/CVERecord?id=CVE-2026-145153) | 🆕 New |
-| Dec 05 | [CVE-2026-129974](https://www.cve.org/CVERecord?id=CVE-2026-129974) | 🆕 New |
-| Dec 05 | [CVE-2026-130019](https://www.cve.org/CVERecord?id=CVE-2026-130019) | 🆕 New |
-| Dec 05 | [CVE-2026-144743](https://www.cve.org/CVERecord?id=CVE-2026-144743) | 🆕 New |
-| Dec 05 | [CVE-2026-144884](https://www.cve.org/CVERecord?id=CVE-2026-144884) | 🆕 New |
-| Dec 05 | [CVE-2026-135458](https://www.cve.org/CVERecord?id=CVE-2026-135458) | 🆕 New |
-| Dec 05 | [CVE-2025-2843](https://www.cve.org/CVERecord?id=CVE-2025-2843) | 🆕 New |
-| Dec 05 | [CVE-2026-121827](https://www.cve.org/CVERecord?id=CVE-2026-121827) | 🆕 New |
-| Dec 05 | [CVE-2026-123027](https://www.cve.org/CVERecord?id=CVE-2026-123027) | 🆕 New |
-| Dec 05 | [CVE-2026-125736](https://www.cve.org/CVERecord?id=CVE-2026-125736) | 🆕 New |
-| Dec 04 | [CVE-2026-87887](https://www.cve.org/CVERecord?id=CVE-2026-87887) | 🔴 In CISA KEV |
-| Dec 04 | [CVE-2026-107664](https://www.cve.org/CVERecord?id=CVE-2026-107664) | 🆕 New |
-| Dec 04 | [CVE-2026-107665](https://www.cve.org/CVERecord?id=CVE-2026-107665) | 🆕 New |
-| Dec 04 | [CVE-2026-107666](https://www.cve.org/CVERecord?id=CVE-2026-107666) | 🆕 New |
-| Dec 04 | [CVE-2026-107667](https://www.cve.org/CVERecord?id=CVE-2026-107667) | 🆕 New |
-| Dec 04 | [CVE-2026-107668](https://www.cve.org/CVERecord?id=CVE-2026-107668) | 🆕 New |
-| Dec 04 | [CVE-2026-107669](https://www.cve.org/CVERecord?id=CVE-2026-107669) | 🆕 New |
-| ... | | _and 664 more_ |
+| Dec 06 | [CVE-2026-120361](https://www.cve.org/CVERecord?id=CVE-2026-120361) | 🆕 New |
+| Dec 06 | [CVE-2026-124298](https://www.cve.org/CVERecord?id=CVE-2026-124298) | 🆕 New |
+| Dec 06 | [CVE-2026-129978](https://www.cve.org/CVERecord?id=CVE-2026-129978) | 🆕 New |
+| Dec 06 | [CVE-2026-129979](https://www.cve.org/CVERecord?id=CVE-2026-129979) | 🆕 New |
+| Dec 06 | [CVE-2026-137097](https://www.cve.org/CVERecord?id=CVE-2026-137097) | 🆕 New |
+| Dec 06 | [CVE-2026-112162](https://www.cve.org/CVERecord?id=CVE-2026-112162) | 🆕 New |
+| Dec 06 | [CVE-2026-129841](https://www.cve.org/CVERecord?id=CVE-2026-129841) | 🆕 New |
+| Dec 06 | [CVE-2026-133638](https://www.cve.org/CVERecord?id=CVE-2026-133638) | 🆕 New |
+| Dec 06 | [CVE-2026-133642](https://www.cve.org/CVERecord?id=CVE-2026-133642) | 🆕 New |
+| Dec 06 | [CVE-2026-133644](https://www.cve.org/CVERecord?id=CVE-2026-133644) | 🆕 New |
+| Dec 06 | [CVE-2026-133649](https://www.cve.org/CVERecord?id=CVE-2026-133649) | 🆕 New |
+| Dec 06 | [CVE-2026-133677](https://www.cve.org/CVERecord?id=CVE-2026-133677) | 🆕 New |
+| Dec 06 | [CVE-2026-133679](https://www.cve.org/CVERecord?id=CVE-2026-133679) | 🆕 New |
+| Dec 06 | [CVE-2026-133711](https://www.cve.org/CVERecord?id=CVE-2026-133711) | 🆕 New |
+| Dec 06 | [CVE-2026-133732](https://www.cve.org/CVERecord?id=CVE-2026-133732) | 🆕 New |
+| Dec 06 | [CVE-2026-134747](https://www.cve.org/CVERecord?id=CVE-2026-134747) | 🆕 New |
+| Dec 06 | [CVE-2026-135119](https://www.cve.org/CVERecord?id=CVE-2026-135119) | 🆕 New |
+| Dec 06 | [CVE-2026-80257](https://www.cve.org/CVERecord?id=CVE-2026-80257) | 🆕 New |
+| Dec 06 | [CVE-2026-80334](https://www.cve.org/CVERecord?id=CVE-2026-80334) | 🆕 New |
+| Dec 06 | [CVE-2026-81037](https://www.cve.org/CVERecord?id=CVE-2026-81037) | 🆕 New |
+| ... | | _and 689 more_ |
