@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T21:50:35+00:00",
+  "generated_at": "2026-12-07T03:21:31+00:00",
   "vendor": "_other",
-  "count": 3502,
+  "count": 3503,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -95604,6 +95604,38 @@
         "cpe_count": 1,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-145808",
+      "description": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing chosen repository code.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "huggingface",
+          "product": "transformers",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "5.25.0",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:transformers",
+        "vendor:huggingface"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-4372",
