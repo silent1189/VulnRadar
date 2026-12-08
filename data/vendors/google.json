@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:04:33+00:00",
+  "generated_at": "2026-12-08T04:17:29+00:00",
   "vendor": "google",
   "count": 4262,
   "items": [
@@ -150895,7 +150895,7 @@
     },
     {
       "cve_id": "CVE-2026-58820",
-      "description": "In multiple locations, there is a possible memory safety issue due to integer overflow. This could lead to local escalation of privilege with no additional execution privileges required.",
+      "description": "In multiple locations, there is a possible way to cause an out of bounds read and write due to an integer overflow. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -150904,6 +150904,10 @@
           "vendor": "google",
           "product": "android",
           "versions": [
+            {
+              "version": "17-qpr2",
+              "status": "affected"
+            },
             {
               "version": "17",
               "status": "affected"
