@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T16:35:29+00:00",
+  "generated_at": "2026-12-09T02:34:07+00:00",
   "vendor": "_other",
-  "count": 3510,
+  "count": 3534,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -23573,7 +23573,7 @@
         "shortDescription": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored credentials for the connected databases, read any data accessible through those connections, and export data.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-08-14",
-        "knownRansomwareCampaignUse": "Unknown"
+        "knownRansomwareCampaignUse": "Known"
       },
       "nvd": {
         "cvss_v3_score": 10.0,
@@ -70865,6 +70865,230 @@
       }
     },
     {
+      "cve_id": "CVE-2026-123346",
+      "description": "DCS for Windows contains a path traversal vulnerability in configuration package processing. Crafted ZIP entries within tcpg packages can cause files to be written outside the intended extraction directory, potentially resulting in arbitrary file write and code execution with service privileges.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123422",
+      "description": "DCS for Windows improperly validates inbound classification metadata. Forged inbound labels may be propagated and re-signed during reply or forward operations, causing attacker-controlled classification metadata to appear cryptographically authentic.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123451",
+      "description": "Fortra DCS for Windows allows a local user to influence AutoDiscovery endpoint configuration and cause a LocalSystem service to authenticate to an attacker-controlled endpoint. This may result in exposure or relay of machine-account authentication.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123452",
+      "description": "A local privilege escalation vulnerability exists in the Fortra DCS for Windows installer. During maintenance or reinstall operations, an elevated MSI custom action exports registry data to a predictable temporary registry file in a user-writable directory and later imports the file as SYSTEM. A local attacker who can invoke or race the maintenance workflow can replace the temporary file before import, resulting in arbitrary registry modifications with SYSTEM privileges. Successful exploitation can lead to SYSTEM code execution or persistence.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123454",
+      "description": "Fortra DCS for Windows uses default Windows credentials when polling administrator-configured ConfigFileURI locations for configuration updates. When a configuration source is configured as an untrusted or plaintext HTTP endpoint, the Enterprise Client Service running as LocalSystem may automatically authenticate to the remote system. An attacker controlling or intercepting the endpoint can obtain machine-account NetNTLM authentication and potentially relay it to other services where relay protections are not enforced.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123456",
+      "description": "Fortra DCS for Windows contains an insecure password-delivery mechanism in password-protected attachment workflows. When configured to use header-based password storage, attachment passwords are serialized into outgoing email header material. Depending on configuration, passwords may be stored in plaintext or protected using a configured encryption key. Mail intermediaries, logging systems, forwarding infrastructure, or other parties with access to message header data may obtain attachment passwords and access protected content.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-123457",
+      "description": "Fortra DCS for Windows opens Office attachments through COM automation when applying attachment password protection. The automation workflow does not explicitly disable Office macros before opening untrusted documents. A specially crafted macro-enabled Office attachment may execute active content during password-protection processing when Office security policy permits macro execution. Successful exploitation may result in code execution in the security context of the user performing the operation.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "fortra",
+          "product": "dcs for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "7.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dcs for windows",
+        "vendor:fortra"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2023-0678",
       "description": "Missing Authorization in GitHub repository phpipam/phpipam prior to v1.5.1.",
       "cvss_score": 7.5,
@@ -88288,6 +88512,74 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-102285",
+      "description": "Apollo Router Core is a configurable graph router written in Rust to run a federated supergraph using Apollo Federation 2. From 2.0.0 until 2.10.5 and 2.16.1, demand control in Apollo Router can be bypassed when it estimates operation cost. In enforce mode, demand control estimates an operation's cost before execution and rejects operations whose estimate exceeds a configured maximum, sizing list fields from the slicing arguments named by the @listSize directive, such as first, which are read from the client's operation. Negative slicing values were used unchanged and contributed a negative amount to the estimate. Because the costs of sibling fields are summed, a client can include a negative-sized selection that offsets the cost of an otherwise expensive operation and brings the total estimate below the configured maximum, while the expensive portion of the operation still executes. Separately, a configured list_size above the signed 32-bit integer range could wrap to a negative value with the same effect. Only operators who have enabled the opt-in demand control feature in enforce mode are affected. This issue is fixed in versions 2.10.5 and 2.16.1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apollographql",
+          "product": "router",
+          "versions": [
+            {
+              "version": ">= 2.0.0, < 2.10.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.11.0, < 2.16.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:router",
+        "vendor:apollographql"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-102287",
+      "description": "Apollo Router is a configurable graph router written in Rust to run a federated supergraph using Apollo Federation 2. From 1.8.0 until 2.10.5 and 2.16.1, the Apollo Router query planner enters unbounded recursion when an operation contains two nested @defer inline fragments that share an identical label value, resulting in a stack overflow and abnormal termination of the affected Router process. Any party able to submit a GraphQL operation to a supergraph served with @defer support enabled through enable_defer, which is enabled by default, can trigger the condition, requiring no privileges beyond the ability to submit operations and no authentication when the endpoint permits unauthenticated access. Termination of the Router process may disrupt service availability for that instance until it is restarted or otherwise recovers, depending on the deployment's fault tolerance configuration. The issue does not permit unauthorized data access, data modification, or code execution. This issue is fixed in versions 2.10.5 and 2.16.1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apollographql",
+          "product": "router",
+          "versions": [
+            {
+              "version": ">= 1.8.0, < 2.10.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.11.0, < 2.16.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:router",
+        "vendor:apollographql"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2023-42495",
@@ -113642,6 +113934,195 @@
       }
     },
     {
+      "cve_id": "CVE-2026-136811",
+      "description": "On affected VeloCloud Edge software, Remote Diagnostics does not correctly validate the input of certain remote diagnostic tests. An authenticated user with access to Remote Diagnostics either via API calls or VeloCloud Orchestrator GUI can send a specially crafted request to execute arbitrary operating-system commands on the affected Edge device. Successful exploitation gives the attacker full control of the targeted Edge, including the ability to read sensitive data, modify software and configuration, intercept or redirect network traffic, and disrupt Edge availability.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "arista networks",
+          "product": "velocloud edge",
+          "versions": [
+            {
+              "version": "7.0.0.0",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "6.4.0.0",
+              "lessThanOrEqual": "6.4.2.0",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "6.1.0.0",
+              "lessThanOrEqual": "6.1.5.0",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "5.4.0",
+              "lessThan": "5.5.0",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "5.2.0",
+              "lessThanOrEqual": "5.2.7.2",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "1.0.0",
+              "lessThan": "5.2.0",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:velocloud edge",
+        "vendor:arista networks"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136812",
+      "description": "A missing access-control check on the NGFW Reports RPC interface may allow a network-reachable, low-privileged authenticated user with access to Reports to escalate its privilege to potentially expose or alter report data or disrupt the reporting services.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "arista networks",
+          "product": "arista edge threat management - arista ng firewall",
+          "versions": [
+            {
+              "version": "1.0.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "17.5.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arista edge threat management - arista ng firewall",
+        "vendor:arista networks"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136813",
+      "description": "Improper input validation in the NGFW DaemonManager interface may allow a network-reachable, highly privileged authenticated user to execute unauthorized operating system commands, potentially exposing sensitive information, modifying system data, or disrupting system operation.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "arista networks",
+          "product": "arista edge threat management - arista ng firewall",
+          "versions": [
+            {
+              "version": "1.0.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "17.5.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arista edge threat management - arista ng firewall",
+        "vendor:arista networks"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136815",
+      "description": "A Captive Portal custom-handler flaw may let an unauthenticated remote attacker access or alter information or disrupt the service.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "arista networks",
+          "product": "arista edge threat management - arista ng firewall",
+          "versions": [
+            {
+              "version": "1.0.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "17.5.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arista edge threat management - arista ng firewall",
+        "vendor:arista networks"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136817",
+      "description": "On affected versions of the Arista Edge Threat Management - Arista Next Generation Firewall (NGFW), an authenticated administrator with access to the NGFW Administration Interface can perform a command injection via a malformed backup file, resulting in full compromise of the NGFW system.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "arista networks",
+          "product": "arista edge threat management - arista ng firewall",
+          "versions": [
+            {
+              "version": "1.0.0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "17.5.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:arista edge threat management - arista ng firewall",
+        "vendor:arista networks"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-16812",
       "description": "VeloCloud Orchestrator (VCO) on-prem has a security issue where this issue may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.\n\n\n\n\nThis functionality was intended to be for internal use only and is not intended to be remotely accessible.\n\n\n\n\nHosted and Dedicated versions of VCO have already been patched in advance of this notice going out.\n\n\n\n\nThis issue was discovered externally and is known to be actively exploited.",
       "cvss_score": 10.0,
@@ -115619,6 +116100,102 @@
         "cpe_count": 1,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-136270",
+      "description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "the gnu c library",
+          "product": "glibc",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.2",
+              "lessThanOrEqual": "2.44",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:glibc",
+        "vendor:the gnu c library"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146837",
+      "description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "the gnu c library",
+          "product": "glibc",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.0",
+              "lessThan": "*",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:glibc",
+        "vendor:the gnu c library"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146838",
+      "description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "the gnu c library",
+          "product": "glibc",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.0",
+              "lessThanOrEqual": "2.44",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:glibc",
+        "vendor:the gnu c library"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-19499",
@@ -139489,6 +140066,102 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-144222",
+      "description": "A maliciously crafted script or add-in, when executed in the Autodesk Fusion desktop application, can trigger an Exposed Dangerous Method or Function vulnerability through an exposed text command. A malicious actor may leverage this vulnerability to obtain a valid authentication token and establish an authenticated web session in the context of the affected user.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "autodesk",
+          "product": "fusion",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2706.1.14",
+              "lessThan": "2707.1.23",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fusion",
+        "vendor:autodesk"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144223",
+      "description": "An unauthenticated local process, when accessing the embedded WebView debugging interface in the Autodesk Fusion desktop application, can trigger an Improper Access Control vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary JavaScript within the WebView, read local files, or obtain authentication tokens associated with the current user.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "autodesk",
+          "product": "fusion",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2706.1.14",
+              "lessThan": "2707.1.23",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fusion",
+        "vendor:autodesk"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144308",
+      "description": "A maliciously crafted webpage, when visited by a user with the Autodesk Fusion desktop application running, can trigger an Information Exposure vulnerability in the application's local WebSocket service. A malicious actor may leverage this vulnerability to obtain authentication tokens, access sensitive information, or perform unauthorized file operations in the context of the current user.",
+      "cvss_score": 8.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "autodesk",
+          "product": "fusion",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2706.1.14",
+              "lessThan": "2707.1.23",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fusion",
+        "vendor:autodesk"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-4344",
@@ -194869,6 +195542,70 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137830",
+      "description": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "harman international",
+          "product": "heos firmware (aios-6)",
+          "versions": [
+            {
+              "lessThan": "3.139.175",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:heos firmware (aios-6)",
+        "vendor:harman international"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-143944",
+      "description": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "harman international",
+          "product": "heos firmware (aios-6)",
+          "versions": [
+            {
+              "lessThan": "3.139.175",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:heos firmware (aios-6)",
+        "vendor:harman international"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-137950",
       "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nks WP Responsive Tabs horizontal vertical and accordion Tabs responsive-horizontal-vertical-and-accordion-tabs allows Stored XSS.This issue affects WP Responsive Tabs horizontal vertical and accordion Tabs: from n/a before 1.6.32.",
       "cvss_score": 7.1,
@@ -195671,6 +196408,44 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146406",
+      "description": "OpenCloud Web is the Vue.js and TypeScript web user interface for OpenCloud. Prior to versions 4.0.10, 7.2.6, 9.1.1, and 9.2.0 on the affected OpenCloud release lines, an authenticated attacker can share an HTML file containing specially crafted JavaScript and instruct another user to use a manually edited browser URL to open it in the integrated PDF viewer. The specially crafted JavaScript then executes in the context of the attacked user and, depending on the browser execution context and file-sharing permissions, could access local storage, access tokens, or other private data. This issue is fixed in versions 4.0.10, 7.2.6, 9.1.1, and 9.2.0.",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "opencloud-eu",
+          "product": "web",
+          "versions": [
+            {
+              "version": "< 4.0.10",
+              "status": "affected"
+            },
+            {
+              "version": ">= 5.0.0, < 7.2.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.0.0, < 9.1.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:web",
+        "vendor:opencloud-eu"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-146659",
       "description": "Asari before 2.1.14 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying a malicious -p/--parameters file parsed with yaml.Loader. Attackers can embed python/object/apply tags in a shared parameters file that update_params_from_CLI() parses, executing commands with the victim's privileges.",
       "cvss_score": 8.5,
@@ -195733,6 +196508,38 @@
       ],
       "active_threat": false,
       "probability_score": 0.00445
+    },
+    {
+      "cve_id": "CVE-2026-147585",
+      "description": "JaVers javers-persistence-redis 7.8.0 contains a deserialization of untrusted data vulnerability in JaversRedisRepository.getHeadId() that passes the raw jv_head_id Redis key value to SerializationUtils.deserialize() without a type allow-list. Attackers with write access to the Redis instance can store a serialized gadget chain under jv_head_id, triggering code execution in the application JVM when javers.commit() runs.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "javers",
+          "product": "javers-persistence-redis",
+          "versions": [
+            {
+              "version": "7.8.0",
+              "lessThanOrEqual": "7.8.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:javers-persistence-redis",
+        "vendor:javers"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-14544",
@@ -210572,17 +211379,17 @@
     },
     {
       "cve_id": "CVE-2026-64849",
-      "description": "MLflow is an open source AI engineering platform for agents, large language models, and machine learning models. Starting in 3.3.0 and prior to 3.15.0, the POST /api/2.0/mlflow/webhooks/{id}/test endpoint (accessible without credentials when server authentication is not enabled) calls _validate_webhook_url() in mlflow/utils/validation.py only for the original URL while mlflow/webhooks/delivery.py follows redirects and re-resolves the hostname without pinning the validated address, allowing attackers to reach internal or cloud metadata services and receive response_status and response_body. The unauthenticated attack scenario described here applies to deployments without authentication. With MLflow\u2019s built-in basic authentication enabled, requests to this endpoint require valid credentials; this issue does not itself bypass authentication. This issue is fixed in version 3.15.0.",
-      "cvss_score": 9.3,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "description": "MLflow is an open source AI engineering platform for agents, large language models, and machine learning models. Starting in 3.10.0 and prior to 3.15.0, the POST /api/2.0/mlflow/webhooks/{id}/test endpoint (accessible without credentials when server authentication is not enabled) calls _validate_webhook_url() in mlflow/utils/validation.py only for the original URL while mlflow/webhooks/delivery.py follows redirects and re-resolves the hostname without pinning the validated address, allowing attackers to reach internal or cloud metadata services and receive response_status and response_body. The unauthenticated attack scenario described here applies to deployments without authentication. With MLflow\u2019s built-in basic authentication enabled, requests to this endpoint require valid credentials; this issue does not itself bypass authentication. This issue is fixed in version 3.15.0.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "mlflow",
           "product": "mlflow",
           "versions": [
             {
-              "version": ">= 3.3.0, < 3.15.0",
+              "version": ">= 3.10.0, < 3.15.0",
               "status": "affected"
             }
           ]

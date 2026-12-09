@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T16:35:29+00:00",
+  "generated_at": "2026-12-09T02:34:07+00:00",
   "vendor": "mongodb",
-  "count": 160,
+  "count": 185,
   "items": [
     {
       "cve_id": "CVE-2025-11575",
@@ -4060,6 +4060,974 @@
       }
     },
     {
+      "cve_id": "CVE-2026-141604",
+      "description": "A flaw in MongoDB's aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structures during query optimization when operating on large constant arrays, without enforcing memory limits. This can exhaust mongod process memory, leading to an out-of-memory condition and server termination, resulting in denial of service.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141607",
+      "description": "MongoDB Server contains a type confusion weakness in its embedded JavaScript engine's handling of method receiver validation. An authenticated user with read access can exercise this weakness through server-side JavaScript evaluation to cause a denial of service via server process crash.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141609",
+      "description": "A use-after-free flaw exists in the WiredTiger storage engine component of MongoDB Server. An authenticated user with administrative privileges can cause an internal data structure to be freed without clearing a global reference, allowing subsequent operations to dereference freed memory. This can result in a server crash, impacting availability, and writes of controlled values into freed heap memory.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141613",
+      "description": "A missing resource-consumption limit in MongoDB Server's index key generation path allows an authenticated user with ordinary read-write privileges on their own database to cause unbounded memory allocation while an index is being built over data they control. The resulting memory exhaustion terminates the server process, and in replicated deployments the affected operation is retried automatically after restart, producing a repeating outage that requires operator intervention to clear. There is no impact on the confidentiality or integrity of data.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141615",
+      "description": "An incorrect authorization weakness in MongoDB Server's sharding administration commands may allow an authenticated user holding certain cluster- or sharding-management privileges, but no read privilege on the target data, to obtain literal stored field values from collections they are not authorized to read. Exploitation requires valid credentials and network access to the deployment. The issue affects confidentiality only; data integrity and availability are not impacted.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141617",
+      "description": "A crafted BSON document containing a time-series bucket with a forged control.count field can cause a mongod process crash when processed through the SBE (Slot-Based Execution) time-series decompression path. An authenticated user with basic read-write privileges can insert a bucket document where the control.count value does not match the actual number of measurements encoded in the BSONColumn data, and then trigger decompression via an aggregation pipeline. When the slow decompression path is exercised, an unconditionally fatal invariant check detects the count mismatch and aborts the mongod process, resulting in a denial of service.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141618",
+      "description": "A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored account. A party that holds a client certificate and key issued by a certificate authority the server trusts, where the certificate names such a role, may therefore use that role and any roles it inherits from network locations the restriction was meant to exclude. This may result in unintended access to or unintended modification of data governed by those roles.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141620",
+      "description": "An incorrect authorization weakness in an administrative database command interface of MongoDB Server may permit a user holding certain cluster-level administrative privileges to remove collections in databases for which they hold no permissions, including internal ones that are normally protected from removal. This may result in unintended loss of data and may leave the deployment unable to authenticate any account until an operator intervenes.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141621",
+      "description": "A document containing repeated top-level field names can be stored by a user holding ordinary write privileges on a replica set. Because the replicated change record identifies the field by name only, the members of the set apply it inconsistently. This may result in members of the set holding different data for the same record, and may cause members to shut down and the set to stop accepting writes until an operator intervenes.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141622",
+      "description": "MongoDB Server does not mark authentication material carried inside the initial connection handshake as sensitive, so that material can be returned in clear text through diagnostic command output. A user holding a cluster monitoring privilege may obtain another user's authentication credential and reuse it. This may result in unintended access to information and in the other user's privileges being obtained.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141625",
+      "description": "An inconsistency in how an aggregation stage specification is read by the permission check and by the query execution path may allow a user with only basic monitoring-level database privileges to cause the server to return the contents of collections that user is not permitted to read, including internal server collections. The information returned may include stored authentication material and internal signing keys, and possession of such a key may allow a party with network access to submit a signed logical-time value that the server accepts.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141626",
+      "description": "An inconsistent ordering comparison in the document update execution path of MongoDB Server can cause the same array element to be processed twice, triggering an internal consistency check that terminates the server process. A user authenticated with ordinary write privileges on a single collection may be able to cause the server to become unavailable by issuing one update request.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141627",
+      "description": "A flaw in the query engine's plan compilation for aggregation pipelines allows an unexpected value type to reach an internal consistency check. A user with only basic read privileges can submit a single aggregation request that causes the server process to terminate, which may make the database unavailable to all clients served by that process.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141628",
+      "description": "MongoDB Server may be subject to a null pointer dereference in its database profiling and slow-query filtering component. A user holding profiling-configuration privileges on a single database can store a filter whose later evaluation relies on an internal context that is no longer set, which may cause the server process to terminate and become unavailable.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141634",
+      "description": "MongoDB Server may incorrectly compute the privileges required by certain aggregation pipelines, so that a read of collection data performed by a later stage of the pipeline is never covered by an authorization check. An authenticated user holding only collection metadata privileges may therefore obtain document contents they are not authorized to read, which may result in unintended access to data.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141636",
+      "description": "A missing limit on the size of client-supplied input to a server session management component may allow a user with basic database access, after authenticating, to cause the server to retain an ever-growing amount of data in memory and to perform unbounded background cleanup work. This may cause the server to consume excessive memory and processing resources and become unavailable.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.40",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.50",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141639",
+      "description": "A combination of options accepted by a database maintenance command in MongoDB Server is not consistently checked against the validation behaviour that is finally selected, allowing an internal consistency check in the storage engine layer to be reached. A user holding only database-scoped maintenance privileges may cause the server process to terminate, which may make the server unavailable until it is restarted.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141641",
+      "description": "An authorization flaw in the MongoDB Server aggregation framework can let an authenticated user who may read only a view also read documents and fields that the view is set up to hide in its underlying collection. This may result in unintended access to data that a database view was configured to restrict.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141642",
+      "description": "An incorrect authorization issue in the MongoDB Server aggregation engine can cause a view's filtering stages to be skipped when the view is reached indirectly through another view. An authenticated user with basic read privileges on such a view may then see documents and fields that the view is meant to hide, resulting in unintended access to data.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141644",
+      "description": "An unchecked return value in the server's X.509 distinguished-name parsing, reached during X.509 certificate authentication, lets an unauthenticated party with network access cause the server process to terminate. This affects servers that use X.509-capable cluster authentication and accept client connections without a certificate. It may cause the server to become unavailable.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141645",
+      "description": "A heap buffer overflow caused by integer wraparound in the MongoDB Server's decompression of compressed time-series column data may allow an authenticated user with basic read-write privileges on a database to overwrite server heap memory. The server process then terminates, making the server unavailable to all clients until it is restarted.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-141646",
+      "description": "A NULL pointer dereference in the MongoDB Server time series collection creation path allows an authenticated user with permission to create or insert into a collection to crash the server process. This may cause the server to become unavailable to all connected clients until it is restarted.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "9.0",
+              "lessThan": "9.0.9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "8.3.0",
+              "lessThan": "8.3.18",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-144282",
       "description": "The MongoDB Spark Connector has an insufficiently protected credentials weakness in its catalog table metadata. When the connection string with embedded credentials is set on the catalog, a Spark SQL user with basic privileges can read table metadata and see that connection string in plaintext. The result may be unintended disclosure of the configured database username and password.",
       "cvss_score": 7.1,
@@ -4151,6 +5119,114 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-147581",
+      "description": "A missing authentication check for a diagnostic command in MongoDB Server lets an unauthenticated party with network access to the server tie up server threads and connection slots for a duration it chooses. The tied-up resources stay held after the party disconnects. This may make the server unavailable to new connections, including administrative ones, until an operator intervenes or the server is restarted.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.39",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.49",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-147582",
+      "description": "A missing authentication check in the sharding component of MongoDB Server lets an unauthenticated client set internal logical time values that only cluster members should set. A client with network access to a shard or config server can send these values. This may make routed reads, writes and administrative operations unavailable for all users. Service returns only when all nodes are stopped and restarted together, and in some cases only after a manual repair. Replica sets that are not part of a sharded cluster, and standalone mongod instances, are not affected.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.39",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "7.0",
+              "lessThan": "7.0.49",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-147583",
+      "description": "A NULL pointer dereference in the MongoDB Server command reply handling can be triggered by an unauthenticated network client on a mongod node where sharding is not initialized, such as a standalone or replica-set member. This may cause the server process to terminate, making it unavailable until it restarts.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0",
+              "lessThan": "8.0.39",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-14881",

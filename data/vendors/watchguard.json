@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T16:35:29+00:00",
+  "generated_at": "2026-12-09T02:34:07+00:00",
   "vendor": "watchguard",
-  "count": 136,
+  "count": 165,
   "items": [
     {
       "cve_id": "CVE-2024-1417",
@@ -1195,6 +1195,206 @@
       }
     },
     {
+      "cve_id": "CVE-2026-103596",
+      "description": "A server-side request forgery (SSRF) vulnerability in Fireware OS's WebFTP proxy allows a remote attacker operating a malicious FTP server to cause the Firebox to attempt connections to arbitrary internal network addresses by returning a specially crafted response when a user connects to the attacker's server through WebFTP.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-103599",
+      "description": "A missing input validation vulnerability in Fireware OS's FTP proxy allows a remote, unauthenticated attacker operating a malicious FTP server to redirect the proxy's data channel to an internal network address by returning a specially crafted response, provided a client behind the firewall connects to the attacker's server.",
+      "cvss_score": 8.9,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-103632",
+      "description": "A type confusion vulnerability in Fireware OS's SIP/H.323 proxy allows a remote, unauthenticated attacker to crash the proxy or misdirect media traffic by sending specially crafted network traffic.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-103633",
+      "description": "An incorrect calculation of buffer size vulnerability in the WatchGuard Fireware OS H.323 proxy allows a remote, unauthenticated attacker to cause a denial of service by sending specially crafted, fragmented H.323 network traffic.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-111107",
       "description": "A NULL pointer dereference vulnerability in WatchGuard Fireware OS\u2019s management interface allows a remote, unauthenticated attacker with network access to the management interface to crash the management service by sending a specially crafted login request. Repeated exploitation terminates all active administrator sessions and in-progress management operations and can prevent management of the device. Traffic processing is not affected.",
       "cvss_score": 8.7,
@@ -1599,6 +1799,454 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-129093",
+      "description": "An improper authentication vulnerability in the WatchGuard System Manager (WSM) Management Server and other WSM servers allows a remote, unauthenticated attacker with network access to the server to modify logging and service settings, read stored Log Server encryption keys, and obtain CA-signed certificates with their private keys by sending specially crafted requests.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard system manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "semver",
+              "lessThan": "2026.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard system manager",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129106",
+      "description": "An out-of-bounds write vulnerability in the FireCluster kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module\u2019s interface. The attacker must first be able to run code as an unprivileged process on the device.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129112",
+      "description": "An injection vulnerability in the WatchGuard System Manager (WSM) Management Server allows a remote authenticated attacker with network access to the management server to create an account with the Super Administrator role by sending specially crafted requests.",
+      "cvss_score": 9.4,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard system manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "semver",
+              "lessThan": "2026.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard system manager",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129183",
+      "description": "A stack-based buffer overflow vulnerability in Fireware OS's Management Server connection allows an unauthenticated attacker with an on-path network position between a managed Firebox and its Management Server to crash the management connection process and potentially execute arbitrary code with root privileges by sending a specially crafted response.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "*"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129184",
+      "description": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker who has a copy of a trusted peer's certificate to bypass IKEv1 peer authentication and impersonate that peer by sending a specially crafted IKEv1 authentication message.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129189",
+      "description": "A use-after-free vulnerability in Fireware OS's Management Server connection allows an unauthenticated attacker with an on-path network position between a managed Firebox and its Management Server to crash the management connection process and potentially execute arbitrary code with root privileges by sending a specially crafted response.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133164",
+      "description": "A heap overflow vulnerability in WatchGuard Fireware OS's IKE daemon (iked) allows a remote, unauthenticated attacker to read out-of-bounds heap memory and potentially execute code by sending a specially crafted IKEv2 message.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133504",
+      "description": "An out-of-bounds write vulnerability in the Multi-WAN kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module\u2019s management interface. The attacker must first be able to run code as an unprivileged process on the device.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133507",
+      "description": "An out-of-bounds write vulnerability in the IP Spoofing kernel module of WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message to the module\u2019s management interface. The attacker must first be able to run code as an unprivileged process on the device.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133517",
+      "description": "A double free and use-after-free vulnerability in the kernel netlink processing in WatchGuard Fireware OS allows a local, non-root process on the Firebox to execute code with kernel privileges by sending a specially crafted message. The attacker must first be able to run code as an unprivileged process on the device.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133523",
+      "description": "A race condition and use-after-free vulnerability in Fireware OS's PPTP GRE passthrough feature allows a remote, unauthenticated attacker to corrupt kernel memory and create a denial-of-service condition by sending specially crafted requests.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-138697",
@@ -3784,6 +4432,626 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-142128",
+      "description": "Multiple vulnerabilities in how Fireware OS handles responses from a Management Server connection allow an attacker who can impersonate a management server for a centrally managed Firebox to create a Denial of Service condition with a specially crafted response. Repeated exploitation prevents the Firebox from receiving configuration, certificate and license updates from its management server.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142380",
+      "description": "A NULL pointer dereference vulnerability in the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to crash the iked process and disrupt all VPN tunnels on the Firebox by sending a specially crafted IKEv1 message.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142437",
+      "description": "A missing authorization vulnerability in the Fireware OS command line interface (CLI) allows an authenticated attacker with read-only (status) credentials to perform a limited set of state-changing administrative actions by running specific CLI commands.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:H",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142458",
+      "description": "A stack-based buffer overflow vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to crash the iked process, disrupting VPN connections, by sending a specially crafted IKEv1 Aggressive Mode message.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142464",
+      "description": "An out-of-bounds write vulnerability in Fireware OS's FQDN policy feature allows a remote, unauthenticated attacker to crash the FQDN resolution service and disrupt FQDN-based policies by sending a specially crafted DNS message through the Firebox.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142482",
+      "description": "A memory leak vulnerability in the Fireware OS Management Web UI allows a remote, unauthenticated attacker with access to the management interface to exhaust memory and crash the Web UI backend by sending repeated specially crafted login requests.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142510",
+      "description": "A stack-based buffer overflow vulnerability in Fireware OS's SIP proxy allows a remote, unauthenticated attacker to crash the proxy by sending a specially crafted SIP message through a policy that uses the SIP proxy.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142511",
+      "description": "A missing authentication vulnerability in WatchGuard System Manager's Management Server agent interface allows a remote, unauthenticated attacker to retrieve sensitive configuration data and modify server configuration or credential store entries through an exposed management endpoint.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard system manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "semver",
+              "lessThan": "2026.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard system manager",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142577",
+      "description": "A format string vulnerability in Fireware OS's management CLI MUVPN export command allows a remote, authenticated low-privilege (read-only) user to trigger memory disclosure and potentially achieve code execution by submitting a specially crafted request.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142602",
+      "description": "A stack-based buffer overflow vulnerability in the IKE daemon (iked) of WatchGuard Fireware OS allows a remote attacker holding a certificate that chains to a trusted CA to cause a denial of service or potentially execute arbitrary code by presenting a specially crafted certificate during IKEv1 certificate-based authentication.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142605",
+      "description": "A type confusion vulnerability in the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to cause an out-of-bounds write and crash the process by presenting a specially crafted certificate during IKE negotiation.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142606",
+      "description": "An out-of-bounds read vulnerability in the IKEv1 processing of the WatchGuard Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker to cause the daemon to read memory beyond the bounds of a received network packet by sending a specially crafted IKEv1 message, potentially resulting in a denial of service.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142619",
+      "description": "An improper error handling vulnerability in Fireware OS's license update process allows an attacker positioned on-path between the device and the WatchGuard licensing systems to erase all of a device's feature-key licenses by returning a specially crafted response.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:L",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-18105",
@@ -7175,6 +8443,56 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-93887",
+      "description": "A heap overflow vulnerability in Fireware OS's IKEv2 EAP-MSCHAPv2 authentication process allows a remote, unauthenticated attacker to execute arbitrary code by sending specially crafted network traffic.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2025.1",
+              "versionType": "custom",
+              "lessThan": "2026.5"
+            },
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.12.5"
+            }
+          ]
+        },
+        {
+          "vendor": "watchguard",
+          "product": "fireware os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.0",
+              "versionType": "custom",
+              "lessThan": "12.5.23"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:fireware os",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-93911",
