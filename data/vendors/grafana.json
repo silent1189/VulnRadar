@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:25:23+00:00",
+  "generated_at": "2026-12-10T06:50:39+00:00",
   "vendor": "grafana",
-  "count": 66,
+  "count": 67,
   "items": [
     {
       "cve_id": "CVE-2022-23498",
@@ -4200,6 +4200,111 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-88965",
+      "description": "Grafana's signup completion endpoint did not verify that the caller controlled the email address supplied in the request. On an instance where user signup is enabled, an unauthenticated attacker could complete signup for an address they did not control: no verification code was required unless email verification was enabled, and when it was, a code previously issued for that address was accepted even if it had already been used or revoked. Where a pending organization invitation existed for that address, the attacker was granted the invited role, up to Organization Administrator, in the inviting organization without possessing the invitation code, and received an authenticated session in the same response. Where the new account already belonged to the inviting organization, the invitation was consumed without granting any role, so the intended recipient could no longer accept it. Instances where user signup is disabled, which is the default configuration, are not affected.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana oss",
+          "versions": [
+            {
+              "lessThanOrEqual": "12.3.11",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.4.17",
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.0.15",
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.1.12",
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.2.8",
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.3.3",
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "grafana",
+          "product": "grafana enterprise",
+          "versions": [
+            {
+              "lessThanOrEqual": "12.3.11",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.4.17",
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.0.15",
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.1.12",
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.2.8",
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "13.3.3",
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grafana enterprise",
+        "product:grafana oss",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-88967",

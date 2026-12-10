@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:25:23+00:00",
+  "generated_at": "2026-12-10T06:50:39+00:00",
   "vendor": "f5",
-  "count": 234,
+  "count": 240,
   "items": [
     {
       "cve_id": "CVE-2022-1388",
@@ -13151,6 +13151,201 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129557",
+      "description": "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway\u2019s complete generated NGINX configuration, including listener TLS private keys, from the control plane\u2019s gRPC API. The attacker may also modify or clear the affected Gateway\u2019s NGINX configuration and disrupt traffic through that Gateway.\n\n\n\n\n\nImpact:\nAn authenticated attacker may retrieve another Gateway\u2019s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. \n\nThe outage affects the managed NGINX data plane, not the NGF controller itself. \n\nThis is a control plane issue.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "nginx gateway fabric",
+          "versions": [
+            {
+              "lessThan": "2.9.2",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "*",
+              "status": "unaffected",
+              "version": "1.5.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx gateway fabric",
+        "vendor:f5"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-133570",
+      "description": "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.\n\nImpact\nAn authenticated attacker may execute code with the privileges of the NGINX proxy process on the shared Gateway's data plane. This may allow the attacker to modify the proxy's configuration and read other tenants' TLS private keys available to the proxy, including keys from Kubernetes Secrets the attacker cannot read through the Kubernetes API. The attacker may also be able to disrupt traffic.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "nginx gateway fabric",
+          "versions": [
+            {
+              "lessThan": "2.9.2",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "*",
+              "status": "unaffected",
+              "version": "1.5.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx gateway fabric",
+        "vendor:f5"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136269",
+      "description": "Description\n\nA vulnerability in NGINX Gateway Fabric (NGF) may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to disrupt the Gateway\u2019s data-plane configuration and interfere with other tenants\u2019 traffic. NGF validates the syntax of regular-expression paths (RegularExpression) but does not prevent a route from defining NGINX variables that are shared across routes on the same Gateway.\n\nImpact\n\nAn authenticated attacker may prevent NGF from applying configuration updates to the NGINX instances serving the shared Gateway. If those instances restart, the affected Gateway may stop serving traffic. The attacker may also cause requests on other tenants\u2019 routes to use incorrect Host headers, cause WebSocket upgrades to fail, or disable JWT authorization on affected NGINX Plus routes (in NGF 2.7.0 and later). The outage affects the managed NGINX data plane, not the NGF controller itself. No data disclosure was demonstrated. This is a control plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "nginx gateway fabric",
+          "versions": [
+            {
+              "lessThan": "2.9.2",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "*",
+              "status": "unaffected",
+              "version": "1.5.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx gateway fabric",
+        "vendor:f5"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144316",
+      "description": "Description\nNGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.\n\nImpact:\nAn authenticated attacker may run a workload under the control plane\u2019s ServiceAccount. On a default installation, this may allow the attacker to read Secrets across the cluster and modify workloads, potentially disrupting services.\u00a0The deployment workload created by the attacker may remain after the Gateway and NginxProxy configuration are deleted.\u00a0This is a control plane issue.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "nginx gateway fabric",
+          "versions": [
+            {
+              "lessThan": "2.9.2",
+              "status": "affected",
+              "version": "2.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "*",
+              "status": "unaffected",
+              "version": "1.5.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx gateway fabric",
+        "vendor:f5"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "description": "Description:\nWhen the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+      "cvss_score": 6.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "f5 ai guardrails and red team",
+          "versions": [
+            {
+              "lessThan": "10.160.5.1",
+              "status": "affected",
+              "version": "10.102.0.7",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": true,
+      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "matched_terms": [
+        "product:f5 ai guardrails and red team",
+        "vendor:f5"
+      ],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-144435",
+        "vendorProject": "F5",
+        "product": "AI Guardrails and Red Team",
+        "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-23",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-144468",
       "description": "NGINX Unit 1.29.0 through 1.35.0 and the FreeUnit fork before 1.37.2 contain an OS command injection vulnerability in the tools/setup-unit helper, where unit_cmd() takes the unitd command line from the bracketed text in the title of any process whose ps output contains 'unit: main', without checking who owns that process. unit_sock_find() and unit_ctl_welcome() run that text as a command, and from 1.31.0 unit_restart() passes it to eval. Local unprivileged users can start a process titled like the unitd main process, so that an administrator who runs setup-unit as root, for example 'setup-unit ctl' without -s, 'sock find' or 'restart', executes a program or shell commands chosen by the attacker as root.",
       "cvss_score": 7.0,
@@ -13203,6 +13398,81 @@
         ],
         "cpe_count": 0,
         "reference_count": 9
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "big-ip",
+          "versions": [
+            {
+              "lessThan": "21.1.0.4.0.48.3-EHF",
+              "status": "affected",
+              "version": "21.1.0",
+              "versionType": "custom"
+            },
+            {
+              "changes": [
+                {
+                  "at": "17.5.1.11.0.177.12-EHF",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "17.5.1.10.0.104.35-EHF",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "*",
+              "status": "affected",
+              "version": "17.5.0",
+              "versionType": "custom"
+            },
+            {
+              "changes": [
+                {
+                  "at": "17.1.3.7.0.57.4-EHF",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "17.1.3.6.0.17.20-EHF",
+                  "status": "unaffected"
+                }
+              ],
+              "lessThan": "*",
+              "status": "affected",
+              "version": "17.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": true,
+      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "matched_terms": [
+        "product:big-ip",
+        "vendor:f5"
+      ],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-145717",
+        "vendorProject": "F5",
+        "product": "BIG-IP APM",
+        "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-12",
+        "knownRansomwareCampaignUse": "Unknown"
       }
     },
     {

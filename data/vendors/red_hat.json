@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:25:23+00:00",
+  "generated_at": "2026-12-10T06:50:39+00:00",
   "vendor": "red_hat",
-  "count": 387,
+  "count": 394,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -82857,10 +82857,10 @@
       "affected": [
         {
           "vendor": "red hat",
-          "product": "red hat advanced cluster security for kubernetes 4.11",
+          "product": "red hat advanced cluster security for kubernetes 4.10",
           "versions": [
             {
-              "version": "1792492060",
+              "version": "1793184257",
               "lessThan": "*",
               "versionType": "rpm",
               "status": "unaffected"
@@ -82869,10 +82869,10 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat advanced cluster security for kubernetes for ibm power, little endian 4.10",
+          "product": "red hat advanced cluster security for kubernetes for ibm power, little endian 4.11",
           "versions": [
             {
-              "version": "1793184257",
+              "version": "1792492060",
               "lessThan": "*",
               "versionType": "rpm",
               "status": "unaffected"
@@ -82886,8 +82886,8 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:red hat advanced cluster security for kubernetes 4.11",
-        "product:red hat advanced cluster security for kubernetes for ibm power, little endian 4.10",
+        "product:red hat advanced cluster security for kubernetes 4.10",
+        "product:red hat advanced cluster security for kubernetes for ibm power, little endian 4.11",
         "vendor:red hat"
       ],
       "active_threat": false,
@@ -88211,6 +88211,1050 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-147406",
+      "description": "Netty's kqueue native transport does not detect a TCP connection reset (RST) that arrives after the remote peer has half-closed the connection. When a channel has `ALLOW_HALF_CLOSURE` enabled, receiving a FIN causes the transport to shut down input, set `inputClosedSeenErrorOnRead`, and disable the socket read-hangup filter. After that point, `shouldBreakReadReady()` makes read processing return early. A later RST therefore produces no actionable event, and the channel is never closed, deregistered, or reported to the application (no `channelInactive` fires).  An unauthenticated remote peer can send a FIN followed by an RST on each connection to leak one server-side channel per connection. Each leaked channel retains its socket file descriptor, `Channel` object, pipeline, and buffers. Repeating this exhausts the process's file-descriptor limit, after which the server can no longer accept new connections, resulting in denial of service. No authentication or user interaction is required. This is the kqueue counterpart of the epoll transport issue CVE-2026-42577, and that fix does not cover this artifact.  Affected are users of `netty-transport-classes-kqueue` (macOS and BSD hosts) who use the kqueue transport, for example `KQueueEventLoopGroup` with `KQueueServerSocketChannel`, with the `ALLOW_HALF_CLOSURE` channel option set to `true`. Deployments that do not enable `ALLOW_HALF_CLOSURE` are not exposed through this path.  Exposure can be reduced, though not eliminated, by adding an idle-timeout handler such as `IdleStateHandler` to bound the lifetime of stale half-closed channels. Connections can be re-established faster than a coarse timeout reclaims them, so the leak can still occur.  ---",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq clients",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel 4 for quarkus 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of debezium 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat satellite 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00596
+    },
+    {
+      "cve_id": "CVE-2026-147411",
+      "description": "Netty's STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessive CPU consumption during repeated STOMP header parsing. A remote peer can send crafted STOMP frames such that the time spent parsing headers on the decoding thread grows superlinearly with the input, starving event loops and degrading or stalling other connections served by the same thread. No authentication or special privileges are required beyond the ability to send STOMP frames to the application.\n\nAffected are users of netty-codec-stomp versions up to and including 4.1.141.Final and from 4.2.0.Final through 4.2.21.Final. The issue is fixed in 4.1.142.Final and 4.2.22.Final. The upstream advisory did not include a summary text; this description is based on the advisory title, its CVSS vector (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) and CWE-400.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00596
+    },
+    {
+      "cve_id": "CVE-2026-147419",
+      "description": "The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeStartLineToken` rejects only CR, LF and SP in the request-target and in custom method names. It accepts all other control characters (`0x00`-`0x1F`, including HTAB, NUL, VT and FF) and DEL (`0x7F`). RFC 9112 permits only `VCHAR` and `obs-text` in the request-target. `DefaultHttpRequest` and `DefaultFullHttpRequest` use this check at construction and mutation time, so they accept such values. `HttpRequestEncoder` then writes `request.uri()` to the wire unmodified.  An attacker who influences any part of the request-target can make Netty emit request lines containing these control characters. Against lenient backends, an embedded HTAB can inject a different HTTP version into the request line, causing version-downgrade desynchronization and HTTP request smuggling. Against C/C++ or C-string-based backends, an embedded NUL can truncate the request-target, which can bypass path-based access controls. Backends that strictly validate the request line are not affected.  Affected are users of `netty-codec-http` that send HTTP/1.1 requests where part of the request-target is attacker-influenced. This includes direct use of `DefaultHttpRequest` or `DefaultFullHttpRequest` with `HttpRequestEncoder`, libraries built on Netty, and `HttpProxyHandler`. It also includes HTTP/2-to-HTTP/1.1 gateways that use `Http2StreamFrameToHttpObjectCodec`, where a `:path` value containing control characters is carried into the resulting `HttpRequest` and encoded verbatim. Affected versions are 4.1.139.Final and earlier, and 4.2.0.Final through 4.2.19.Final.  ---",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "exploit intelligence",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq clients",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel 4 for quarkus 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apicurio registry 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of debezium 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of quarkus",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat jboss enterprise application platform 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat jboss enterprise application platform expansion pack",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat satellite 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "product:red hat jboss enterprise application platform 8",
+        "product:red hat jboss enterprise application platform expansion pack",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00419
+    },
+    {
+      "cve_id": "CVE-2026-147420",
+      "description": "When `HttpObjectAggregator` rejects a request that carries an `Expect` header, `HttpObjectDecoder` resets its state without consuming the request body. If the client has already sent the body without waiting for the response, those bytes remain in the decoder's buffer and are parsed as the start of a new request. An attacker can embed a second request inside the `Content-Length` body (or chunked body) of a first request. Both rejection paths are affected: a 413 response for `Expect: 100-continue` with a `Content-Length` above `maxContentLength`, and a 417 response for an unsupported `Expect` value. The default `HttpObjectAggregator(int maxContentLength)` constructor is vulnerable because it does not close the connection after these responses.  A front-end proxy that follows RFC 9112 forwards the request with its full body and sees one request, while Netty treats the body length as 0 and sees two (CL.0 desynchronization). The result is HTTP request smuggling. Behind a reverse proxy that re-uses back-end connections, this can bypass front-end access controls, poison the request queue of a shared back-end connection and affect other users' requests, or desynchronize the response queue so that responses intended for other users are exposed. On a server reached directly, two responses are emitted for what the client framed as one request. No authentication or special privileges are required. The impact is on confidentiality and integrity and depends on the deployment.  Affected are users of `netty-codec-http` that run an HTTP/1.1 server with an HTTP decoder, such as `HttpServerCodec` or `HttpRequestDecoder`, followed by `HttpObjectAggregator` built without `closeOnExpectationFailed=true`. The affected versions are 4.1.141.Final and earlier, and 4.2.0.Final through 4.2.21.Final.  Exposure can be reduced by constructing the aggregator with `new HttpObjectAggregator(maxContentLength, true)`, or by closing the connection after any 413 or 417 response. The fix leaves one limitation: if the headers are rejected before any body bytes arrive, the decoder still resets, so a client that sends the body only after seeing the 4xx response can still desynchronize the connection unless `closeOnExpectationFailed=true` is set.  ---",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "exploit intelligence",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq clients",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel 4 for quarkus 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apicurio registry 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of debezium 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of quarkus",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat jboss enterprise application platform 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat jboss enterprise application platform expansion pack",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat satellite 6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "product:red hat jboss enterprise application platform 8",
+        "product:red hat jboss enterprise application platform expansion pack",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00489
+    },
+    {
+      "cve_id": "CVE-2026-147423",
+      "description": "`HpackDecoder` in `netty-codec-http2` builds a stream error for failed HPACK header validation by passing the validation exception's message as the format string to `Http2Exception.streamError(...)`. That message already contains the peer-supplied header name, so the name is processed by `String.format` a second time, with no arguments. A remote HTTP/2 peer can therefore control the format pattern by sending a single HEADERS frame with a crafted header name. This happens before any application handler runs and requires no authentication.  A header name containing a specifier that needs an argument, such as `%s`, causes `HpackDecoder` to throw `MissingFormatArgumentException` or another `IllegalFormatException` instead of the intended `StreamException` with `PROTOCOL_ERROR`. A header name containing a width specifier makes the server allocate and fill a string of the requested size, limited only by the `int` range. A header field of about 15 bytes can force roughly 100 MB of heap and hundreds of milliseconds of CPU. Because the intended outcome is a stream-level error, the connection stays open and the attack can be repeated on new streams and connections.  The impact is denial of service through CPU and memory amplification, which can lead to sustained GC pressure, event-loop stalls and `OutOfMemoryError`. This can also affect unrelated threads in the same JVM.  Any Netty HTTP/2 server or client that uses `netty-codec-http2` to decode headers from an untrusted peer with header validation enabled (the default) is affected. The issue was introduced in 4.1.83.Final and affects versions 4.1.83.Final through 4.1.141.Final and 4.2.0.Final through 4.2.21.Final.  ---",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "exploit intelligence",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel 4 for quarkus 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apicurio registry 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of debezium 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of quarkus",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00596
+    },
+    {
+      "cve_id": "CVE-2026-147425",
+      "description": "Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVariablePart`) directly as the initial capacity of an `ArrayList`. This happens before any payload bytes are read and with no upper bound. The Remaining Length can be as large as 268,435,455, so a packet of about 7 bytes can force the JVM to eagerly allocate a very large backing array.  The result is denial of service. When the application has raised `maxBytesInMessage` above its default of 8092, a single small packet can trigger a heap allocation of roughly 1 GB to 2 GB and an `OutOfMemoryError`. This disrupts the MQTT client and any other services sharing the same JVM. With the default `maxBytesInMessage`, the oversized packet is rejected with a `TooLongFrameException` before the allocation, and the per-packet allocation stays small, about 65 KB. The attacker must be able to send `SUBACK` or `UNSUBACK` packets to the client, for example as a malicious or compromised broker, or as a network attacker on an unencrypted MQTT connection. No authentication or user interaction is needed on the client.  Users of `io.netty:netty-codec-mqtt` are affected if they use `MqttDecoder` in a client pipeline that receives broker responses. The affected versions are 4.1.52.Final through 4.1.139.Final and 4.2.0.Final through 4.2.19.Final. The risk is greatest where `maxBytesInMessage` has been raised well above the default, as is common in IoT and telemetry workloads.  Exposure can be reduced, though not eliminated, by keeping `maxBytesInMessage` at a conservative value that matches the expected maximum MQTT message size, since this limits the size of the per-packet allocation.  ---",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00596
+    },
+    {
+      "cve_id": "CVE-2026-147431",
+      "description": "Netty's HTTP/2 to HTTP/1 request conversion does not validate the `:authority` pseudo-header for userinfo. A request with `:scheme` set to `http` or `https` and an `:authority` value containing the deprecated userinfo subcomponent (for example `trusted.example@attacker.example`) is accepted. RFC 9113 forbids userinfo in this case. `HttpConversionUtil.toHttpRequest(...)` and `Http2StreamFrameToHttpObjectCodec` (in downgrade mode) then copy the value unchanged into the HTTP/1 `Host` header. The HTTP/1-to-HTTP/2 path strips userinfo when it builds `:authority`, but the inbound path does not. The default HTTP/2 header validation does not catch this.  An unauthenticated remote client can exploit this against a gateway or proxy that accepts HTTP/2 and forwards requests to an HTTP/1 backend. The result is inconsistent interpretation of the request authority. Components that treat the text before `@` as userinfo and the text after it as the host can disagree with components that treat the whole string as the host. This can undermine host-based or tenant-based policy checks, routing, access-control middleware, cache keys, and logging. The primary impact is to integrity. No confidentiality or availability impact is claimed.  Users of `netty-codec-http2` are affected if they convert inbound HTTP/2 requests to HTTP/1 with `HttpConversionUtil.toHttpRequest(...)`, `toFullHttpRequest(...)`, or `Http2StreamFrameToHttpObjectCodec`. This applies to Netty-based HTTP/2-to-HTTP/1 gateway or proxy deployments. Affected versions are 4.1.0.Final through 4.1.141.Final and 4.2.0.Final through 4.2.21.Final.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "exploit intelligence",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "openshift serverless",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat amq broker 7",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel 4 for quarkus 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of apicurio registry 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of debezium 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of quarkus",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat data grid 8",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift ai (rhoai)",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift dev spaces",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "streams for apache kafka 3",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat build of apache camel for spring boot 4",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00381
     },
     {
       "cve_id": "CVE-2026-15143",
@@ -118990,7 +120034,7 @@
         },
         {
           "vendor": "red hat",
-          "product": "multicluster global hub 1.5.8",
+          "product": "multicluster global hub 1.5.9",
           "versions": [
             {
               "version": "1789515408",
@@ -119002,7 +120046,7 @@
         },
         {
           "vendor": "red hat",
-          "product": "multicluster global hub 1.5.8",
+          "product": "multicluster global hub 1.5.9",
           "versions": [
             {
               "version": "1789515288",
@@ -119014,7 +120058,7 @@
         },
         {
           "vendor": "red hat",
-          "product": "multicluster global hub 1.5.8",
+          "product": "multicluster global hub 1.5.9",
           "versions": [
             {
               "version": "1789478830",

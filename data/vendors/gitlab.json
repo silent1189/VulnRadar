@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:25:23+00:00",
+  "generated_at": "2026-12-10T06:50:39+00:00",
   "vendor": "gitlab",
-  "count": 209,
+  "count": 211,
   "items": [
     {
       "cve_id": "CVE-2022-0154",
@@ -7615,6 +7615,50 @@
       }
     },
     {
+      "cve_id": "CVE-2026-109113",
+      "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "gitlab",
+          "product": "gitlab",
+          "versions": [
+            {
+              "version": "18.1",
+              "status": "affected",
+              "lessThan": "19.4.12",
+              "versionType": "semver"
+            },
+            {
+              "version": "19.5",
+              "status": "affected",
+              "lessThan": "19.5.10",
+              "versionType": "semver"
+            },
+            {
+              "version": "19.6",
+              "status": "affected",
+              "lessThan": "19.6.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gitlab",
+        "vendor:gitlab"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-10053",
       "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.8 before 19.0.6, 19.1 before 19.1.4, and 19.2 before 19.2.2 that under certain conditions could have allowed an authenticated user to achieve remote code execution due to a path traversal vulnerability in the package registry.",
       "cvss_score": 8.5,
@@ -8065,6 +8109,50 @@
         "cpe_count": 6,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-137111",
+      "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user with a composite identity token to run pipelines on protected branches and tags that its service account was not permitted to use due to incorrect authorization checks.",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "gitlab",
+          "product": "gitlab",
+          "versions": [
+            {
+              "version": "18.4",
+              "status": "affected",
+              "lessThan": "19.4.12",
+              "versionType": "semver"
+            },
+            {
+              "version": "19.5",
+              "status": "affected",
+              "lessThan": "19.5.10",
+              "versionType": "semver"
+            },
+            {
+              "version": "19.6",
+              "status": "affected",
+              "lessThan": "19.6.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:gitlab",
+        "vendor:gitlab"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-13210",
