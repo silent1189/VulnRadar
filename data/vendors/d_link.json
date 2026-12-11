@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T00:04:39+00:00",
+  "generated_at": "2026-12-11T14:54:16+00:00",
   "vendor": "d_link",
-  "count": 559,
+  "count": 566,
   "items": [
     {
       "cve_id": "CVE-2022-26670",
@@ -14777,7 +14777,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.04337,
+      "probability_score": 0.14492,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -16174,7 +16174,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.01525,
+      "probability_score": 0.01551,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -16216,7 +16216,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.01445,
+      "probability_score": 0.0147,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -21350,7 +21350,18 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.01806
+      "probability_score": 0.01806,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-148951",
@@ -21391,7 +21402,19 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.00991
+      "probability_score": 0.00991,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": 7.8,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-404",
+          "CWE-674"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-148952",
@@ -21425,7 +21448,102 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.00702
+      "probability_score": 0.00824,
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 9.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-119",
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-148954",
+      "description": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched remotely. The exploit is publicly available and might be used.",
+      "cvss_score": 9.4,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-816",
+          "versions": [
+            {
+              "version": "1.01CNB04",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-816",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00456,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 8.3,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-345"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-148955",
+      "description": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-2150",
+          "versions": [
+            {
+              "version": "1.06B01",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-2150",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02971,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77",
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-149030",
@@ -21457,7 +21575,210 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.01208
+      "probability_score": 0.01208,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149219",
+      "description": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a NULL pointer dereference vulnerability in the jjhttpd HNAP handler that allows unauthenticated attackers to crash the web server. Attackers can send a request to /HNAP1/ with a malformed SOAPAction header, parsed before authentication, to crash jjhttpd and deny access to device management.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-820l",
+          "versions": [
+            {
+              "version": "2.02B04",
+              "lessThanOrEqual": "2.03B01",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-820l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01065,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149220",
+      "description": "D-Link DIR-865L rev A1 firmware 1.08B01 through 1.20B01 beta01 contains an incorrect authorization vulnerability in the SharePort WebAccess fileaccess.cgi /dws/api/GetFile service. Authenticated SharePort users restricted to one subfolder can abuse inconsistent GetFile path resolution to read files in other folders on the same storage volume.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-865l",
+          "versions": [
+            {
+              "version": "1.08B01",
+              "lessThanOrEqual": "1.20B01 beta01",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-865l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00625,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149307",
+      "description": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-868l",
+          "versions": [
+            {
+              "version": "2.01b05",
+              "status": "affected"
+            },
+            {
+              "version": "2.03b01",
+              "status": "affected"
+            },
+            {
+              "version": "2.05",
+              "status": "affected"
+            },
+            {
+              "version": "2.05b01",
+              "status": "affected"
+            },
+            {
+              "version": "2.05WW",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-868l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.03322
+    },
+    {
+      "cve_id": "CVE-2026-149308",
+      "description": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-868l",
+          "versions": [
+            {
+              "version": "2.03b01",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-868l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02466
+    },
+    {
+      "cve_id": "CVE-2026-149309",
+      "description": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-868l",
+          "versions": [
+            {
+              "version": "2.03b01",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-868l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02566
     },
     {
       "cve_id": "CVE-2026-15270",
@@ -21740,7 +22061,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.0017,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -25983,7 +26304,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.00758,
+      "probability_score": 0.00752,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -26447,7 +26768,7 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.00592,
+      "probability_score": 0.00605,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",

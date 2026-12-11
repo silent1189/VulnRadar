@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T00:04:39+00:00",
+  "generated_at": "2026-12-11T14:54:16+00:00",
   "vendor": "progress_software",
-  "count": 128,
+  "count": 131,
   "items": [
     {
       "cve_id": "CVE-2024-0219",
@@ -33,7 +33,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00189,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -76,7 +76,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00193,
+      "probability_score": 0.00178,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -119,7 +119,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -433,7 +433,7 @@
         "vendor:progress software"
       ],
       "active_threat": true,
-      "probability_score": 0.95388,
+      "probability_score": 0.94636,
       "kev": {
         "cveID": "CVE-2024-1212",
         "vendorProject": "Progress",
@@ -1366,7 +1366,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.27661,
+      "probability_score": 0.24007,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1538,7 +1538,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.33271,
+      "probability_score": 0.29997,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -3394,6 +3394,102 @@
       }
     },
     {
+      "cve_id": "CVE-2026-127267",
+      "description": "In Progress\u00ae Kendo\u00ae UI for jQuery versions prior to 2026.4.1111, Editable installs its own unencoded errorTemplate over the Validator's template, so the CVE-2026-106151 fix does not reach components that use Editable, including Grid, ListView, Scheduler, and Form. An attacker who can influence a model field's validation message, for example through a remotely loaded schema, tenant configuration, or a title attribute that carries user-supplied text, can cause attacker-controlled markup to execute as JavaScript when validation errors are rendered. Successful exploitation may compromise the confidentiality and integrity of data available in the user's browser context. The issue was reported in version 2026.3.1015; the first affected release has not been established.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "progress software",
+          "product": "kendo ui for jquery",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2020.2.513",
+              "lessThan": "2026.4.1111",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kendo ui for jquery",
+        "vendor:progress software"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00228
+    },
+    {
+      "cve_id": "CVE-2026-127268",
+      "description": "In Progress\u00ae Kendo\u00ae UI for jQuery versions prior to 2026.4.1111, the TabStrip, Menu, and PanelBar components interpolate items[].spriteCssClass into single-quoted class attributes without HTML encoding. This is the unfixed half of CVE-2026-106148, in the adjacent interpolation line to the one fixed in that release. An attacker who can control a sprite CSS class value can close the attribute and inject additional HTML, including event handlers, that executes JavaScript when the component renders. Successful exploitation can compromise the confidentiality and integrity of data accessible to the affected application. The issue was reported in version 2026.3.1015; the first affected release has not been established.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "progress software",
+          "product": "kendo ui for jquery",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2020.2.513",
+              "lessThan": "2026.4.1111",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kendo ui for jquery",
+        "vendor:progress software"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00402
+    },
+    {
+      "cve_id": "CVE-2026-127269",
+      "description": "In Progress\u00ae Kendo\u00ae UI for jQuery versions prior to 2026.4.1111, the Form component's _errorTemplate interpolates the validation message and field name into rendered markup without HTML encoding. An attacker who can influence either value, for example through a remotely loaded schema, tenant configuration, or form builder, can cause attacker-controlled markup to execute as JavaScript when the form is validated. Successful exploitation may compromise the confidentiality and integrity of data available in the user's browser context. The issue was reported in version 2026.3.1015; the first affected release has not been established.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "progress software",
+          "product": "kendo ui for jquery",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2020.2.513",
+              "lessThan": "2026.4.1111",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kendo ui for jquery",
+        "vendor:progress software"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00402
+    },
+    {
       "cve_id": "CVE-2026-133742",
       "description": "Incorrect permission assignment for critical resource in the media management functionality of Progress Software Sitefinity versions before 14.4.8154, from 15.0.8200 before 15.0.8236, from 15.1.8300 before 15.1.8337, from 15.2.8400 before 15.2.8444, from 15.3.8500 before 15.3.8533, and from 15.4.8600 before 15.4.8642 allows unauthorized modification of media library content under certain configurations.",
       "cvss_score": 8.2,
@@ -3582,7 +3678,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00912,
+      "probability_score": 0.0084,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -3625,7 +3721,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00498,
+      "probability_score": 0.00446,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3668,7 +3764,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00498,
+      "probability_score": 0.00446,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3711,7 +3807,7 @@
         "vendor:progress software"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00274,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
