@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T14:54:16+00:00",
+  "generated_at": "2026-12-12T07:40:45+00:00",
   "vendor": "_other",
-  "count": 3539,
+  "count": 3552,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -35049,6 +35049,96 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-57591",
+      "description": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "hikvision",
+          "product": "hikcentral professional",
+          "versions": [
+            {
+              "version": "V2.0~V3.1.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hikcentral professional",
+        "vendor:hikvision"
+      ],
+      "active_threat": false,
+      "probability_score": 0.04297
+    },
+    {
+      "cve_id": "CVE-2026-57592",
+      "description": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "hikvision",
+          "product": "hikcentral professional",
+          "versions": [
+            {
+              "version": "V2.6.0~V3.1.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hikcentral professional",
+        "vendor:hikvision"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00673
+    },
+    {
+      "cve_id": "CVE-2026-57593",
+      "description": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution.",
+      "cvss_score": 9.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "hikvision",
+          "product": "hikcentral professional",
+          "versions": [
+            {
+              "version": "V2.3.0~V3.1.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hikcentral professional",
+        "vendor:hikvision"
+      ],
+      "active_threat": false,
+      "probability_score": 0.03003
     },
     {
       "cve_id": "CVE-2026-57600",
@@ -93430,9 +93520,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:nginxwebui",
         "vendor:cym1102"
@@ -112853,7 +112943,7 @@
             },
             {
               "status": "affected",
-              "version": "*",
+              "version": "0",
               "lessThanOrEqual": "4.30",
               "versionType": "custom"
             }
@@ -113841,6 +113931,70 @@
         "cpe_count": 1,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-136494",
+      "description": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY DEFINER, are executable by PUBLIC, and accept a polymorphic seed argument of type ANYELEMENT. Inside the superuser security context, that seed is cast to text. A non-superuser can define a composite type and a cast to text backed by its own function in the temporary schema, then pass a value of that type to one of these functions, so that the attacker's cast function runs as the superuser. This bypasses the anon.nosuperuser and anon.restrict_to_trusted_schemas protections, which are only enforced in the masking engine. Exploitation requires that the fake-data tables have been loaded with anon.init(), the standard installation step for the pseudonymization functions. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "dalibo",
+          "product": "postgresql anonymizer",
+          "versions": [
+            {
+              "lessThan": "3.4.0",
+              "status": "affected",
+              "version": "0.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:postgresql anonymizer",
+        "vendor:dalibo"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-136498",
+      "description": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "dalibo",
+          "product": "postgresql anonymizer",
+          "versions": [
+            {
+              "lessThan": "3.4.0",
+              "status": "affected",
+              "version": "1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:postgresql anonymizer",
+        "vendor:dalibo"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-19633",
@@ -151262,6 +151416,81 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140097",
+      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "vitejs",
+          "product": "vite",
+          "versions": [
+            {
+              "version": ">= 4.0.0, < 6.4.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 7.0.0, < 7.3.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.0.0, < 8.1.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.2.0, < 8.2.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.3.0, < 8.3.7",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "vitejs",
+          "product": "vite-plus",
+          "versions": [
+            {
+              "version": "< 1.5.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0233,
+      "kev": {
+        "cveID": "CVE-2026-140097",
+        "vendorProject": "Vite",
+        "product": "Vite",
+        "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-12-11",
+        "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-14",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 17
+      }
+    },
+    {
       "cve_id": "CVE-2025-31137",
       "description": "React Router is a multi-strategy router for React bridging the gap from React 18 to React 19. There is a vulnerability in Remix/React Router that affects all Remix 2 and React Router 7 consumers using the Express adapter. Basically, this vulnerability allows anyone to spoof the URL used in an incoming Request by putting a URL pathname in the port section of a URL that is part of a Host or X-Forwarded-Host header sent to a Remix/React Router request handler. This issue has been patched and released in Remix 2.16.3 and React Router 7.4.1.",
       "cvss_score": 7.5,
@@ -177070,6 +177299,36 @@
       }
     },
     {
+      "cve_id": "CVE-2026-102343",
+      "description": "chrome-devtools-axi is an AXI-compliant wrapper for chrome-devtools-mcp. Prior to 0.1.27, the persistent loopback HTTP bridge in src/bridge.ts exposes Chrome DevTools Protocol tools without authentication or Host or Origin validation. createBridgeServer forwards requests directly to handleBridgeRequest, which routes by method and path; GET /health and GET /tools are unprotected, and POST /call reaches handleCallRequest to invoke a caller-selected tool with supplied arguments. parseBridgeCallPayload parses JSON without validating Content-Type, so text/plain bodies permit state-changing cross-origin requests without a CORS preflight. While a bridge is running, a victim visiting an attacker-controlled page can be targeted by DNS rebinding to 127.0.0.1; binding only to loopback does not stop requests originating in the victim's browser. The default port is 9224, selected through DEFAULT_BASE_PORT in src/sessions.ts, and named-session ports are deterministically derived. Tool access enables evaluate_script execution in browser pages, navigate_page navigation and content reading, take_screenshot capture, and click and fill interactions. This permits reading authenticated page content and non-HttpOnly cookies, performing authenticated actions, reaching loopback, LAN or cloud-metadata services, and disrupting browser availability. HttpOnly cookies are not directly readable through document.cookie, although authenticated page access remains possible. buildTransportArgs determines the impact: isolated headless mode still permits script execution, navigation, response reading and screenshots; CHROME_DEVTOOLS_AXI_AUTO_CONNECT, CHROME_DEVTOOLS_AXI_BROWSER_URL and CHROME_DEVTOOLS_AXI_USER_DATA_DIR modes can expose the user's running browser or persistent authenticated sessions. No user interaction beyond visiting the page is required. This issue is fixed in version 0.1.27.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "kunchenguid",
+          "product": "chrome-devtools-axi",
+          "versions": [
+            {
+              "version": "< 0.1.27",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:chrome-devtools-axi",
+        "vendor:kunchenguid"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-102489",
       "description": "Zammad versions 6.3.0 to 6.5.4 are vulnerable a session hijack vulnerability that leads to remote code execution as the zammad user. The bug is also present in version 7.0.0 to version 7.1.2, but not exploitable due to changes in the underlying framework.",
       "cvss_score": 8.7,
@@ -192496,6 +192755,348 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129747",
+      "description": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt engine",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.23",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt transmission",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "aws injector (kinesis / dynamodb)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "azure injector (iot hub / iot central / iot edge hub / event hub)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "google cloud injector",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt transmission 3.4.x (ignition 7.9)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.6",
+              "lessThanOrEqual": "3.4.12",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:azure injector (iot hub / iot central / iot edge hub / event hub)",
+        "vendor:cirrus link solutions"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01013
+    },
+    {
+      "cve_id": "CVE-2026-134908",
+      "description": "The database server has a management password built into the software, the same on every install. An attacker who can reach the port can use it to shut the server down. Alarm persistence or store-and-forward then stops silently, with no gateway log entry, and does not recover until the gateway restarts.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt engine",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.23",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt transmission",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "aws injector (kinesis / dynamodb)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "azure injector (iot hub / iot central / iot edge hub / event hub)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "google cloud injector",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.17",
+              "lessThanOrEqual": "4.0.36",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37 (Ignition 8.1)"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "5.0.4",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5 (Ignition 8.3)"
+            }
+          ]
+        },
+        {
+          "vendor": "cirrus link solutions",
+          "product": "mqtt transmission 3.4.x (ignition 7.9)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.6",
+              "lessThanOrEqual": "3.4.12",
+              "versionType": "custom"
+            },
+            {
+              "status": "unaffected",
+              "version": "4.0.37"
+            },
+            {
+              "status": "unaffected",
+              "version": "5.0.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:azure injector (iot hub / iot central / iot edge hub / event hub)",
+        "vendor:cirrus link solutions"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01175
+    },
+    {
       "cve_id": "CVE-2026-12225",
       "description": "syracom AG Secure Login (2FA) for Atlassian Jira, Confluence, and Bitbucket 3.4.0.x contains an authentication bypass vulnerability. An attacker with valid credentials for a user account can bypass the two-factor authentication flow by sending HTTP requests with a crafted User-Agent header containing specific strings such as AtlassianMobileApp or JIRA. When such a User-Agent is present, the plugin does not enforce the configured 2FA checks for protected web resources. Successful exploitation allows the attacker to access the affected Atlassian application as the compromised user without completing 2FA. If the compromised account has administrative privileges, the attacker can access administrative functionality and may disable the 2FA plugin or make arbitrary administrative changes. The issue is fixed in version 3.5.0.0.",
       "cvss_score": 8.7,
@@ -194482,6 +195083,81 @@
       }
     },
     {
+      "cve_id": "CVE-2026-136525",
+      "description": "The Support Genix \u2013 Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to time-based SQL Injection via the 'payload' parameter in all versions up to, and including, 1.4.59 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The required nonce is publicly exposed on any page rendering the plugin's [supportgenix] portal shortcode, making the endpoint fully exploitable without an account.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "devitemsllc",
+          "product": "support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThanOrEqual": "1.4.59",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
+        "vendor:devitemsllc"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01096
+    },
+    {
+      "cve_id": "CVE-2026-19806",
+      "description": "The Support Genix \u2013 Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to Authentication Bypass leading to Administrator Account Takeover in all versions up to, and including, 1.4.52 via the `guest_ticket_login()` function and its `p` parameter. This is due to the site-wide AES-256-CBC encryption key being derived from only three two-digit `wp_rand(10, 99)` values and a Unix timestamp via `md5()` \u2014 yielding approximately 19.5 bits of entropy \u2014 combined with a deterministic IV derived from the password, no authentication tag on the ciphertext, and no capability check, nonce, or session validation on the publicly reachable `/sgnix/?p=<token>` endpoint. This makes it possible for authenticated attackers, with subscriber-level access and above, who can obtain a single legitimate guest ticket token as a known-plaintext oracle and bound the plugin activation timestamp, to exhaust the ~729,000-candidate keyspace entirely offline, recover the site-wide encryption key, and forge a self-consistent `{ticket_id, ticket_user}` token targeting any administrator-owned ticket. Submitting the forged token to the unprotected endpoint causes `wp_set_auth_cookie()` to be called for that administrator, granting the attacker full administrative access to the WordPress site.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "devitemsllc",
+          "product": "support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThanOrEqual": "1.4.52",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
+        "vendor:devitemsllc"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00411,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 12
+      }
+    },
+    {
       "cve_id": "CVE-2026-136628",
       "description": "Wails before 2.17.1 on Linux contains an origin validation error in the sendMessageToBackend WebKitGTK handler that allows child-frame scripts to invoke the privileged IPC channel. Attackers controlling content loaded in an iframe can post messages that pass the top-level URI origin check and call bound Go methods and Wails runtime operations.",
       "cvss_score": 7.6,
@@ -195975,6 +196651,82 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149038",
+      "description": "django CMS is an easy-to-use and developer-friendly enterprise content management system powered by Django. From 3.0 until 5.0.10 and 5.1.1, with CMS_PERMISSION = True, an authenticated staff user holding cms.change_pageuser and GlobalPagePermission(can_change_permissions=True), or an equivalent PagePermission above the target's level, can manage a superuser account registered as a PageUser. In cms/utils/permissions.py, get_subordinate_users() includes superusers in the delegated administrator's subordinate queryset, including when ROOT_USER_LEVEL returns all users. PageUserAdmin in cms/admin/useradmin.py consequently allows the superuser to be resolved for user management. Although the edit form makes is_superuser read-only for non-superusers, the separate UserAdmin.user_change_password() endpoint relies on has_change_permission() and allows the delegated administrator to reset the superuser's password and take over the account. The same authorization error permits changing the victim's username or email address, enabling another takeover route through password reset. Accounts created only with createsuperuser and not registered as PageUser rows are not exposed. Successful exploitation grants full Django administration over CMS content and other registered applications, affecting confidentiality, integrity and availability. This issue is fixed in 5.0.10 and 5.1.1.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "django-cms",
+          "product": "django-cms",
+          "versions": [
+            {
+              "version": ">= 3.0, < 5.0.10",
+              "status": "affected"
+            },
+            {
+              "version": ">= 5.1.0, < 5.1.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:django-cms",
+        "vendor:django-cms"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-54623",
+      "description": "django CMS is an easy-to-use and developer-friendly enterprise content management system powered by Django. Prior to 5.0.8, the move_plugin endpoint in cms/admin/placeholderadmin.py accepts an attacker-controlled plugin_parent value without rejecting a plugin\u2019s own identifier or a descendant identifier. A staff user with plugin-change permission under CMS_PERMISSION can create a parent_id cycle in the plugin tree. The _get_descendants_cte and _get_ancestors_cte queries in cms/models/pluginmodel.py have no cycle guard, so get_descendants() and later rendering, copy, or delete operations can recurse indefinitely or reach a database recursion limit, corrupting the tree and consuming request workers. This issue is fixed in versions 5.0.8.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H",
+      "affected": [
+        {
+          "vendor": "django-cms",
+          "product": "django-cms",
+          "versions": [
+            {
+              "version": "< 5.0.8",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:django-cms",
+        "vendor:django-cms"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00353,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-674",
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
       "cve_id": "CVE-2026-149837",
       "description": "pynapple 0.3.5 through 0.11.4 contains an unsafe deserialization vulnerability in its NPZ loader that unpickles object arrays via np.load with allow_pickle=True. Attackers can trick users into loading a crafted .npz file with load_file() to execute arbitrary code with that user's privileges.",
       "cvss_score": 8.5,
@@ -196174,6 +196926,83 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-150005",
+      "description": "ITK itk-ioscanco 1.0.1 before 1.0.3 contains a heap-based buffer overflow in AIMHeaderIO::ReadHeader() that copies an unchecked m_ImgStructSize length from the AIM pre-header into fixed-size structures. Attackers can supply a crafted Scanco .aim file opened via itk::ImageFileReader or itk.imread to write controlled bytes past the allocation, corrupting the heap and crashing the application.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "insightsoftwareconsortium",
+          "product": "itk-ioscanco",
+          "versions": [
+            {
+              "version": "1.0.1",
+              "lessThan": "1.0.3",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:itk-ioscanco",
+        "vendor:insightsoftwareconsortium"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-150205",
+      "description": "Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 contain a path traversal vulnerability in res.download() because path.resolve() runs before the sendFile() '..' check. Unauthenticated remote attackers can supply '../' or '%2e%2e%2f' sequences in request values concatenated into download() paths to read arbitrary server-readable files.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tinyhttp",
+          "product": "res",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.3.3",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "tinyhttp",
+          "product": "app",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "3.0.19",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:app",
+        "product:res",
+        "vendor:tinyhttp"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15183",
@@ -197468,49 +198297,6 @@
         ],
         "cpe_count": 0,
         "reference_count": 6
-      }
-    },
-    {
-      "cve_id": "CVE-2026-19806",
-      "description": "The Support Genix \u2013 Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to Authentication Bypass leading to Administrator Account Takeover in all versions up to, and including, 1.4.52 via the `guest_ticket_login()` function and its `p` parameter. This is due to the site-wide AES-256-CBC encryption key being derived from only three two-digit `wp_rand(10, 99)` values and a Unix timestamp via `md5()` \u2014 yielding approximately 19.5 bits of entropy \u2014 combined with a deterministic IV derived from the password, no authentication tag on the ciphertext, and no capability check, nonce, or session validation on the publicly reachable `/sgnix/?p=<token>` endpoint. This makes it possible for authenticated attackers, with subscriber-level access and above, who can obtain a single legitimate guest ticket token as a known-plaintext oracle and bound the plugin activation timestamp, to exhaust the ~729,000-candidate keyspace entirely offline, recover the site-wide encryption key, and forge a self-consistent `{ticket_id, ticket_user}` token targeting any administrator-owned ticket. Submitting the forged token to the unprotected endpoint causes `wp_set_auth_cookie()` to be called for that administrator, granting the attacker full administrative access to the WordPress site.",
-      "cvss_score": 8.8,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "devitemsllc",
-          "product": "support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
-          "versions": [
-            {
-              "version": "0",
-              "status": "affected",
-              "lessThanOrEqual": "1.4.52",
-              "versionType": "semver"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:support genix \u2013 helpdesk, ai chatbot, knowledge base & customer support ticketing system",
-        "vendor:devitemsllc"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00411,
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-287"
-        ],
-        "cpe_count": 0,
-        "reference_count": 12
       }
     },
     {
@@ -208415,48 +209201,6 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-273"
-        ],
-        "cpe_count": 0,
-        "reference_count": 4
-      }
-    },
-    {
-      "cve_id": "CVE-2026-54623",
-      "description": "django CMS is an easy-to-use and developer-friendly enterprise content management system powered by Django. Prior to 5.0.8, the move_plugin endpoint in cms/admin/placeholderadmin.py accepts an attacker-controlled plugin_parent value without rejecting a plugin\u2019s own identifier or a descendant identifier. A staff user with plugin-change permission under CMS_PERMISSION can create a parent_id cycle in the plugin tree. The _get_descendants_cte and _get_ancestors_cte queries in cms/models/pluginmodel.py have no cycle guard, so get_descendants() and later rendering, copy, or delete operations can recurse indefinitely or reach a database recursion limit, corrupting the tree and consuming request workers. This issue is fixed in versions 5.0.8.",
-      "cvss_score": 7.1,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H",
-      "affected": [
-        {
-          "vendor": "django-cms",
-          "product": "django-cms",
-          "versions": [
-            {
-              "version": "< 5.0.8",
-              "status": "affected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:django-cms",
-        "vendor:django-cms"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00353,
-      "nvd": {
-        "cvss_v3_score": 7.1,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-674",
-          "CWE-835"
         ],
         "cpe_count": 0,
         "reference_count": 4
