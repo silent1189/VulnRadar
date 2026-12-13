@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T00:04:01+00:00",
+  "generated_at": "2026-12-13T13:10:32+00:00",
   "vendor": "d_link",
-  "count": 566,
+  "count": 567,
   "items": [
     {
       "cve_id": "CVE-2022-26670",
@@ -21779,6 +21779,38 @@
       ],
       "active_threat": false,
       "probability_score": 0.02566
+    },
+    {
+      "cve_id": "CVE-2026-150711",
+      "description": "D-Link DIR-865L rev A1 firmware 1.08B01 through 1.20B01 beta01 contains an OS command injection vulnerability that allows authenticated administrators to execute commands by supplying a crafted service name. Attackers can inject shell metacharacters into the service name processed by webinc/wand.php during configuration activation, which is written into a generated shell script executed as root.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-865l",
+          "versions": [
+            {
+              "version": "1.08B01",
+              "lessThanOrEqual": "1.20B01 beta01",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-865l",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15270",
