@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T13:10:32+00:00",
+  "generated_at": "2026-12-14T04:27:46+00:00",
   "vendor": "red_hat",
-  "count": 395,
+  "count": 396,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -5562,7 +5562,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.01025,
+      "probability_score": 0.01232,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -45111,7 +45111,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00807,
+      "probability_score": 0.00816,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -78407,7 +78407,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.01469,
+      "probability_score": 0.01494,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -85361,6 +85361,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-127925",
+      "description": "A flaw was found in the RHACS operator's handling of SecuredCluster resources. A user able to create a SecuredCluster in a namespace they control can cause the operator to deploy a Sensor ServiceAccount there and grant it cluster-wide read privileges. If the user can obtain that ServiceAccount's token through namespace workload or token-request permissions, they can read resources, including Secrets, outside their own namespace.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster security for kubernetes 4.10",
+          "versions": [
+            {
+              "version": "1797185140",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster security for kubernetes 4.11",
+          "versions": [
+            {
+              "version": "1797184549",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster security for kubernetes 5.0",
+          "versions": [
+            {
+              "version": "1797186032",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat advanced cluster security for kubernetes 4.10",
+        "product:red hat advanced cluster security for kubernetes 4.11",
+        "product:red hat advanced cluster security for kubernetes 5.0",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00397
+    },
+    {
       "cve_id": "CVE-2026-12894",
       "description": "A flaw was found in the Qute template engine, which is used by Quarkus to generate dynamic content like HTML pages or emails. The issue exists in the component responsible for looking up data values (ReflectionValueResolver), which fails to properly block access to sensitive Java internal functions when processing certain data types like Enums. An attacker who can provide or influence the template text can exploit this bypass to take control of the server by executing unauthorized commands.",
       "cvss_score": 8.8,
@@ -86080,42 +86138,6 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat satellite 6.19 for rhel 9",
-          "versions": [
-            {
-              "version": "1:2.16.19-6.el9sat",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat satellite 6.19 for rhel 9",
-          "versions": [
-            {
-              "version": "1:2.16.19-6.el9sat",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat satellite 6.19 for rhel 9",
-          "versions": [
-            {
-              "version": "1:2.16.19-6.el9sat",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
           "product": "red hat discovery 2",
           "versions": [
             {
@@ -86564,7 +86586,7 @@
         "vendor:red hat"
       ],
       "active_threat": false,
-      "probability_score": 0.00424,
+      "probability_score": 0.00395,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -121637,7 +121659,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00501,
+      "probability_score": 0.00536,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
