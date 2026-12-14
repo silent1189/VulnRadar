@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-14T04:27:50+00:00`
+Generated: `2026-12-14T22:23:11+00:00`
 
 ## Executive Summary
 
@@ -197,7 +197,7 @@ Top critical items:
 | [CVE-2026-31431](https://www.cve.org/CVERecord?id=CVE-2026-31431) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-15 | 1.000 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  crypto: algif_aead - Revert to operating out-of-place  This mostly reverts commit 72548b09… |
 | [CVE-2024-20353](https://www.cve.org/CVERecord?id=CVE-2024-20353) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-05-01 | 0.912 | 8.6 | ✅ | A vulnerability in the management and VPN web servers for Cisco Adaptive Security Appliance (ASA) Software and Cisco Firepower Threat Defense (FTD) Software co… |
 | [CVE-2026-88771](https://www.cve.org/CVERecord?id=CVE-2026-88771) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-30 | 0.818 | 9.5 | ✅ | Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.  This issue affects ADC: before 14.1-73.37, before 13.1-64.23, be… |
-| [CVE-2026-20963](https://www.cve.org/CVERecord?id=CVE-2026-20963) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-21 | 0.784 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
+| [CVE-2026-20963](https://www.cve.org/CVERecord?id=CVE-2026-20963) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-21 | 0.785 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-33824](https://www.cve.org/CVERecord?id=CVE-2026-33824) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-21 | 0.782 | 9.8 | ✅ | Double free in Windows IKE Extension allows an unauthorized attacker to execute code over a network. |
 | [CVE-2022-30190](https://www.cve.org/CVERecord?id=CVE-2022-30190) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-07-05 | 0.981 | 7.8 | ✅ | A remote code execution vulnerability exists when MSDT is called using the URL protocol from a calling application such as Word. An attacker who successfully e… |
 | [CVE-2026-76460](https://www.cve.org/CVERecord?id=CVE-2026-76460) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-19 | 0.760 | 10.0 | ✅ | A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote attacker to bypass authentication.  This vulnerabili… |
@@ -253,6 +253,11 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 14 | [CVE-2026-150724](https://www.cve.org/CVERecord?id=CVE-2026-150724) | 🆕 New |
+| Dec 14 | [CVE-2026-150725](https://www.cve.org/CVERecord?id=CVE-2026-150725) | 🆕 New |
+| Dec 14 | [CVE-2026-151066](https://www.cve.org/CVERecord?id=CVE-2026-151066) | 🆕 New |
+| Dec 14 | [CVE-2026-151073](https://www.cve.org/CVERecord?id=CVE-2026-151073) | 🆕 New |
+| Dec 14 | [CVE-2026-127925](https://www.cve.org/CVERecord?id=CVE-2026-127925) | 🆕 New |
 | Dec 13 | [CVE-2026-150652](https://www.cve.org/CVERecord?id=CVE-2026-150652) | 🆕 New |
 | Dec 13 | [CVE-2026-150653](https://www.cve.org/CVERecord?id=CVE-2026-150653) | 🆕 New |
 | Dec 13 | [CVE-2026-150513](https://www.cve.org/CVERecord?id=CVE-2026-150513) | 🆕 New |
@@ -298,9 +303,4 @@ Top critical items:
 | Dec 11 | [CVE-2026-129917](https://www.cve.org/CVERecord?id=CVE-2026-129917) | 🆕 New |
 | Dec 11 | [CVE-2026-132172](https://www.cve.org/CVERecord?id=CVE-2026-132172) | 🆕 New |
 | Dec 11 | [CVE-2026-133731](https://www.cve.org/CVERecord?id=CVE-2026-133731) | 🆕 New |
-| Dec 11 | [CVE-2026-133741](https://www.cve.org/CVERecord?id=CVE-2026-133741) | 🆕 New |
-| Dec 11 | [CVE-2026-133953](https://www.cve.org/CVERecord?id=CVE-2026-133953) | 🆕 New |
-| Dec 11 | [CVE-2026-134067](https://www.cve.org/CVERecord?id=CVE-2026-134067) | 🆕 New |
-| Dec 11 | [CVE-2026-134127](https://www.cve.org/CVERecord?id=CVE-2026-134127) | 🆕 New |
-| Dec 11 | [CVE-2026-134928](https://www.cve.org/CVERecord?id=CVE-2026-134928) | 🆕 New |
-| ... | | _and 1645 more_ |
+| ... | | _and 1650 more_ |
