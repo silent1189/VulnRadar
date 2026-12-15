@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:23:07+00:00",
+  "generated_at": "2026-12-15T16:45:19+00:00",
   "vendor": "jetbrains",
-  "count": 237,
+  "count": 243,
   "items": [
     {
       "cve_id": "CVE-2022-28650",
@@ -384,7 +384,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": true,
-      "probability_score": 0.99973,
+      "probability_score": 0.99987,
       "kev": {
         "cveID": "CVE-2023-42793",
         "vendorProject": "JetBrains",
@@ -526,7 +526,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": true,
-      "probability_score": 0.99908,
+      "probability_score": 0.99954,
       "kev": {
         "cveID": "CVE-2024-27198",
         "vendorProject": "JetBrains",
@@ -580,7 +580,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": true,
-      "probability_score": 0.99978,
+      "probability_score": 0.99991,
       "kev": {
         "cveID": "CVE-2024-27199",
         "vendorProject": "JetBrains",
@@ -1112,7 +1112,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.03869,
+      "probability_score": 0.04883,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1241,7 +1241,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00435,
+      "probability_score": 0.00448,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",
@@ -2349,7 +2349,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00238,
+      "probability_score": 0.00244,
       "nvd": {
         "cvss_v3_score": 2.7,
         "cvss_v3_severity": "LOW",
@@ -3730,7 +3730,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00338,
+      "probability_score": 0.00361,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -4719,7 +4719,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00173,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -8861,7 +8861,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": true,
-      "probability_score": 0.10789,
+      "probability_score": 0.685,
       "kev": {
         "cveID": "CVE-2026-136858",
         "vendorProject": "JetBrains",
@@ -9138,6 +9138,163 @@
       }
     },
     {
+      "cve_id": "CVE-2026-151781",
+      "description": "In JetBrains Bazel plugin before 2026.3.2 arbitrary file creation outside the project was possible via a symlink before project trust was confirmed.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "bazel plugin",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:bazel plugin",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00151
+    },
+    {
+      "cve_id": "CVE-2026-151783",
+      "description": "In JetBrains Bazel plugin before 2026.3.2 code execution was possible in untrusted projects via a repository-configured Buildifier executable.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "bazel plugin",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:bazel plugin",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00185
+    },
+    {
+      "cve_id": "CVE-2026-151785",
+      "description": "In JetBrains Hub before 2026.3.2121 account takeover was possible via automatic account linking because the Jira, Entra ID, LDAP and OIDC auth modules always trusted email addresses from the identity provider.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "hub",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hub",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00417
+    },
+    {
+      "cve_id": "CVE-2026-151788",
+      "description": "In JetBrains Hub before 2026.3.2121 cross-organization account takeover was possible in multi-tenant Microsoft Entra ID configurations.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "hub",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hub",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00373
+    },
+    {
+      "cve_id": "CVE-2026-151789",
+      "description": "In JetBrains Hub before 2026.3.2121 an unauthenticated attacker could smuggle an additional OAuth redirect URI into a pending redirect URI, which was registered when an administrator approved it.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "hub",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "versionType": "custom",
+              "lessThan": "2026.3.2121"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hub",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00418
+    },
+    {
+      "cve_id": "CVE-2026-151790",
+      "description": "In JetBrains Hub before 2026.3.2121 permanent tokens for trusted services allowed users with the Manage Service permission to escalate to full administrator access.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "hub",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hub",
+        "vendor:jetbrains"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00462
+    },
+    {
       "cve_id": "CVE-2026-25847",
       "description": "In JetBrains PyCharm before 2025.3.2 a DOM-based XSS on Jupyter viewer page was possible",
       "cvss_score": 8.2,
@@ -9253,7 +9410,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00259,
+      "probability_score": 0.00276,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -9382,7 +9539,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00272,
+      "probability_score": 0.00291,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -9640,7 +9797,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.23643,
+      "probability_score": 0.31099,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -9683,7 +9840,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00234,
+      "probability_score": 0.00252,
       "nvd": {
         "cvss_v3_score": 7.6,
         "cvss_v3_severity": "HIGH",
@@ -9984,7 +10141,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00252,
+      "probability_score": 0.0026,
       "nvd": {
         "cvss_v3_score": 5.4,
         "cvss_v3_severity": "MEDIUM",
@@ -10156,7 +10313,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": true,
-      "probability_score": 0.92817,
+      "probability_score": 0.93936,
       "kev": {
         "cveID": "CVE-2026-63077",
         "vendorProject": "JetBrains",
@@ -10898,7 +11055,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.0023,
+      "probability_score": 0.00259,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -10941,7 +11098,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00316,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -11070,7 +11227,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.0022,
+      "probability_score": 0.00243,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -11285,7 +11442,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00332,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -11328,7 +11485,7 @@
         "vendor:jetbrains"
       ],
       "active_threat": false,
-      "probability_score": 0.00241,
+      "probability_score": 0.00271,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",

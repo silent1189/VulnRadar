@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:23:07+00:00",
+  "generated_at": "2026-12-15T16:45:19+00:00",
   "vendor": "ni",
-  "count": 75,
+  "count": 76,
   "items": [
     {
       "cve_id": "CVE-2023-4570",
@@ -2858,6 +2858,51 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129920",
+      "description": "There is a heap-based buffer overflow vulnerability in NI grpc-sideband due to a missing length validation when moniker streaming with sideband support is enabled in NI gRPC Device Server.\u00a0 This may result in denial of service or memory corruption.\u00a0 This vulnerability affects NI gRPC Device Server 2.20 and prior versions.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "ni",
+          "product": "grpc-device",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.20.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "ni",
+          "product": "instrumentstudio",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "27.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grpc-device",
+        "product:instrumentstudio",
+        "vendor:ni"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00436
+    },
+    {
       "cve_id": "CVE-2026-16233",
       "description": "There is a memory corruption vulnerability recently\ndiscovered in NI LabVIEW that may result in information disclosure or arbitrary\ncode execution.\u00a0 Successful exploitation requires an attacker to get a\nuser to open a specially crafted VI.\u00a0 This vulnerability affects NI\nLabVIEW 2026 Q3 (26.3.0) and prior versions.",
       "cvss_score": 7.8,
@@ -3088,7 +3133,7 @@
         "vendor:ni"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00179,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
