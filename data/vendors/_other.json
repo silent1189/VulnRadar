@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T16:45:19+00:00",
+  "generated_at": "2026-12-16T08:06:13+00:00",
   "vendor": "_other",
-  "count": 3567,
+  "count": 3589,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -76208,6 +76208,48 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146477",
+      "description": "An authentication bypass vulnerability in Security Management Servers and Multi-Domain Servers could expose Remote Access Gateways to unauthorized access.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "checkpoint",
+          "product": "quantum security management",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "R82.10 with Jumbo Hotfix Take 52 or below"
+            },
+            {
+              "status": "affected",
+              "version": "R82.20 with Jumbo Hotfix Take 14 or below"
+            },
+            {
+              "status": "affected",
+              "version": "R82 with Jumbo Hotfix Take 132 or below"
+            },
+            {
+              "status": "affected",
+              "version": "R81.20 with Jumbo Hotfix Take 174 or below"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:quantum security management",
+        "vendor:checkpoint"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-16232",
       "description": "An authentication bypass vulnerability in the Check Point SmartConsole login process allows an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges. Successful exploitation allows the attacker to modify security policies and security configurations. Remote exploitation requires internet access to the Management Server IP address and a configuration that does not restrict Trusted Clients. Check Point is aware that this vulnerability is being exploited and has affected a very small number of customers.",
       "cvss_score": 9.3,
@@ -97511,7 +97553,7 @@
     },
     {
       "cve_id": "CVE-2026-125690",
-      "description": "A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.",
+      "description": "Multiple\nsecurity weaknesses in affected TeamViewer Clients, including improper\nauthentication validation and memory corruption vulnerabilities, could be\nexploited in combination by an unauthenticated remote attacker. An attacker\nwith knowledge of a target device's TeamViewer ID could exploit the\nvulnerability chain to bypass authentication checks and achieve remote code\nexecution without requiring user interaction or approval of a remote session. On\naffected systems, successful exploitation could result in arbitrary code\nexecution with SYSTEM/root privileges.",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -97583,7 +97625,7 @@
             {
               "status": "affected",
               "version": "0",
-              "lessThan": "15.84.419",
+              "lessThan": "15.84.2",
               "versionType": "custom"
             }
           ]
@@ -97619,7 +97661,7 @@
             {
               "status": "affected",
               "version": "0",
-              "lessThan": "15.84.425",
+              "lessThan": "15.84.2",
               "versionType": "custom"
             }
           ]
@@ -97946,6 +97988,145 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-146956",
+      "description": "Improper\nsymbolic link handling in the clipboard file transfer functionality of\nTeamViewer for macOS prior version 15.85 allows a remote attacker controlling a\nconnected endpoint to write files outside the intended destination directory.\nSuccessful exploitation requires an active TeamViewer session with clipboard\nsynchronization enabled and the victim to paste specially crafted clipboard\ncontent into a local folder. The resulting file writes occur with the\nprivileges of the logged-in user.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.85",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48894",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.154033",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "quicksupport",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.85",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48894",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.154033",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "host",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.0",
+              "lessThan": "15.85",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "14.7.0",
+              "lessThan": "14.7.48894",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "lessThan": "13.2.154033",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:host",
+        "product:quicksupport",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146958",
+      "description": "A heap-based buffer overflow vulnerability\nin the TeamViewer Audio kernel driver, included in TeamViewer Full Client and Host for Windows prior version 15.85, allows a local authenticated\nattacker with low privileges to perform an attacker-controlled write to kernel\nmemory and potentially escalate privileges to NT AUTHORITY\\SYSTEM. By changing\nthe stream format and submitting specially crafted stream data, an attacker can\noverwrite adjacent kernel heap structures.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "teamviewer",
+          "product": "full client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.80",
+              "lessThan": "15.85",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "teamviewer",
+          "product": "host",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "15.80",
+              "lessThan": "15.85",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:full client",
+        "product:host",
+        "vendor:teamviewer"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-16444",
@@ -121874,7 +122055,7 @@
         "shortDescription": "CrushFTP contains an unprotected alternate channel vulnerability. When the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers to obtain admin access via HTTPS.",
         "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
         "dueDate": "2025-08-12",
-        "knownRansomwareCampaignUse": "Unknown"
+        "knownRansomwareCampaignUse": "Known"
       },
       "nvd": {
         "cvss_v3_score": 9.8,
@@ -123392,8 +123573,202 @@
       }
     },
     {
+      "cve_id": "CVE-2026-127137",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.1.2 before 6.1.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.1.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-128848",
+      "description": "Uncontrolled Resource Consumption vulnerability in RTI Connext Professional (Routing Service) allows Sustained Client Engagement. This issue affects Connext Professional: from 7.7.0 before 7.7.0.2, from 7.3.1.1 before 7.3.1.8, from 6.1.2.29 before 6.1.*.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.7.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.3.1.1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.2.29",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-18455",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Security Plugins) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-18456",
+      "description": "Free of Memory not on the Heap vulnerability in RTI Connext Professional (Distributed Logger) allows Abuse Existing Functionality. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "5.0.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-18457",
-      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.3 before 5.2.*.",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.2.35, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.3 before 5.2.*.",
       "cvss_score": 8.3,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -123415,7 +123790,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -123466,7 +123841,7 @@
     },
     {
       "cve_id": "CVE-2026-18459",
-      "description": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.1x before 5.1.*.",
+      "description": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.2.35, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.1x before 5.1.*.",
       "cvss_score": 8.7,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
@@ -123488,7 +123863,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -123594,7 +123969,7 @@
     },
     {
       "cve_id": "CVE-2026-18462",
-      "description": "Integer Overflow or Wraparound, Improper Access Control vulnerability in RTI Connext Professional (Core Libraries) allows Shared Resource Manipulation. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.*.",
+      "description": "Integer Overflow or Wraparound, Improper Access Control vulnerability in RTI Connext Professional (Core Libraries) allows Shared Resource Manipulation. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.2.35.",
       "cvss_score": 7.3,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -123616,7 +123991,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -123649,8 +124024,126 @@
       }
     },
     {
+      "cve_id": "CVE-2026-18475",
+      "description": "Uncontrolled Resource Consumption, Allocation of Resources Without Limits or Throttling vulnerability in RTI Connext Professional (Recording Service) allows Excessive Allocation, Sustained Client Engagement. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-19850",
+      "description": "Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in RTI Connext Professional (Core Libraries) allows Traffic Injection. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.0x before 5.1.*.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.0x",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-2467",
-      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Variables and Tags. This issue affects Connext Professional: from 7.4.0 before 7.7.0, from 7.0.0 before 7.3.1.3, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Variables and Tags. This issue affects Connext Professional: from 7.4.0 before 7.7.0, from 7.0.0 before 7.3.1.3, from 6.1.0 before 6.1.2.35, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
       "cvss_score": 9.2,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:H",
@@ -123672,7 +124165,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -123821,7 +124314,7 @@
     },
     {
       "cve_id": "CVE-2026-3894",
-      "description": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0, from 7.0.0 before 7.3.1.3, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
+      "description": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0, from 7.0.0 before 7.3.1.3, from 6.1.0 before 6.1.2.35, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
       "cvss_score": 9.2,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:H",
@@ -123843,7 +124336,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -123966,8 +124459,52 @@
       }
     },
     {
+      "cve_id": "CVE-2026-77126",
+      "description": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Web Integration Service) allows Format String Injection. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.3.0 before 7.3.1.8, from 6.1.2.16 before 6.1.*.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.2.16",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-7300",
-      "description": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') vulnerability in RTI Connext Professional (Web Integration Service) allows Filter Failure through Buffer Overflow. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.3, from 6.1.2 before 6.1.*.",
+      "description": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') vulnerability in RTI Connext Professional (Web Integration Service) allows Filter Failure through Buffer Overflow. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.3, from 6.1.2 before 6.1.2.35.",
       "cvss_score": 8.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
@@ -123989,7 +124526,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.2",
               "versionType": "custom"
@@ -124022,7 +124559,7 @@
     },
     {
       "cve_id": "CVE-2026-7866",
-      "description": "Stack-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.3x before 5.1.*.",
+      "description": "Stack-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.1, from 7.0.0 before 7.3.1.6, from 6.1.0 before 6.1.2.35, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.3x before 5.1.*.",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
@@ -124044,7 +124581,7 @@
               "versionType": "custom"
             },
             {
-              "lessThan": "6.1.*",
+              "lessThan": "6.1.2.35",
               "status": "affected",
               "version": "6.1.0",
               "versionType": "custom"
@@ -124100,6 +124637,372 @@
       }
     },
     {
+      "cve_id": "CVE-2026-84262",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.1.30 before 6.0.*.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.1.30",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-84263",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "5.0.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-84264",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.1.2 before 6.1.*.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.1.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-84265",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 5.0.0 before 5.1.*.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "5.0.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-86598",
+      "description": "Heap-based Buffer Overflow, Integer Underflow (Wrap or Wraparound) vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.4a before 5.1.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.4a",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-86599",
+      "description": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.x before 5.1.*.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.x",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-8849",
       "description": "Use After Free vulnerability in RTI Connext Professional (Security Plugins) allows File Manipulation. This issue affects Connext Professional: from 7.6.0 before 7.7.0.1.",
       "cvss_score": 7.7,
@@ -124141,6 +125044,272 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-92898",
+      "description": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.2x before 5.1.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.2x",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-92900",
+      "description": "Out-of-bounds Read, Off-by-one Error vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.2 before 5.2.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-92901",
+      "description": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.5e before 5.1.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.5e",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-92902",
+      "description": "Out-of-bounds Read, Integer Overflow or Wraparound vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers, Forced Integer Overflow. This issue affects Connext Professional: from 7.4.0 before 7.7.0.2, from 7.0.0 before 7.3.1.8, from 6.1.0 before 6.1.*, from 6.0.0 before 6.0.*, from 5.3.0 before 5.3.*, from 5.2.0 before 5.2.*, from 4.x before 5.1.*.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "rti",
+          "product": "connext professional",
+          "versions": [
+            {
+              "lessThan": "7.7.0.2",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "7.3.1.8",
+              "status": "affected",
+              "version": "7.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.1.*",
+              "status": "affected",
+              "version": "6.1.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "6.0.*",
+              "status": "affected",
+              "version": "6.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.3.*",
+              "status": "affected",
+              "version": "5.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.2.*",
+              "status": "affected",
+              "version": "5.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "5.1.*",
+              "status": "affected",
+              "version": "4.x",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:connext professional",
+        "vendor:rti"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2024-52301",
@@ -172103,8 +173272,19 @@
         "product:onlyoffice workspace",
         "vendor:onlyoffice"
       ],
-      "active_threat": false,
+      "active_threat": true,
       "probability_score": 0.05861,
+      "kev": {
+        "cveID": "CVE-2026-142119",
+        "vendorProject": "ONLYOFFICE",
+        "product": "Workspace",
+        "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+        "dateAdded": "2026-12-15",
+        "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-18",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -189644,6 +190824,38 @@
       "probability_score": 0.00592
     },
     {
+      "cve_id": "CVE-2026-150230",
+      "description": "Nagios XI before 2026R2 contains an SQL injection vulnerability in the dashboards_v2 API endpoint where the get() method in api/v2/endpoints/dashboards_v2/index.php concatenates the id request parameter directly into SQL queries passed to exec_sql_query() without parameterization or sanitization. Authenticated attackers with any user role can send crafted id values to read arbitrary data from the Nagios XI database, including user password hashes, API keys and the fusekey value, which grants full access to the Nagios XI REST API.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "nagios enterprises, llc",
+          "product": "nagios xi",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2026R2",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nagios xi",
+        "vendor:nagios enterprises, llc"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-48553",
       "description": "Nagios Core before 4.5.13 and Nagios XI before 2026R1.5 are vulnerable to authenticated remote code execution via custom-variable macro injection through the Nagios Remote Data Processor (NRDP). When a custom variable defined on a host, service, or contact is referenced in a shell-executed command line, an authenticated attacker with NRDP access can inject OS commands through the macro value. Exploitation requires a non-default configuration in which a custom variable is defined and referenced in a shell-executed command.",
       "cvss_score": 7.7,
@@ -192614,6 +193826,38 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-127144",
+      "description": "djangorestframework-datatables\u00a0by default\u00a0does not\u00a0allowlist the model fields usable for filtering and its main backend also allows filtering and ordering across model relations.\u00a0This permits remote attackers to obtain sensitive information from the database via crafted request parameters corresponding to arbitrary schema fields (e.g. author__password), using differential responses as a boolean indicator for blind ORM injection with pattern-matching predicates such as ^abc.\n\n\n\n\nThis issue was fixed in version 0.8.0.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "django-rest-framework-datatables",
+          "product": "djangorestframework-datatables",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "0.8.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:djangorestframework-datatables",
+        "vendor:django-rest-framework-datatables"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-128014",
