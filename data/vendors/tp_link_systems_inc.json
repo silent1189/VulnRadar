@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:58:57+00:00",
+  "generated_at": "2026-12-17T07:11:44+00:00",
   "vendor": "tp_link_systems_inc",
-  "count": 138,
+  "count": 139,
   "items": [
     {
       "cve_id": "CVE-2025-10991",
@@ -7970,6 +7970,51 @@
         "cpe_count": 0,
         "reference_count": 8
       }
+    },
+    {
+      "cve_id": "CVE-2026-126538",
+      "description": "An OS command injection vulnerability exists in the tether time synchronization handler of the Archer AX21 and AX23 due to insufficient input validation. This vulnerability allows an adjacent authenticated attacker to inject and execute arbitrary OS commands through the concatenation of unvalidated parameters into shell commands.Successful exploitation could allow an attacker to execute arbitrary commands and potentially gain full control of the affected device.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "archer ax21 v5.46",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.2.2 Build 20261117 rel.13588",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "archer ax23 v2",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.2.1 Build 20261026 rel.44263",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:archer ax21 v5.46",
+        "product:archer ax23 v2",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-12760",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:58:57+00:00",
+  "generated_at": "2026-12-17T07:11:44+00:00",
   "vendor": "watchguard",
-  "count": 165,
+  "count": 168,
   "items": [
     {
       "cve_id": "CVE-2024-1417",
@@ -3270,6 +3270,102 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-139946",
+      "description": "A missing authentication vulnerability in WatchGuard Agent's encryption shared memory channel allows a local, unprivileged attacker to inject data that is consumed by the SYSTEM-level agent service. The shared memory channel lacks access restrictions and performs no verification of the writer's identity, allowing an unprivileged local process to craft and submit data that the privileged service treats as trusted.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver",
+              "lessThan": "1.25.15.0000"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard agent",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-139960",
+      "description": "A logic flaw in WatchGuard Agent's drive encryption response handling allows a local, unprivileged attacker to escalate privileges to SYSTEM by injecting a forged encryption response during an active encryption enrollment, causing the agent to add an attacker-chosen BitLocker protector or record a forged user consent.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver",
+              "lessThan": "1.25.15.0000"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard agent",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-139962",
+      "description": "A missing authentication vulnerability in WatchGuard Agent's drive encryption enrollment communication channel allows a local, unprivileged or low-integrity-level attacker to forge an encryption response and cause the SYSTEM-level agent service to apply an attacker-chosen BitLocker key protector, without requiring any user interaction.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "watchguard",
+          "product": "watchguard agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver",
+              "lessThan": "1.25.15.0000"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:watchguard agent",
+        "vendor:watchguard"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-13043",
