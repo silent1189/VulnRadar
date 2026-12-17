@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T19:00:35+00:00",
+  "generated_at": "2026-12-17T00:58:57+00:00",
   "vendor": "joomla_project",
-  "count": 74,
+  "count": 76,
   "items": [
     {
       "cve_id": "CVE-2022-23793",
@@ -547,7 +547,108 @@
         "vendor:joomla! project"
       ],
       "active_threat": false,
-      "probability_score": 0.00512
+      "probability_score": 0.00512,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-434"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-25226",
+      "description": "Improper handling of identifiers lead to a SQL injection vulnerability in the quoteNameStr method of the database package. Please note: the affected method is a protected method. It has no usages in the original packages in neither the 2.x nor 3.x branch and therefore the vulnerability in question can not be exploited when using the original database class. However, classes extending the affected class might be affected, if the vulnerable method is used.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "joomla! project",
+          "product": "joomla! framework",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0-2.1.1"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0-3.3.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:joomla! framework",
+        "vendor:joomla! project"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00489,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-25227",
+      "description": "Insufficient state checks lead to a vector that allows to bypass 2FA checks.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "joomla! project",
+          "product": "joomla! cms",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0-4.4.12"
+            },
+            {
+              "status": "affected",
+              "version": "5.0.0-5.2.5"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:joomla! cms",
+        "vendor:joomla! project"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0041,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2025-63082",
@@ -581,7 +682,18 @@
         "vendor:joomla! project"
       ],
       "active_threat": false,
-      "probability_score": 0.00229
+      "probability_score": 0.00229,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2025-63083",
@@ -615,7 +727,18 @@
         "vendor:joomla! project"
       ],
       "active_threat": false,
-      "probability_score": 0.00229
+      "probability_score": 0.00229,
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 2,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-120674",
