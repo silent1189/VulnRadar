@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:39:37+00:00",
+  "generated_at": "2026-12-18T05:07:49+00:00",
   "vendor": "_other",
-  "count": 3571,
+  "count": 3593,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -21412,6 +21412,88 @@
       }
     },
     {
+      "cve_id": "CVE-2026-133146",
+      "description": "An improper validation vulnerability\u00a0exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingam",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.1.4",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-133146",
+        "vendorProject": "Ping Identity",
+        "product": "PingAM",
+        "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-80325",
       "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
       "cvss_score": 9.3,
@@ -35948,7 +36030,18 @@
         "vendor:hikvision"
       ],
       "active_threat": false,
-      "probability_score": 0.04641
+      "probability_score": 0.04641,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-57592",
@@ -35978,7 +36071,18 @@
         "vendor:hikvision"
       ],
       "active_threat": false,
-      "probability_score": 0.0063
+      "probability_score": 0.0063,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-284"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-57593",
@@ -36008,7 +36112,18 @@
         "vendor:hikvision"
       ],
       "active_threat": false,
-      "probability_score": 0.0313
+      "probability_score": 0.0313,
+      "nvd": {
+        "cvss_v3_score": 9.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-57600",
@@ -39523,6 +39638,62 @@
       }
     },
     {
+      "cve_id": "CVE-2024-8928",
+      "description": "Temporary files left behind by aborted requests can fill the disk.\n\nPHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request exceeds memory_limit after its file parts have been written, so these files are never removed. An unauthenticated remote attacker can repeat such a request and exhaust disk space or inodes in the upload or system temporary directory. Uploads require file_uploads, which is enabled by default. Temporary files are also left behind when the hard timeout or the hard memory limit terminates the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2024-8932",
       "description": "In PHP versions 8.1.* before 8.1.31, 8.2.* before 8.2.26, 8.3.* before 8.3.14, uncontrolled long string inputs to ldap_escape()\u00a0function on 32-bit systems can cause an integer overflow, resulting in an out-of-bounds write.",
       "cvss_score": 9.8,
@@ -40171,6 +40342,62 @@
       }
     },
     {
+      "cve_id": "CVE-2026-128988",
+      "description": "Shell escaping bypass with legacy charsets can lead to command injection.\n\nescapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-129182",
       "description": "Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown.\n\nA fatal error raised while modified INI settings are restored during request shutdown can repopulate the stored fatal error backtrace after the executor has been cleaned up. The request memory is then freed, and a diagnostic emitted before executor initialization in a later request handled by the same PHP-FPM or mod_php worker can access the stale backtrace. The shutdown error requires per-path configuration of max_memory_limit, or of zlib.output_compression together with output_handler (which .user.ini can also set). The early diagnostic requires Apache per-directory configuration or, for PHP-FPM, a PHP_VALUE or PHP_ADMIN_VALUE parameter sent by the front end. This can cause memory corruption and worker crashes, and may allow remote code execution.\n\nThis issue affects PHP versions 8.5.* before 8.5.13.",
       "cvss_score": 9.2,
@@ -40503,6 +40730,342 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-150185",
+      "description": "Stale multibyte state in shell escaping can hang requests on ZTS builds.\n\nOn thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the worker threads one by one until the server is restarted. Non-thread-safe builds with glibc are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-150630",
+      "description": "PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose process memory or execute arbitrary code with the privileges of the Apache worker. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-150691",
+      "description": "JIT memory corruption after a process is terminated during a compilation.\n\nWhile the OPcache JIT compiles a function or a trace at run time, it stores pointers to memory of the compiling process in shared memory. If that process is terminated before the compilation finishes, other PHP processes sharing the OPcache instance, as with PHP-FPM or the Apache module, use the stale pointers in their own compilations. They crash until PHP is restarted, or corrupt memory, which may allow remote code execution. The JIT has to be enabled, which is not the default, and an attacker cannot cause the termination directly. It can follow from an unrelated crash on a threaded server or from request_terminate_timeout in PHP-FPM.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-150739",
+      "description": "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.\n\nDateTimeZone::getTransitions() and timezone_transitions_get() compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them for a time zone with a daylight saving rule allows an attacker to keep a PHP worker at full CPU load for hours or indefinitely, or to make it allocate memory until the hard memory limit terminates the process, which on thread-safe builds ends every request the process serves. Calls without arguments are not affected. Only availability is affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151070",
+      "description": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151113",
+      "description": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "php group",
+          "product": "php",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "8.2.37",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "lessThan": "8.3.38",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "lessThan": "8.4.29",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "lessThan": "8.5.14",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "lessThan": "8.6.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:php",
+        "vendor:php group"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-17543",
@@ -49331,6 +49894,214 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-129922",
+      "description": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page.  \n\nServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "servicenow",
+          "product": "servicenow ai platform",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Yokohama Patch 13 Hot Fix 5a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 12",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 12a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 12b",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 13",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 5a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 5b",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 5c",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 6",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 7",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 8",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 9",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Brazil Patch 2",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Brazil Patch 3",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:servicenow ai platform",
+        "vendor:servicenow"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u00a0\n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "servicenow",
+          "product": "servicenow ai platform",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Yokohama Patch 13 Hot Fix 5a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 10 Hot Fix 4b",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 12",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 12a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Zurich Patch 13",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 5",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 5a",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 6",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 7",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Australia Patch 8",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Brazil Patch 1",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "Brazil Patch 2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:servicenow ai platform",
+        "vendor:servicenow"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-13016",
@@ -61254,6 +62025,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-123771",
+      "description": "EV::ClickHouse versions before 0.09 for Perl allow a ClickHouse server to block the event loop via the timezone of a DateTime column type.\n\nEV::ClickHouse is an asynchronous ClickHouse client for the EV event loop.\n\nOver the native protocol, the client copies the timezone named in a server-sent DateTime or DateTime64 column type into the TZ environment variable without validation and calls tzset. glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a device that never returns data hangs the process inside tzset. SELECT results reach this when decode_datetime is enabled. From 0.07, a native INSERT also reaches it, as the encoders take column types from the server.\n\nA malicious server, or an attacker on the path of a connection without TLS, can stop every connection and timer in the process.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.09",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.01047,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-123776",
       "description": "RRD::CGI::Image versions through 0.01 for Perl pass CGI query parameters containting \"tz\" to tzset(), , so a FIFO or device path blocks the CGI process.\n\nThe normalize_params method sends any query key matching /tz/i to tz(), which sets $ENV{TZ} to that value, with no validation. It then calls tzset(). glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a blocking device stalls the process inside tzset().",
       "cvss_score": 9.8,
@@ -63533,7 +64344,7 @@
         "cwe_ids": [
           "CWE-190"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 4
       }
     },
@@ -63660,6 +64471,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144507",
+      "description": "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.011",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0092,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-144508",
       "description": "CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nThe server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.",
       "cvss_score": 7.5,
@@ -63694,6 +64545,212 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144514",
+      "description": "AWS::S3 versions before 3.01 for Perl loop forever listing a bucket that holds a key of \"0\", as FileIterator drops a marker that is false in Perl.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nFileIterator continues a listing from the last key of the previous page, but sends that key as the marker only when it is true in Perl. When a page ends with the key \"0\", the next request carries no marker and S3 returns the first page again, so the iteration restarts without end and never reaches the keys after \"0\".\n\nAn attacker who can choose object names in a bucket can make every full listing of it run forever, issuing one ListObjects request per page.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144515",
+      "description": "AWS::S3 versions from 0.040 before 0.17, from 0.18 before 3.01 for Perl upload a key with a leading slash to a different object than the one they read and delete.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nRequests that read or delete an object drop a leading slash from its key, so \"/report.pdf\" addresses the object \"report.pdf\". The upload request builds its URL separately and keeps the slash, so it writes the object \"/report.pdf\". Since 0.18 the honor_leading_slashes option keeps the slash on every request, but it is off by default.\n\nIn an application that stores uploads under user-chosen names and checks ownership by name, a user who uploads \"/report.pdf\" can then read or delete another user's \"report.pdf\".",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.17",
+              "status": "affected",
+              "version": "0.040",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0.18",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00371,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-706"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144516",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to turn an upload into a bucket policy or ACL change, as the key goes into the request URL unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe upload request appends the key to its URL as is and signs the request as parsed, so a \"?\" in the key starts a query string that selects another S3 operation. A key of \"?policy\" sends a signed PutBucketPolicy carrying the file contents, and \"name?acl\" writes the contents as the ACL of the object \"name\".\n\nAn attacker who chooses the name of an uploaded file can replace the bucket policy, for example to make every object public, or set the ACL of another object.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144517",
+      "description": "AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over plain HTTP by default.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe secure attribute defaults to false, and every request URL and presigned URL takes its scheme from it. A client constructed as the documentation shows, without secure, uses http for everything.\n\nAn attacker on the network path can read and modify object contents and listings, and capture the session token, signed requests and presigned URLs.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0025,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-319"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144518",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to add other objects to a delete_multi request, as keys go into the request XML unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\ndelete_multi places each key between Key tags in the Multi-Object Delete body without XML escaping. A key containing \"</Key></Object><Object><Key>\" closes its own entry and opens another naming an object of its choosing.\n\nAn attacker who controls part of a key passed to delete_multi can delete any object the application's credentials allow, including objects outside a per-user prefix.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00474,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-91"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -64931,7 +65988,7 @@
           "CWE-125",
           "CWE-190"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 4
       }
     },
@@ -66641,7 +67698,7 @@
         "cwe_ids": [
           "CWE-680"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 3
       }
     },
@@ -67730,6 +68787,79 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2022-51036",
+      "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "shenzhen landray software co., ltd.",
+          "product": "landray office automation (oa)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:landray office automation (oa)",
+        "vendor:shenzhen landray software co., ltd."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2024-58352",
+      "description": "Landray OA contains an unauthenticated HQL injection vulnerability that allows unauthenticated attackers to query arbitrary Hibernate entity classes by injecting malicious HQL syntax into the uid POST parameter of the wechatLoginHelper.do endpoint. Attackers can exploit the lack of input sanitization in the string-concatenated filter expression passed to the Hibernate findList() call to extract sensitive data such as administrator password hashes and, with sufficient database privileges, perform file-write operations enabling remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-03-11 (UTC).",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "shenzhen landray software co., ltd.",
+          "product": "landry office automation (oa)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:landry office automation (oa)",
+        "vendor:shenzhen landray software co., ltd."
+      ],
+      "active_threat": false,
+      "probability_score": 0.00742,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-564"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -71187,7 +72317,19 @@
         "vendor:the opennms group"
       ],
       "active_threat": false,
-      "probability_score": 0.01426
+      "probability_score": 0.01426,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306",
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-149811",
@@ -71243,7 +72385,20 @@
         "vendor:the opennms group"
       ],
       "active_threat": false,
-      "probability_score": 0.0069
+      "probability_score": 0.0069,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73",
+          "CWE-94",
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-149819",
@@ -71299,7 +72454,19 @@
         "vendor:the opennms group"
       ],
       "active_threat": false,
-      "probability_score": 0.00725
+      "probability_score": 0.00725,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-290"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-89054",
@@ -76336,7 +77503,18 @@
         "vendor:checkpoint"
       ],
       "active_threat": false,
-      "probability_score": 0.00573
+      "probability_score": 0.00573,
+      "nvd": {
+        "cvss_v3_score": 8.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-16232",
@@ -81625,7 +82803,18 @@
         "vendor:thephpleague"
       ],
       "active_threat": false,
-      "probability_score": 0.00644
+      "probability_score": 0.00644,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-150653",
@@ -81662,7 +82851,18 @@
         "vendor:thephpleague"
       ],
       "active_threat": false,
-      "probability_score": 0.00644
+      "probability_score": 0.00644,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-71488",
@@ -81847,7 +83047,7 @@
           "CWE-407"
         ],
         "cpe_count": 1,
-        "reference_count": 2
+        "reference_count": 4
       }
     },
     {
@@ -87897,7 +89097,18 @@
         "vendor:linux mint"
       ],
       "active_threat": false,
-      "probability_score": 0.00484
+      "probability_score": 0.00484,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-843"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2023-45727",
@@ -88169,7 +89380,18 @@
         "vendor:intermesh"
       ],
       "active_threat": false,
-      "probability_score": 0.00917
+      "probability_score": 0.00917,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-25134",
@@ -98272,7 +99494,18 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.00663
+      "probability_score": 0.00663,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-59"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-146958",
@@ -98317,7 +99550,18 @@
         "vendor:teamviewer"
       ],
       "active_threat": false,
-      "probability_score": 0.00209
+      "probability_score": 0.00209,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-16444",
@@ -111384,7 +112628,18 @@
         "vendor:dalibo"
       ],
       "active_threat": false,
-      "probability_score": 0.00955
+      "probability_score": 0.00955,
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-250"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-136498",
@@ -111416,7 +112671,18 @@
         "vendor:dalibo"
       ],
       "active_threat": false,
-      "probability_score": 0.00874
+      "probability_score": 0.00874,
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-19633",
@@ -120705,7 +121971,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00534
+      "probability_score": 0.00534,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-128848",
@@ -120749,7 +122026,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00696
+      "probability_score": 0.00696,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18455",
@@ -120787,7 +122075,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18456",
@@ -120855,7 +122154,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-590"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18457",
@@ -121162,7 +122472,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00522
+      "probability_score": 0.00522,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-19850",
@@ -121230,7 +122552,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00562
+      "probability_score": 0.00562,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-2467",
@@ -121591,7 +122924,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-7300",
@@ -121775,7 +123119,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84263",
@@ -121843,7 +123198,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84264",
@@ -121887,7 +123253,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84265",
@@ -121955,7 +123332,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-86598",
@@ -122023,7 +123411,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122",
+          "CWE-191"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-86599",
@@ -122091,7 +123491,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-682"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-8849",
@@ -122202,7 +123613,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92900",
@@ -122264,7 +123686,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-193"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92901",
@@ -122332,7 +123766,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00632
+      "probability_score": 0.00632,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92902",
@@ -122400,7 +123845,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00632
+      "probability_score": 0.00632,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-190"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2024-52301",
@@ -123912,48 +125369,6 @@
         ],
         "cpe_count": 1,
         "reference_count": 7
-      }
-    },
-    {
-      "cve_id": "CVE-2024-58352",
-      "description": "Landray OA contains an unauthenticated HQL injection vulnerability that allows unauthenticated attackers to query arbitrary Hibernate entity classes by injecting malicious HQL syntax into the uid POST parameter of the wechatLoginHelper.do endpoint. Attackers can exploit the lack of input sanitization in the string-concatenated filter expression passed to the Hibernate findList() call to extract sensitive data such as administrator password hashes and, with sufficient database privileges, perform file-write operations enabling remote code execution. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-03-11 (UTC).",
-      "cvss_score": 8.7,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-      "affected": [
-        {
-          "vendor": "shenzhen landray software co., ltd.",
-          "product": "landry office automation (oa)",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "0",
-              "versionType": "custom"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:landry office automation (oa)",
-        "vendor:shenzhen landray software co., ltd."
-      ],
-      "active_threat": false,
-      "probability_score": 0.00742,
-      "nvd": {
-        "cvss_v3_score": 7.5,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-564"
-        ],
-        "cpe_count": 0,
-        "reference_count": 4
       }
     },
     {
@@ -146991,7 +148406,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00527
+      "probability_score": 0.00527,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-149494",
@@ -147028,7 +148454,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.0061
+      "probability_score": 0.0061,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-441"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-149495",
@@ -147082,7 +148519,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00687
+      "probability_score": 0.00687,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1289"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-151513",
@@ -147136,7 +148584,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00635
+      "probability_score": 0.00635,
+      "nvd": {
+        "cvss_v3_score": 5.9,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151515",
@@ -147190,7 +148649,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00592
+      "probability_score": 0.00592,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151516",
@@ -147244,7 +148714,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00734
+      "probability_score": 0.00734,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-789"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-151517",
@@ -147281,7 +148762,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00734
+      "probability_score": 0.00734,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151522",
@@ -147335,7 +148827,18 @@
         "vendor:axios"
       ],
       "active_threat": false,
-      "probability_score": 0.00584
+      "probability_score": 0.00584,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-674"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-25639",
@@ -150294,15 +151797,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-116"
         ],
-        "cpe_count": 0,
-        "reference_count": 17
+        "cpe_count": 6,
+        "reference_count": 18
       }
     },
     {
@@ -170528,8 +172031,8 @@
           "CWE-345",
           "CWE-502"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 2,
+        "reference_count": 3
       }
     },
     {
@@ -173617,7 +175120,18 @@
         "vendor:budibase"
       ],
       "active_threat": false,
-      "probability_score": 0.0053
+      "probability_score": 0.0053,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-72849",
@@ -176201,7 +177715,21 @@
         "vendor:kunchenguid"
       ],
       "active_threat": false,
-      "probability_score": 0.00489
+      "probability_score": 0.00489,
+      "nvd": {
+        "cvss_v3_score": 8.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-290",
+          "CWE-306",
+          "CWE-346",
+          "CWE-352"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-102489",
@@ -186736,7 +188264,18 @@
         "vendor:eclipse foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00696
+      "probability_score": 0.00696,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-18660",
@@ -188095,7 +189634,18 @@
         "vendor:nagios enterprises, llc"
       ],
       "active_threat": false,
-      "probability_score": 0.00591
+      "probability_score": 0.00591,
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-150230",
@@ -188127,7 +189677,18 @@
         "vendor:nagios enterprises, llc"
       ],
       "active_threat": false,
-      "probability_score": 0.00423
+      "probability_score": 0.00423,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-48553",
@@ -191131,7 +192692,18 @@
         "vendor:django-rest-framework-datatables"
       ],
       "active_threat": false,
-      "probability_score": 0.00898
+      "probability_score": 0.00898,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-128014",
@@ -191995,7 +193567,18 @@
         "vendor:cirrus link solutions"
       ],
       "active_threat": false,
-      "probability_score": 0.01013
+      "probability_score": 0.01013,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-258"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-134908",
@@ -192166,7 +193749,18 @@
         "vendor:cirrus link solutions"
       ],
       "active_threat": false,
-      "probability_score": 0.01175
+      "probability_score": 0.01175,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-259"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-12225",
@@ -192975,6 +194569,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-154269",
+      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "drupal",
+          "product": "drupal core",
+          "versions": [
+            {
+              "lessThan": "10.6.24",
+              "status": "affected",
+              "version": "0.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.4.15",
+              "status": "affected",
+              "version": "11.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.5.1",
+              "status": "affected",
+              "version": "11.5.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.0.1",
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-154269",
+        "vendorProject": "Drupal",
+        "product": "Core",
+        "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-9082",
       "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Drupal Drupal core allows SQL Injection.\n\nThis issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.",
       "cvss_score": 9.8,
@@ -193292,7 +194944,18 @@
         "vendor:joomlacontenteditor.net"
       ],
       "active_threat": false,
-      "probability_score": 0.00753
+      "probability_score": 0.00753,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-48907",
@@ -194218,7 +195881,18 @@
         "vendor:devitemsllc"
       ],
       "active_threat": false,
-      "probability_score": 0.01173
+      "probability_score": 0.01173,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 9
+      }
     },
     {
       "cve_id": "CVE-2026-19806",
@@ -194958,7 +196632,18 @@
         "vendor:extensionsforjoomla.com"
       ],
       "active_threat": false,
-      "probability_score": 0.00483
+      "probability_score": 0.00483,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-434"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-141960",
@@ -194988,7 +196673,18 @@
         "vendor:extensionsforjoomla.com"
       ],
       "active_threat": false,
-      "probability_score": 0.00564
+      "probability_score": 0.00564,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-146791",
@@ -196190,7 +197886,7 @@
           "CWE-502"
         ],
         "cpe_count": 0,
-        "reference_count": 5
+        "reference_count": 6
       }
     },
     {
@@ -196268,7 +197964,18 @@
         "vendor:django-cms"
       ],
       "active_threat": false,
-      "probability_score": 0.01194
+      "probability_score": 0.01194,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
     },
     {
       "cve_id": "CVE-2026-54623",
@@ -196547,7 +198254,18 @@
         "vendor:pynapple-org"
       ],
       "active_threat": false,
-      "probability_score": 0.00421
+      "probability_score": 0.00421,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-149969",
@@ -196579,7 +198297,18 @@
         "vendor:django-import-export"
       ],
       "active_threat": false,
-      "probability_score": 0.00782
+      "probability_score": 0.00782,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-14544",
@@ -196748,7 +198477,18 @@
         "vendor:insightsoftwareconsortium"
       ],
       "active_threat": false,
-      "probability_score": 0.00368
+      "probability_score": 0.00368,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
     },
     {
       "cve_id": "CVE-2026-150205",
@@ -196793,7 +198533,18 @@
         "vendor:tinyhttp"
       ],
       "active_threat": false,
-      "probability_score": 0.01506
+      "probability_score": 0.01506,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-23"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
     },
     {
       "cve_id": "CVE-2026-150513",
@@ -196825,7 +198576,84 @@
         "vendor:luzifer"
       ],
       "active_threat": false,
-      "probability_score": 0.0044
+      "probability_score": 0.0044,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154860",
+      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+      "affected": [
+        {
+          "vendor": "bijetsoft",
+          "product": "bios report",
+          "versions": [
+            {
+              "version": "6.1 B20240815",
+              "status": "affected"
+            },
+            {
+              "version": "7.0 B20260212",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:bios report",
+        "vendor:bijetsoft"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155156",
+      "description": "chrome-php/chrome before 1.17.1 contains an insecure temporary file vulnerability in BrowserProcess::createTempDir() that allows local attackers to supply the browser profile directory by exploiting a tempnam()/unlink()/mkdir() race. Attackers who can write to the shared temporary directory can pre-create the --user-data-dir path to read session cookies or run programs via a planted extension with a native messaging host.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "chrome-php",
+          "product": "chrome",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "1.17.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:chrome",
+        "vendor:chrome-php"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15183",
@@ -215667,7 +217495,18 @@
         "vendor:netbsd"
       ],
       "active_threat": false,
-      "probability_score": 0.00301
+      "probability_score": 0.00301,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92263",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:39:37+00:00",
+  "generated_at": "2026-12-18T05:07:49+00:00",
   "vendor": "mongodb",
-  "count": 186,
+  "count": 187,
   "items": [
     {
       "cve_id": "CVE-2025-11575",
@@ -688,7 +688,7 @@
         "cwe_ids": [
           "CWE-1025"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 4
       }
     },
@@ -731,7 +731,7 @@
         "cwe_ids": [
           "CWE-943"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 4
       }
     },
@@ -774,7 +774,7 @@
         "cwe_ids": [
           "CWE-185"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 4
       }
     },
@@ -1166,7 +1166,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 1
       }
     },
@@ -2192,7 +2192,7 @@
         "cwe_ids": [
           "CWE-617"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 1
       }
     },
@@ -2874,14 +2874,14 @@
       "active_threat": false,
       "probability_score": 0.00266,
       "nvd": {
-        "cvss_v3_score": 7.4,
+        "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-299"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 1
       }
     },
@@ -3145,7 +3145,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 1
       }
     },
@@ -3671,55 +3671,6 @@
           "CWE-843"
         ],
         "cpe_count": 4,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2026-13067",
-      "description": "When PROXY protocol v2 is used on the Unix domain socket path, roles derived from X.509 client certificates may not be validated against the configured tlsCATrusts allow-list. This can result in unintended role assignments following MONGODB-X509 authentication. Affected scenarios require local access to the proxy Unix domain socket and a valid X.509 certificate issued by a trusted certificate authority.",
-      "cvss_score": 7.2,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-      "affected": [
-        {
-          "vendor": "mongodb",
-          "product": "mongodb server",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "8.0",
-              "lessThan": "8.0.28",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "8.3.0",
-              "lessThan": "8.3.7",
-              "versionType": "semver"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:mongodb server",
-        "vendor:mongodb"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00071,
-      "nvd": {
-        "cvss_v3_score": 6.3,
-        "cvss_v3_severity": "MEDIUM",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-863"
-        ],
-        "cpe_count": 2,
         "reference_count": 1
       }
     },
@@ -5533,7 +5484,18 @@
         "vendor:mongodb"
       ],
       "active_threat": false,
-      "probability_score": 0.00736
+      "probability_score": 0.00736,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-14881",
@@ -5577,6 +5539,132 @@
         "cpe_count": 1,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-155000",
+      "description": "A failure to neutralize special characters in externally supplied text allows a remote endpoint that a user connects to from the database integration for the code editor to control the content of an editor notification, including embedding an actionable link. No credentials are required of the remote endpoint. If the user activates that link, arbitrary code may run on the user's workstation with that user's privileges, which may result in unintended disclosure or modification of data and loss of availability of local resources.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "vs code plugin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.0.2",
+              "lessThanOrEqual": "1.18.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:vs code plugin",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155002",
+      "description": "MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a connection URL before that URL is rebuilt for use. As a result, the connection options actually applied can differ from the ones the application's connection-option policy check inspected. A party who induces a user to open a specially crafted connection link can silently turn on connection options that the policy check would otherwise flag and prompt about, which may result in unintended disclosure or modification of the data exchanged with the connected deployment. No privileges are required, but user interaction is necessary.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "compass",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.42.1",
+              "lessThanOrEqual": "1.42.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.43.0",
+              "lessThanOrEqual": "1.43.6",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.44.0",
+              "lessThanOrEqual": "1.44.7",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.45.0",
+              "lessThanOrEqual": "1.45.4",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.46.0",
+              "lessThanOrEqual": "1.46.11",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.47.0",
+              "lessThanOrEqual": "1.47.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.48.0",
+              "lessThanOrEqual": "1.48.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.49.0",
+              "lessThanOrEqual": "1.49.15",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.50.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.51.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.52.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.53.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:compass",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-18687",
@@ -8713,7 +8801,7 @@
         "cwe_ids": [
           "CWE-787"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 3
       }
     },
