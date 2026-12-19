@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:59:50+00:00",
+  "generated_at": "2026-12-19T01:19:10+00:00",
   "vendor": "red_hat",
-  "count": 402,
+  "count": 403,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -84548,6 +84548,18 @@
         },
         {
           "vendor": "red hat",
+          "product": "migration toolkit for virtualization 2.12",
+          "versions": [
+            {
+              "version": "1797503449",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat ansible automation platform 2.5",
           "versions": [
             {
@@ -84765,11 +84777,6 @@
         {
           "vendor": "red hat",
           "product": "migration toolkit for applications 8",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "migration toolkit for virtualization",
           "versions": null
         },
         {
@@ -91132,6 +91139,37 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-154579",
+      "description": "A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation of the MulticlusterHub custom resource (CR), a user with namespace edit permissions can create the MulticlusterHub CR in a namespace they control, causing the operator to create its privileged resources in that namespace. This allows privilege escalation on affected clusters. Clusters with an existing MulticlusterHub CR are not affected, as the operator rejects creation of additional instances.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 5",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat advanced cluster management for kubernetes 2",
+        "product:red hat advanced cluster management for kubernetes 5",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00294
     },
     {
       "cve_id": "CVE-2026-15143",
@@ -103835,6 +103873,11 @@
         },
         {
           "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat data grid 8",
           "versions": null
         },
@@ -103861,6 +103904,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:red hat build of apache camel 4.22.1 for spring boot 4.1.3",
+        "product:red hat build of apache camel for spring boot 4",
         "product:red hat jboss enterprise application platform 7.4 els on rhel 7",
         "product:red hat jboss enterprise application platform 7.4.25",
         "product:red hat jboss enterprise application platform 8.1 for rhel 10",
@@ -109326,10 +109370,82 @@
       "affected": [
         {
           "vendor": "red hat",
+          "product": "multicluster engine for kubernetes 2.11",
+          "versions": [
+            {
+              "version": "1797125766",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
           "product": "multicluster engine for kubernetes 2.17",
           "versions": [
             {
               "version": "1796082241",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "multicluster engine for kubernetes 2.8",
+          "versions": [
+            {
+              "version": "1797232823",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "multicluster engine for kubernetes 2.9",
+          "versions": [
+            {
+              "version": "1797231293",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 4.12",
+          "versions": [
+            {
+              "version": "1796939106",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 4.14",
+          "versions": [
+            {
+              "version": "1796889464",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 4.18",
+          "versions": [
+            {
+              "version": "1797306810",
               "lessThan": "*",
               "versionType": "rpm",
               "status": "unaffected"
@@ -109504,11 +109620,6 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat openshift container platform 4",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
           "product": "red hat openshift container platform 5",
           "versions": null
         },
@@ -109535,7 +109646,10 @@
       "priority_label": "",
       "matched_terms": [
         "product:multicluster engine for kubernetes",
+        "product:multicluster engine for kubernetes 2.11",
         "product:multicluster engine for kubernetes 2.17",
+        "product:multicluster engine for kubernetes 2.8",
+        "product:multicluster engine for kubernetes 2.9",
         "vendor:red hat"
       ],
       "active_threat": false,
@@ -126229,6 +126343,90 @@
         },
         {
           "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797453382",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797453422",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797449084",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797453328",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797454934",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797456288",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat ai inference server 3.6",
+          "versions": [
+            {
+              "version": "1797453856",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat cost management on-premise 1",
           "versions": [
             {
@@ -126257,6 +126455,18 @@
           "versions": [
             {
               "version": "1795539844",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat hardened images",
+          "versions": [
+            {
+              "version": "6.1.1-0.1.hum1",
               "lessThan": "*",
               "versionType": "rpm",
               "status": "unaffected"
@@ -127485,6 +127695,11 @@
         },
         {
           "vendor": "red hat",
+          "product": "red hat build of apache camel for spring boot 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat enterprise linux 10",
           "versions": null
         },
@@ -127551,6 +127766,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:red hat build of apache camel 4.22.1 for spring boot 4.1.3",
+        "product:red hat build of apache camel for spring boot 4",
         "product:red hat jboss enterprise application platform 7",
         "product:red hat jboss enterprise application platform 8",
         "product:red hat jboss enterprise application platform expansion pack",

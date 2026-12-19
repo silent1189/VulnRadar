@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:59:50+00:00",
+  "generated_at": "2026-12-19T01:19:10+00:00",
   "vendor": "_other",
-  "count": 3593,
+  "count": 3613,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -21413,7 +21413,7 @@
     },
     {
       "cve_id": "CVE-2026-133146",
-      "description": "An improper validation vulnerability\u00a0exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
       "cvss_score": 9.5,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
@@ -27093,6 +27093,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-101931",
+      "description": "LibreOffice can verify the digital signatures of documents and macros, and shows who signed them. Macros signed by an author the user has chosen to trust can run without asking. The certificate shown as the signer was not checked to be the one that made the signature, so a document could be shown as signed by someone who did not sign it, and its macros could be treated as coming from a trusted author. In fixed versions the signer shown is the one whose certificate made the signature.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "the document foundation",
+          "product": "libreoffice",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "26.8",
+              "lessThan": "< 26.8.3",
+              "versionType": "26.8 series"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:libreoffice",
+        "vendor:the document foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-104007",
@@ -106495,6 +106527,44 @@
       }
     },
     {
+      "cve_id": "CVE-2026-150834",
+      "description": "Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget & Block by WPZOOM social-icons-widget-by-wpzoom allows Object Injection.This issue affects Social Icons Widget & Block by WPZOOM: from n/a through 5.0.5.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "wpzoom",
+          "product": "social icons widget & block by wpzoom",
+          "versions": [
+            {
+              "version": "0",
+              "versionType": "custom",
+              "status": "affected",
+              "lessThanOrEqual": "5.0.5",
+              "changes": [
+                {
+                  "at": "5.0.6",
+                  "status": "unaffected"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:social icons widget & block by wpzoom",
+        "vendor:wpzoom"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-39597",
       "description": "Unauthenticated Cross Site Scripting (XSS) in WPZOOM Addons for Elementor <= 1.3.4 versions.",
       "cvss_score": 7.1,
@@ -108338,6 +108408,36 @@
         "cpe_count": 4,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-95803",
+      "description": "A heap-based buffer overflow vulnerability in HPE NonStop\u00a0SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "hewlett packard enterprise",
+          "product": "hpe nonstop sql compiler agent on windows t1212",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "T1212L01"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:hpe nonstop sql compiler agent on windows t1212",
+        "vendor:hewlett packard enterprise"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00385
     },
     {
       "cve_id": "CVE-2024-23304",
@@ -180488,6 +180588,402 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146857",
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146857",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146859",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "mitel",
+          "product": "mivoice business solution virtual instance (mivb svi)",
+          "versions": [
+            {
+              "lessThan": "R2.1.0.9-6",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146868",
+        "vendorProject": "Mitel",
+        "product": "MiCollab and MiVoice",
+        "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+      "cvss_score": 6.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146879",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 9.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146888",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155111",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155112",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155117",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-104756",
+      "description": "Use of Hard-coded Credentials vulnerability in Monofor Yaz\u0131l\u0131m A.\u015e. Monofor Identity Client for Windows allows Authentication Abuse.\n\nThis issue affects Monofor Identity Client for Windows: before 2.4.29.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "monofor yaz\u0131l\u0131m a.\u015f.",
+          "product": "monofor identity client for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.4.29",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:monofor identity client for windows",
+        "vendor:monofor yaz\u0131l\u0131m a.\u015f."
+      ],
+      "active_threat": false,
+      "probability_score": 0.00173
+    },
+    {
+      "cve_id": "CVE-2026-126688",
+      "description": "Missing Authorization vulnerability in Monofor Yaz\u0131l\u0131m A.\u015e. Monofor Identity Client for Windows allows Authentication Bypass.\n\nThis issue affects Monofor Identity Client for Windows: before 2.4.29.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "monofor yaz\u0131l\u0131m a.\u015f.",
+          "product": "monofor identity client for windows",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.4.29",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:monofor identity client for windows",
+        "vendor:monofor yaz\u0131l\u0131m a.\u015f."
+      ],
+      "active_threat": false,
+      "probability_score": 0.00515
+    },
+    {
       "cve_id": "CVE-2026-104827",
       "description": "react/http is an event-driven, streaming HTTP client and server implementation for ReactPHP. From 1.0.0 until 1.11.1, React\\Http\\Browser uses ClientRequestStream::handleData() to append response-header bytes to an internal buffer without enforcing a size limit. A remote server can send a valid status line and partial header, withhold the \\r\\n\\r\\n or \\n\\n header terminator, and continue streaming data so the buffer grows for the life of the connection. Applications that fetch attacker-controlled or attacker-influenced URLs, including URLs reached through redirects, can exhaust PHP memory_limit and crash the event-loop or worker process. Confidentiality and integrity are unaffected. This issue is fixed in version 1.11.1.",
       "cvss_score": 7.5,
@@ -185856,6 +186352,228 @@
       }
     },
     {
+      "cve_id": "CVE-2026-155439",
+      "description": "In HAProxy 3.2 before 3.2.29, 3.3 before 3.3.20, 3.4 before 3.4.10 and 3.5 before 3.5.1, the QUIC multiplexer (mux-quic) can leave a stream at the front of its STOP_SENDING/RESET_STREAM send list after emitting only a STOP_SENDING frame for it while the stream still has data to send. If another stream then needs a STOP_SENDING or RESET_STREAM frame, a BUG_ON() assertion fails and the HAProxy process terminates. A remote, unauthenticated client can use this to cause a denial of service on instances with a QUIC listener.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "3.2.29",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.3.20",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.4.10",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.5.1",
+              "status": "affected",
+              "version": "3.5.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise",
+          "versions": [
+            {
+              "lessThan": "hapee-3.2r1-lb-1.0.0-380.1640",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "hapee-3.3r1-lb-1.0.0-379.1436",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "hapee-3.4r1-lb-1.0.0-383.996",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "17.5.42",
+              "status": "affected",
+              "version": "17.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.21",
+              "status": "affected",
+              "version": "18.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.6",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "3.2.23",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.4.4",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "1.0.14",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "1.1.4",
+              "status": "affected",
+              "version": "1.1.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00877
+    },
+    {
+      "cve_id": "CVE-2026-155440",
+      "description": "In HAProxy 3.4 before 3.4.10 and 3.5 before 3.5.1, the HTTP/2 multiplexer (mux-h2) does not reject a HEADERS frame received on a stream that is already in an error state. A remote, unauthenticated client, or a server reached over an HTTP/2 backend connection, can use this to cause a denial of service. Earlier versions are impacted but do not appear to cause a denial of service.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "3.4.10",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.5.1",
+              "status": "affected",
+              "version": "3.5.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise",
+          "versions": [
+            {
+              "lessThan": "3.4r1-383.991",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "18.5.5",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "3.4.4",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "1.1.4",
+              "status": "affected",
+              "version": "1.1.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00877
+    },
+    {
       "cve_id": "CVE-2026-110354",
       "description": "HAProxy 3 before 3.4.6 allows a remote unauthenticated attacker to cause a denial of service (persistent worker-thread CPU exhaustion) via an HTTP/1.1 chunked request. Although the H1 multiplexer drains the request before closing the stream, the parser repeatedly re-processes the same bytes without making progress. The affected thread stays busy at 100% CPU after timeouts expire and after the client disconnects, and repeated requests can consume all worker threads until the process is restarted.",
       "cvss_score": 7.5,
@@ -188188,6 +188906,38 @@
         "cpe_count": 0,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-149418",
+      "description": "In Eclipse Ankaios version 1.0.0 to 1.1.0, the Control Interface\n\n\n\nauthorizer's path pattern comparison treats a wildcard (\"*\") in an\n\n\n\nallow/deny rule as matching any value, but does not apply the same\n\n\n\ntreatment when the wildcard appears in the request's own field or\n\n\n\nupdate mask. This allows a workload to bypass a more specific\n\n\n\ndenyRules entry using a wildcarded request mask, granting it\n\n\n\nunauthorized read or write access to cluster state it should have been\n\n\n\ndenied.",
+      "cvss_score": 8.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "eclipse ankaios",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "lessThanOrEqual": "1.1.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:eclipse ankaios",
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-18660",
@@ -192069,6 +192819,62 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-151678",
+      "description": "Improper neutralization of special elements in data query logic (Cypher injection) in the anyOf / allOf placeholder handling for custom queries in Neo4j Spring Data Neo4j versions 7.1.0 through 8.0.9, 8.1.0 through 8.1.3, and 8.2.0 allows a remote attacker to execute arbitrary Cypher, if the underlying repository method accepts a scalar String value instead of a collection/list. Exploitation requires an application that passes unvalidated user input to such a repository method.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "neo4j",
+          "product": "spring data neo4j",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.*",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThan": "8.0.10",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThan": "8.1.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.2.0",
+              "lessThan": "8.2.1",
+              "versionType": "maven"
+            },
+            {
+              "status": "unaffected",
+              "version": "8.2.1",
+              "lessThan": "*",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:spring data neo4j",
+        "vendor:neo4j"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00536
     },
     {
       "cve_id": "CVE-2026-125160",
@@ -197218,6 +198024,82 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144752",
+      "description": "Under some circumstances external control of file name or path vulnerability in Pointsharp GmbH Cryptshare for Outlook (Classic) on Windows in combination with Pointsharp GmbH Cryptshare Server before v7.7.5 allows Path Traversal.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "pointsharp gmbh",
+          "product": "cryptshare for outlook (classic)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "pointsharp gmbh",
+          "product": "cryptshare server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "7.7.5",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:cryptshare for outlook (classic)",
+        "vendor:pointsharp gmbh"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00428
+    },
+    {
+      "cve_id": "CVE-2026-144764",
+      "description": "Improper input validation in the Cryptshare for Outlook (Classic) add-in prior to v3.0.5 allows a remote attacker to execute arbitrary code on a user's system.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "pointsharp gmbh",
+          "product": "cryptshare for outlook (classic)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:cryptshare for outlook (classic)",
+        "vendor:pointsharp gmbh"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00671
+    },
+    {
       "cve_id": "CVE-2026-145153",
       "description": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll.",
       "cvss_score": 9.2,
@@ -198500,6 +199382,36 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-152128",
+      "description": "django-helpdesk is a Django application for managing help desk tickets. In versions up to and including 2.4.0, when per-queue staff permissions are enabled, several views that resolve tickets or follow-ups from caller-supplied IDs omit the required queue permission check or check the wrong object. Restricted staff can consequently read ticket descriptions, submitter details, attachment metadata, and private follow-ups, and can modify or move tickets in queues outside their permissions. Version 2.4.1 fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "django-helpdesk",
+          "product": "django-helpdesk",
+          "versions": [
+            {
+              "version": "< 2.4.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:django-helpdesk",
+        "vendor:django-helpdesk"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-154860",
