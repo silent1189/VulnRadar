@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T01:19:10+00:00",
+  "generated_at": "2026-12-19T07:45:51+00:00",
   "vendor": "xen",
-  "count": 55,
+  "count": 59,
   "items": [
     {
       "cve_id": "CVE-2022-23033",
@@ -1507,6 +1507,170 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119785",
+      "description": "Xenstore-stubdom uses xen-9pfsd as a file backend during live update.\nFor writing data, xen-9pfsd is using memcpy() to copy the data to be\nwritten with potentially overlapping source and destination areas.  This\nis undefined behavior for memcpy().",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-533"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00988,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-823"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142561",
+      "description": "Xen Page Table Isolation (XPTI) was introduced to mitigate the Meltdown\nvulnerability (XSA-254, CVE-2017-5754).  When XPTI is active 64-bit PV\nguests run on minimal page tables, to prevent them from obtaining\ninformation pertaining to other guests by way of speculation.  However,\nthe current logic fails to hide the map-cache holding transient mappings\nof pages with varying ownership.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-534"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00692,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142565",
+      "description": "The shared info page of a domain belongs to Xen, and is only freed on\ndomain destruction.  An HVM or PVH guest can map the page into its physical\naddress space and then release it again using XENMEM_decrease_reservation.\nThis drops the only reference held on the page, while Xen keeps using it.\n\nWhen a soft reset is then performed on the domain, Xen attempts to take\na temporary reference on the shared info page.  It fails to notice that\nno reference could be obtained, and drops one regardless.  The reference\ncount underflows, corrupting the state recorded for the page, and Xen\nhits a BUG() check when the page is freed as part of destroying the\ndomain.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-548"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00647,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142566",
+      "description": "Guest accesses starting within the emulated virtual IO-APIC MMIO window\nbut extending past its end will result in a NULL de-reference, crashing\nXen.\n\nUserspace guest accesses crossing any emulated MMIO boundary may crash\nthe VM.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-549"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00804,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
