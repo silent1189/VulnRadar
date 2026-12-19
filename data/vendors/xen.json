@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:45:51+00:00",
+  "generated_at": "2026-12-19T14:03:04+00:00",
   "vendor": "xen",
-  "count": 59,
+  "count": 68,
   "items": [
     {
       "cve_id": "CVE-2022-23033",
@@ -1510,6 +1510,47 @@
       }
     },
     {
+      "cve_id": "CVE-2026-119784",
+      "description": "The init-dom0less helper is used to write Xenstore entries related to\ndomUs which have been started via the dom0less feature at system boot\ndirectly by the hypervisor.\n\nThe Xenstore entries beneath the /local/domain path are all written\nwith the respective domain as the owner, resulting in those entries\nbeing writable by the domUs owning them.  When a domain is created via\nXen tools, those entries will partially be owned by dom0, in order to\navoid the domUs being able to modify them.\n\nThe wrong permissions enable the domUs to modify entries which the Xen\ntools rely on to be correct, e.g. the /local/domain/<domid>/name entry,\nwhich is used by Xen tools to translate a domain name into a domid.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-536"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00252,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-119785",
       "description": "Xenstore-stubdom uses xen-9pfsd as a file backend during live update.\nFor writing data, xen-9pfsd is using memcpy() to copy the data to be\nwritten with potentially overlapping source and destination areas.  This\nis undefined behavior for memcpy().",
       "cvss_score": 7.5,
@@ -1537,7 +1578,7 @@
         "vendor:xen"
       ],
       "active_threat": false,
-      "probability_score": 0.00988,
+      "probability_score": 0.0095,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1545,6 +1586,170 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-823"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119786",
+      "description": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in\nxenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is\nused to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory\nhypercalls.  However the IOMMU flush done in xenmem_add_to_physmap() might\nnot be wide enough.\n\nThis may leave stale IOMMU TLB entries, allowing the guest access to memory\nno longer assigned to it.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-537"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00894,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-284"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119787",
+      "description": "When descending NPT page tables, truncation of the incoming GFN can\noccur, as it is expected that the upper bits are all zero.  Due to a\nmissing bounds check they may not be, resulting in P2M and IOMMU\nmappings to potentially go out of sync: An entry may thus later be\nremoved from the P2M (as the authoritative source) wihtout also being\nremoved from the IOMMU page tables.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-538"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00966,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-193"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119788",
+      "description": "The VM Generation ID lives at a fixed position in guest memory chosen by\nhvmloader, but the HVM_PARAM which hvmloader uses to communicates the\nlocation to the toolstack is generally writable by the guest kernel.\n\nWhen libxl comes to update the Generation ID, it maps only a single page\nof guest RAM, without checking whether the ID crosses a page boundary.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-539"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00553,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142560",
+      "description": "Grant tables come in two versions, and domains are permitted to freely\nchange between them (subject to certain constraints).  For domains to use\nthe facility, both the \"normal\" shared pages (applicable to v1 and v2) and\nthe \"status\" pages (applicable to v2 only) need to be mapped by the domain\ninto its address space.\n\nWhen transitioning from v2 to v1, it's possible for domains to keep access\nto the status pages after those are freed.  HVM/PVH domains can keep the\npages mapped in the p2m, while PV domains can keep stale TLB entries\npointing to them.\n\nAdditionally, HVM/PVH domains can trigger a BUG_ON() during the transition\nfrom v2 -> v1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-540"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00632,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
         ],
         "cpe_count": 0,
         "reference_count": 3
@@ -1578,7 +1783,7 @@
         "vendor:xen"
       ],
       "active_threat": false,
-      "probability_score": 0.00692,
+      "probability_score": 0.00718,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1589,6 +1794,47 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142562",
+      "description": "On Arm, Xen does not check that the address given to\nGNTTABOP_unmap_grant_ref is where the grant is mapped.  This allows a\ndomain to keep a granted page mapped in its second stage translation\nafter the grant has been released.\n\nNo reference to the page is held for such a left-over mapping, so the\npage can be freed and re-used while the domain still has access to it.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-541"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00906,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-672"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -1619,7 +1865,7 @@
         "vendor:xen"
       ],
       "active_threat": false,
-      "probability_score": 0.00647,
+      "probability_score": 0.00698,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -1660,7 +1906,7 @@
         "vendor:xen"
       ],
       "active_threat": false,
-      "probability_score": 0.00804,
+      "probability_score": 0.00867,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1668,6 +1914,129 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142567",
+      "description": "Logic in compat_memory_op() takes the guest 32bit data format, converts\nit to the 64bit format to pass to the native do_memory_op() hypercall,\nthen converts the results back to the guest's 32bit format.  One check\nit makes is to confirm that no truncation has occurred.\n\nUsage of the XENMEM_increase_reservation in 32bit HVM or PVH mode can\nhit a stale check inside of Xen.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-550"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00867,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-681"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142568",
+      "description": "Xen uses the x86 emulator for various cases when a PV guest hits a\nfault.  Two paths did not set up the input state for the emulator\ncorrectly, causing the emulator to fall over a NULL pointer.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-551"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00867,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142569",
+      "description": "x86 guests can register, for each vCPU, an area of their memory which\nXen keeps updated with time information.  A guest can modify the\nregistration for one vCPU from another vCPU, resulting in an update to\nthe time information in the area.  If multiple modifications rate, the\nnew contents can be written into an address which has been unmapped, or\nreused for a new purpose.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "xen",
+          "product": "xen",
+          "versions": [
+            {
+              "status": "unknown",
+              "version": "consult Xen advisory XSA-552"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xen",
+        "vendor:xen"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00692,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-362"
         ],
         "cpe_count": 0,
         "reference_count": 3
