@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T22:02:15+00:00",
+  "generated_at": "2026-12-20T00:45:53+00:00",
   "vendor": "ibm",
-  "count": 1477,
+  "count": 1480,
   "items": [
     {
       "cve_id": "CVE-2022-22308",
@@ -17444,6 +17444,63 @@
       }
     },
     {
+      "cve_id": "CVE-2026-102575",
+      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of special elements used in an SQL command.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "ibm",
+          "product": "sterling b2b integrator",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "ibm",
+          "product": "sterling file gateway",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:sterling b2b integrator",
+        "product:sterling file gateway",
+        "vendor:ibm"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00441
+    },
+    {
       "cve_id": "CVE-2026-102627",
       "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.8 could allow a remote authenticated attacker to execute arbitrary code due to improper validation of file paths during archive extraction.",
       "cvss_score": 8.8,
@@ -18196,6 +18253,63 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-105462",
+      "description": "IBM Sterling File Gateway 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2, and IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2 are vulnerable to persistent cross-site scripting.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "ibm",
+          "product": "sterling file gateway",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.2_1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "ibm",
+          "product": "sterling b2b integrator",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.2_1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:sterling b2b integrator",
+        "product:sterling file gateway",
+        "vendor:ibm"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00341
     },
     {
       "cve_id": "CVE-2026-105464",
@@ -72439,6 +72553,63 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-95681",
+      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through\u00a06.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through\u00a06.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "ibm",
+          "product": "sterling b2b integrator",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "ibm",
+          "product": "sterling file gateway",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.2.1.0",
+              "lessThanOrEqual": "6.2.1.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.2.2.0",
+              "lessThanOrEqual": "6.2.2.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:sterling b2b integrator",
+        "product:sterling file gateway",
+        "vendor:ibm"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0031
     },
     {
       "cve_id": "CVE-2026-95695",
