@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-22T07:34:56+00:00`
+Generated: `2026-12-22T15:51:31+00:00`
 
 ## Executive Summary
 
@@ -38,11 +38,11 @@ Top critical items:
 
 ## Summary
 
-- Total items: **44589**
-- Watchlist hits: **44223**
+- Total items: **44624**
+- Watchlist hits: **44258**
 - CISA KEVs: **941**
-- Exploit Intel (PoC): **1180**
-- Exploit Intel + Watchlist (CRITICAL): **814**
+- Exploit Intel (PoC): **1182**
+- Exploit Intel + Watchlist (CRITICAL): **816**
 
 ## Top Findings (max 200)
 
@@ -123,7 +123,7 @@ Top critical items:
 | [CVE-2026-20131](https://www.cve.org/CVERecord?id=CVE-2026-20131) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-22 | 0.945 | 10.0 | ✅ | A vulnerability in the web-based management interface of Cisco Secure Firewall Management Center (FMC) Software could allow an unauthenticated, remote attacker… |
 | [CVE-2026-63030](https://www.cve.org/CVERecord?id=CVE-2026-63030) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-24 | 0.963 | 9.8 | ✅ | WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Q… |
 | [CVE-2025-57819](https://www.cve.org/CVERecord?id=CVE-2025-57819) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-09-19 | 0.942 | 10.0 | ✅ | FreePBX is an open-source web-based graphical user interface. FreePBX 15, 16, and 17 endpoints are vulnerable due to insufficiently sanitized user-supplied dat… |
-| [CVE-2022-24112](https://www.cve.org/CVERecord?id=CVE-2022-24112) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.961 | 9.8 | ✅ | An attacker can abuse the batch-requests plugin to send requests to bypass the IP restriction of Admin API. A default configuration of Apache APISIX (with defa… |
+| [CVE-2022-24112](https://www.cve.org/CVERecord?id=CVE-2022-24112) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.960 | 9.8 | ✅ | An attacker can abuse the batch-requests plugin to send requests to bypass the IP restriction of Admin API. A default configuration of Apache APISIX (with defa… |
 | [CVE-2023-4966](https://www.cve.org/CVERecord?id=CVE-2023-4966) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-11-08 | 1.000 | 9.4 | ✅ | Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  v… |
 | [CVE-2024-47575](https://www.cve.org/CVERecord?id=CVE-2024-47575) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-11-13 | 0.958 | 9.8 | ✅ | A missing authentication for critical function in FortiManager 7.6.0, FortiManager 7.4.0 through 7.4.4, FortiManager 7.2.0 through 7.2.7, FortiManager 7.0.0 th… |
 | [CVE-2024-53704](https://www.cve.org/CVERecord?id=CVE-2024-53704) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-03-11 | 0.953 | 9.8 | ✅ | An Improper Authentication vulnerability in the SSLVPN authentication mechanism allows a remote attacker to bypass authentication. |
@@ -253,6 +253,28 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 22 | [CVE-2026-156562](https://www.cve.org/CVERecord?id=CVE-2026-156562) | 🆕 New |
+| Dec 22 | [CVE-2026-156548](https://www.cve.org/CVERecord?id=CVE-2026-156548) | 🆕 New |
+| Dec 22 | [CVE-2026-150029](https://www.cve.org/CVERecord?id=CVE-2026-150029) | 🆕 New |
+| Dec 22 | [CVE-2026-134176](https://www.cve.org/CVERecord?id=CVE-2026-134176) | 🆕 New |
+| Dec 22 | [CVE-2026-134184](https://www.cve.org/CVERecord?id=CVE-2026-134184) | 🆕 New |
+| Dec 22 | [CVE-2026-134186](https://www.cve.org/CVERecord?id=CVE-2026-134186) | 🆕 New |
+| Dec 22 | [CVE-2026-134187](https://www.cve.org/CVERecord?id=CVE-2026-134187) | 🆕 New |
+| Dec 22 | [CVE-2026-134626](https://www.cve.org/CVERecord?id=CVE-2026-134626) | 🆕 New |
+| Dec 22 | [CVE-2026-134743](https://www.cve.org/CVERecord?id=CVE-2026-134743) | 🆕 New |
+| Dec 22 | [CVE-2026-138302](https://www.cve.org/CVERecord?id=CVE-2026-138302) | 🆕 New |
+| Dec 22 | [CVE-2026-156354](https://www.cve.org/CVERecord?id=CVE-2026-156354) | 🆕 New |
+| Dec 22 | [CVE-2026-155758](https://www.cve.org/CVERecord?id=CVE-2026-155758) | 🆕 New |
+| Dec 22 | [CVE-2026-85269](https://www.cve.org/CVERecord?id=CVE-2026-85269) | 🆕 New |
+| Dec 22 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 🆕 New |
+| Dec 22 | [CVE-2026-114172](https://www.cve.org/CVERecord?id=CVE-2026-114172) | 🆕 New |
+| Dec 22 | [CVE-2026-130030](https://www.cve.org/CVERecord?id=CVE-2026-130030) | 🆕 New |
+| Dec 22 | [CVE-2026-130032](https://www.cve.org/CVERecord?id=CVE-2026-130032) | 🆕 New |
+| Dec 22 | [CVE-2026-155403](https://www.cve.org/CVERecord?id=CVE-2026-155403) | 🆕 New |
+| Dec 22 | [CVE-2026-156816](https://www.cve.org/CVERecord?id=CVE-2026-156816) | 🆕 New |
+| Dec 22 | [CVE-2026-156817](https://www.cve.org/CVERecord?id=CVE-2026-156817) | 🆕 New |
+| Dec 22 | [CVE-2026-156818](https://www.cve.org/CVERecord?id=CVE-2026-156818) | 🆕 New |
+| Dec 22 | [CVE-2026-156819](https://www.cve.org/CVERecord?id=CVE-2026-156819) | 🆕 New |
 | Dec 21 | [CVE-2026-156190](https://www.cve.org/CVERecord?id=CVE-2026-156190) | 🆕 New |
 | Dec 21 | [CVE-2026-156191](https://www.cve.org/CVERecord?id=CVE-2026-156191) | 🆕 New |
 | Dec 21 | [CVE-2026-156192](https://www.cve.org/CVERecord?id=CVE-2026-156192) | 🆕 New |
@@ -281,26 +303,4 @@ Top critical items:
 | Dec 19 | [CVE-2026-155439](https://www.cve.org/CVERecord?id=CVE-2026-155439) | 🆕 New |
 | Dec 19 | [CVE-2026-155440](https://www.cve.org/CVERecord?id=CVE-2026-155440) | 🆕 New |
 | Dec 19 | [CVE-2026-149418](https://www.cve.org/CVERecord?id=CVE-2026-149418) | 🆕 New |
-| Dec 19 | [CVE-2026-151678](https://www.cve.org/CVERecord?id=CVE-2026-151678) | 🆕 New |
-| Dec 19 | [CVE-2026-144752](https://www.cve.org/CVERecord?id=CVE-2026-144752) | 🆕 New |
-| Dec 19 | [CVE-2026-144764](https://www.cve.org/CVERecord?id=CVE-2026-144764) | 🆕 New |
-| Dec 19 | [CVE-2026-152128](https://www.cve.org/CVERecord?id=CVE-2026-152128) | 🆕 New |
-| Dec 19 | [CVE-2026-148715](https://www.cve.org/CVERecord?id=CVE-2026-148715) | 🆕 New |
-| Dec 19 | [CVE-2026-137925](https://www.cve.org/CVERecord?id=CVE-2026-137925) | 🆕 New |
-| Dec 19 | [CVE-2026-107374](https://www.cve.org/CVERecord?id=CVE-2026-107374) | 🆕 New |
-| Dec 19 | [CVE-2026-108369](https://www.cve.org/CVERecord?id=CVE-2026-108369) | 🆕 New |
-| Dec 19 | [CVE-2026-108370](https://www.cve.org/CVERecord?id=CVE-2026-108370) | 🆕 New |
-| Dec 19 | [CVE-2026-128888](https://www.cve.org/CVERecord?id=CVE-2026-128888) | 🆕 New |
-| Dec 19 | [CVE-2026-128891](https://www.cve.org/CVERecord?id=CVE-2026-128891) | 🆕 New |
-| Dec 19 | [CVE-2026-18088](https://www.cve.org/CVERecord?id=CVE-2026-18088) | 🆕 New |
-| Dec 19 | [CVE-2026-152680](https://www.cve.org/CVERecord?id=CVE-2026-152680) | 🆕 New |
-| Dec 19 | [CVE-2026-152683](https://www.cve.org/CVERecord?id=CVE-2026-152683) | 🆕 New |
-| Dec 19 | [CVE-2026-152686](https://www.cve.org/CVERecord?id=CVE-2026-152686) | 🆕 New |
-| Dec 19 | [CVE-2026-152687](https://www.cve.org/CVERecord?id=CVE-2026-152687) | 🆕 New |
-| Dec 19 | [CVE-2026-152688](https://www.cve.org/CVERecord?id=CVE-2026-152688) | 🆕 New |
-| Dec 19 | [CVE-2026-152690](https://www.cve.org/CVERecord?id=CVE-2026-152690) | 🆕 New |
-| Dec 19 | [CVE-2026-152692](https://www.cve.org/CVERecord?id=CVE-2026-152692) | 🆕 New |
-| Dec 19 | [CVE-2026-152693](https://www.cve.org/CVERecord?id=CVE-2026-152693) | 🆕 New |
-| Dec 19 | [CVE-2026-152702](https://www.cve.org/CVERecord?id=CVE-2026-152702) | 🆕 New |
-| Dec 19 | [CVE-2026-152703](https://www.cve.org/CVERecord?id=CVE-2026-152703) | 🆕 New |
-| ... | | _and 1002 more_ |
+| ... | | _and 1024 more_ |
