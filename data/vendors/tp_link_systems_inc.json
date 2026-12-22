@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T00:27:01+00:00",
+  "generated_at": "2026-12-22T07:34:52+00:00",
   "vendor": "tp_link_systems_inc",
-  "count": 139,
+  "count": 143,
   "items": [
     {
       "cve_id": "CVE-2025-10991",
@@ -7685,6 +7685,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-114172",
+      "description": "An OS\ncommand injection vulnerability in the VPN controller's thirdvpn get_ping\noperation of TP-Link Archer AX12 v1 allows an adjacent, authenticated attacker\nwith administrative privileges to inject arbitrary system commands through\ncrafted input supplied to the id parameter.\u00a0\n\n\n\n\n\nSuccessful\nexploitation could allow the attacker to execute arbitrary commands with root\nprivileges, potentially resulting in full control of the affected device and\ncompromise of its confidentiality, integrity, and availability.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "archer ax12 v1",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "AX12(EU)_V1_1.5.4 Build 20261118",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:archer ax12 v1",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-115945",
       "description": "An OS command injection vulnerability in the Archer AX73 speed-test functionality allows an adjacent authenticated attacker to inject arbitrary shell commands due to insufficient input validation.\u00a0\n\nSuccessful exploitation could result in arbitrary command execution and full control of the affected device.",
       "cvss_score": 8.5,
@@ -8135,6 +8167,154 @@
         "cpe_count": 0,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-130030",
+      "description": "An\nout-of-bounds read exists in the SMS PDU parser of affected routers.\nInsufficient validation of the User Data Header Length and User Data Length\nallows a remote unauthenticated attacker who knows the device SIM number to\ncrash the mobile service with a crafted binary or UCS2 SMS.\u00a0\n\n\n\n\n\n\n\n\n\nSuccessful Exploitation\nmay interrupt SMS handling and LTE connection management until the device is\nrestarted.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr100 (eu) v3.20",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.5.0 Build 261118",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr100-outdoor (eu) v1",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.2.0 Build 261119",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr6400 (eu) v7",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.10.0 Build 261207",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:tl-mr100 (eu) v3.20",
+        "product:tl-mr100-outdoor (eu) v1",
+        "product:tl-mr6400 (eu) v7",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-130032",
+      "description": "Out-of-bounds\nread and write vulnerabilities exist in the SMS PDU parser of affected routers.\nInsufficient validation of SMS center address, originating address, and user\ndata length fields may allow an attacker with a rogue base station in radio\nrange to deliver a crafted SMS PDU that reads beyond received data or corrupts\na stack message structure.\u00a0\n\n\n\n\n\n\n\n\n\nExploitation\nmay crash the mobile service, disrupting SMS handling and LTE connection\nmanagement until restart, and may cause limited memory corruption.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr100 (eu) v3.20",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.5.0 Build 261118",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr100-outdoor (eu) v1",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.2.0 Build 261119",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "tl-mr6400 (eu) v7",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.10.0 Build 261207",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:tl-mr100 (eu) v3.20",
+        "product:tl-mr100-outdoor (eu) v1",
+        "product:tl-mr6400 (eu) v7",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155403",
+      "description": "An unauthenticated configuration restore vulnerability exists in the web management interface of TP-Link M8200 v1. The configuration backup and restore functions lack appropriate authentication controls, and the backup file is protected using hard-coded cryptographic material. An attacker connected to the same Wi-Fi or local network may obtain and modify a configuration backup and restore the modified configuration without logging in to the management interface.\u00a0\n\n\n\nSuccessful exploitation may allow unauthorized disclosure and modification of device settings, including Wi-Fi credentials, and may trigger a device restart, disrupting connectivity.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "m8200 (eu) v1.0",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.0.2 Build 20261014 Rel.1016n",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:m8200 (eu) v1.0",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15314",

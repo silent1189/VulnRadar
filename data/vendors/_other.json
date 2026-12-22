@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T00:27:01+00:00",
+  "generated_at": "2026-12-22T07:34:52+00:00",
   "vendor": "_other",
-  "count": 3662,
+  "count": 3665,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -23241,6 +23241,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-156562",
+      "description": "Redis 8.0.0 through 8.12.2 contains a use-after-free vulnerability in Vector Sets RDB deserialization that accepts duplicate HNSW node IDs in serialized payloads. Authenticated attackers can RESTORE a crafted payload, remove a node with VREM, then dereference the stale link with VLINKS to crash the server.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "redis",
+          "product": "redis",
+          "versions": [
+            {
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.12.2",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:redis",
+        "vendor:redis"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-23479",
       "description": "Redis is an in-memory data structure store. In redis-server from 7.2.0 until 8.6.3, the unblock client flow does not handle an error return from `processCommandAndResetClient` when re-executing a blocked command. If a blocked client is evicted during this flow, an authenticated attacker can trigger a use-after-free that may lead to remote code execution. This has been patched in version 8.6.3.",
       "cvss_score": 7.7,
@@ -41084,7 +41116,7 @@
     },
     {
       "cve_id": "CVE-2026-151113",
-      "description": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+      "description": "PHP Apache module use-after-free during internal redirects.\n\n\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\n\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
       "cvss_score": 9.2,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -41094,33 +41126,33 @@
           "product": "php",
           "versions": [
             {
+              "status": "affected",
               "version": "0",
               "lessThan": "8.2.37",
-              "status": "affected",
               "versionType": "semver"
             },
             {
+              "status": "affected",
               "version": "8.3.0",
               "lessThan": "8.3.38",
-              "status": "affected",
               "versionType": "semver"
             },
             {
+              "status": "affected",
               "version": "8.4.0",
               "lessThan": "8.4.29",
-              "status": "affected",
               "versionType": "semver"
             },
             {
+              "status": "affected",
               "version": "8.5.0",
               "lessThan": "8.5.14",
-              "status": "affected",
               "versionType": "semver"
             },
             {
+              "status": "affected",
               "version": "8.6.0",
               "lessThan": "8.6.1",
-              "status": "affected",
               "versionType": "semver"
             }
           ]
@@ -109330,6 +109362,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-156548",
+      "description": "Nginx UI before 2.9.0 contains a missing authorization vulnerability in the cluster node proxy middleware that allows authenticated users to bypass secure-session step-up by sending an X-Node-ID header. Attackers without fresh OTP or passkey verification can invoke protected peer operations like configuration writes, nginx restart, and auto-backups that upload encrypted backups and decryption keys to attacker-chosen S3 endpoints.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "0xjacky",
+          "product": "nginx-ui",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.9.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx-ui",
+        "vendor:0xjacky"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-27944",
       "description": "Nginx UI is a web user interface for the Nginx web server. Prior to version 2.3.3, the /api/backup endpoint is accessible without authentication and discloses the encryption keys required to decrypt the backup in the X-Backup-Security response header. This allows an unauthenticated attacker to download a full system backup containing sensitive data (user credentials, session tokens, SSL private keys, Nginx configurations) and decrypt it immediately. This issue has been patched in version 2.3.3.",
       "cvss_score": 9.8,
@@ -143634,6 +143698,38 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-150029",
+      "description": "An arbitrary memory access vulnerability exists in the Kasa EP25 due to insufficient address validation in the ATSE command.\u00a0Successful exploitation may allow an authenticated attacker to execute arbitrary code, access sensitive memory, and hijack firmware control flow, potentially compromising the confidentiality, integrity, and availability of the device. The effects do not persist after reboot.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link system inc.",
+          "product": "kasa ep25 v2.6",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.4.1 Build 260924",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kasa ep25 v2.6",
+        "vendor:tp-link system inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-22223",
@@ -201745,7 +201841,19 @@
         "vendor:django-helpdesk"
       ],
       "active_threat": false,
-      "probability_score": 0.00406
+      "probability_score": 0.00406,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639",
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-154860",
@@ -201864,7 +201972,19 @@
         "vendor:symetrix"
       ],
       "active_threat": false,
-      "probability_score": 0.02854
+      "probability_score": 0.02854,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-77",
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-156191",
@@ -201894,7 +202014,19 @@
         "vendor:symetrix"
       ],
       "active_threat": false,
-      "probability_score": 0.00742
+      "probability_score": 0.00742,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-119",
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-156192",
@@ -201924,7 +202056,18 @@
         "vendor:symetrix"
       ],
       "active_threat": false,
-      "probability_score": 0.01241
+      "probability_score": 0.01241,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-156193",
@@ -218894,7 +219037,7 @@
     },
     {
       "cve_id": "CVE-2026-77642",
-      "description": "tor before 0.4.9.9 was prone to an\u00a0out-of-bounds write when parsing a consensus or  detached signature with unexpected signature digest type. Impact  is minor for most Tor roles, but potentially major for directory   authorities. This is TROVE-2026-019.",
+      "description": "tor before 0.4.9.9 was prone to an out-of-bounds write when parsing a consensus or detached signature with unexpected signature digest type. Impact is minor for most Tor roles, but potentially major for directory authorities. This is TROVE-2026-019.",
       "cvss_score": 7.5,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H",
