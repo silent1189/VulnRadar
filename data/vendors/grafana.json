@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T21:31:01+00:00",
+  "generated_at": "2026-12-23T02:11:55+00:00",
   "vendor": "grafana",
-  "count": 67,
+  "count": 70,
   "items": [
     {
       "cve_id": "CVE-2022-23498",
@@ -2406,6 +2406,319 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-130388",
+      "description": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana oss",
+          "versions": [
+            {
+              "lessThanOrEqual": "11.6.16",
+              "status": "affected",
+              "version": "9.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "grafana",
+          "product": "grafana enterprise",
+          "versions": [
+            {
+              "lessThanOrEqual": "11.6.16",
+              "status": "affected",
+              "version": "9.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grafana enterprise",
+        "product:grafana oss",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-130389",
+      "description": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana oss",
+          "versions": [
+            {
+              "lessThanOrEqual": "11.6.16",
+              "status": "affected",
+              "version": "9.5.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "grafana",
+          "product": "grafana enterprise",
+          "versions": [
+            {
+              "lessThanOrEqual": "11.6.16",
+              "status": "affected",
+              "version": "9.5.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.1.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.2.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grafana enterprise",
+        "product:grafana oss",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-142621",
+      "description": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana oss",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.2.8",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.6",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "grafana",
+          "product": "grafana enterprise",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.2.8",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.3.6",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "12.4.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "13.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grafana enterprise",
+        "product:grafana oss",
+        "vendor:grafana"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-14199",

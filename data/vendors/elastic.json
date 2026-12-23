@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T21:31:01+00:00",
+  "generated_at": "2026-12-23T02:11:55+00:00",
   "vendor": "elastic",
-  "count": 74,
+  "count": 76,
   "items": [
     {
       "cve_id": "CVE-2022-23712",
@@ -2238,6 +2238,88 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-156609",
+      "description": "A missing authorization issue was discovered in Elastic Cloud Enterprise that could lead to privilege escalation. An attacker with a valid Elastic Cloud Enterprise API key could gain privileges beyond the key's scope, up to those of the user who created the key.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "elastic",
+          "product": "elastic cloud enterprise",
+          "versions": [
+            {
+              "version": "2.4.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "2.13.4"
+            },
+            {
+              "version": "3.0.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "3.8.4"
+            },
+            {
+              "version": "4.0.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "4.1.1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:elastic cloud enterprise",
+        "vendor:elastic"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156814",
+      "description": "An issue was discovered in Kibana where a product API endpoint does not consistently apply validation rules when updating Fleet package policies. An attacker with Fleet management permissions can bypass intended restrictions by supplying a specially crafted payload to this API endpoint. Consequently, the attacker could escalate privileges and obtain read and limited write access to certain internal product indices.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "elastic",
+          "product": "kibana",
+          "versions": [
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "8.19.26"
+            },
+            {
+              "version": "9.0.0",
+              "status": "affected",
+              "versionType": "semver",
+              "lessThanOrEqual": "9.5.7"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:kibana",
+        "vendor:elastic"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-26938",

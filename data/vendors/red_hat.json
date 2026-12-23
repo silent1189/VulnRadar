@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T21:31:01+00:00",
+  "generated_at": "2026-12-23T02:11:55+00:00",
   "vendor": "red_hat",
-  "count": 403,
+  "count": 404,
   "items": [
     {
       "cve_id": "CVE-2022-1415",
@@ -91585,6 +91585,31 @@
       }
     },
     {
+      "cve_id": "CVE-2026-156546",
+      "description": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds only the standard edit or admin role in one project can create a matching resource there and cause the operator to rewrite cluster-wide role bindings and admission webhook configurations so that they point at the user's own project. This can disrupt the OpenStack control plane and allows the user to obtain permissions far beyond their project, up to full administrative control of the cluster.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "red hat",
+          "product": "red hat openstack platform 18.0",
+          "versions": null
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:red hat openstack platform 18.0",
+        "vendor:red hat"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-15143",
       "description": "A flaw was found in the file_type content detector of guardrails-detectors. This vulnerability allows a remote attacker to supply an arbitrary XML Schema Definition (XSD) string, which is processed without proper restrictions. This can lead to server-side requests to arbitrary URLs or local file reads, potentially resulting in sensitive information disclosure, such as cloud provider credentials or access to internal network services.",
       "cvss_score": 9.3,
@@ -121941,6 +121966,102 @@
       "affected": [
         {
           "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796111412",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796111428",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796140705",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796111850",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796111849",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796195133",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796134211",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat advanced cluster management for kubernetes 2.16",
+          "versions": [
+            {
+              "version": "1796111855",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat advanced cluster management for kubernetes 2.17",
           "versions": [
             {
@@ -122048,6 +122169,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:red hat advanced cluster management for kubernetes 2",
+        "product:red hat advanced cluster management for kubernetes 2.16",
         "product:red hat advanced cluster management for kubernetes 2.17",
         "vendor:red hat"
       ],
