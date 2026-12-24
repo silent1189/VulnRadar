@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:59:44+00:00",
+  "generated_at": "2026-12-24T02:28:54+00:00",
   "vendor": "mongodb",
-  "count": 188,
+  "count": 193,
   "items": [
     {
       "cve_id": "CVE-2025-11575",
@@ -1227,7 +1227,7 @@
         "cwe_ids": [
           "CWE-772"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 1
       }
     },
@@ -1288,7 +1288,7 @@
         "cwe_ids": [
           "CWE-459"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 1
       }
     },
@@ -1349,7 +1349,7 @@
         "cwe_ids": [
           "CWE-754"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 2
       }
     },
@@ -1410,7 +1410,7 @@
         "cwe_ids": [
           "CWE-295"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 1
       }
     },
@@ -1471,7 +1471,7 @@
         "cwe_ids": [
           "CWE-770"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 1
       }
     },
@@ -5702,13 +5702,13 @@
             {
               "status": "affected",
               "version": "9.0.0",
-              "lessThanOrEqual": "9.0.3",
+              "lessThan": "9.0.3",
               "versionType": "semver"
             },
             {
               "status": "affected",
               "version": "8.0.0",
-              "lessThanOrEqual": "8.0.29",
+              "lessThan": "8.0.29",
               "versionType": "semver"
             }
           ]
@@ -5724,7 +5724,238 @@
         "vendor:mongodb"
       ],
       "active_threat": false,
-      "probability_score": 0.00496
+      "probability_score": 0.00496,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-178"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-159017",
+      "description": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users' exported database contents. This may result in unintended disclosure of data.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "mongodb mcp server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "3.6.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "mongodb",
+          "product": "mongodb mcp server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "3.6.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "mongodb",
+          "product": "mongodb mcp server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "3.6.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "mongodb",
+          "product": "mongodb mcp server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "3.6.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb mcp server",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159031",
+      "description": "Ops Manager's HTTP Digest authentication code records a client-supplied value in an in-memory metric before checking credentials, with no limit on how many distinct values it keeps (uncontrolled resource consumption). An unauthenticated party with network access to the Ops Manager application server can make its memory use grow until restart. This may slow the server down or make the UI and API unavailable to all users.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "ops manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThan": "7.0.23",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThan": "8.0.25",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ops manager",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159088",
+      "description": "An inefficient regular expression complexity issue in the monitoring data ingestion component of Ops Manager allows an authenticated user with monitoring administration rights on a project, including a project they create for themselves, to store a pattern that makes shared processing threads run indefinitely. This can stop monitoring and host discovery for all projects on the server, and the condition persists across restarts until an administrator removes the stored setting.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "ops manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThan": "7.0.23",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThan": "8.0.25",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ops manager",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159120",
+      "description": "A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "ops manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThan": "7.0.23",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThan": "8.0.25",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ops manager",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159121",
+      "description": "An exposure of sensitive information in the audit log of MongoDB Ops Manager allows a user who holds a global read-only or other limited global role to obtain password reset credentials for other local accounts, including global owners. This can result in privilege escalation to full administrative control of the Ops Manager installation.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "mongodb",
+          "product": "ops manager",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThan": "7.0.23",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThan": "8.0.25",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ops manager",
+        "vendor:mongodb"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-18687",

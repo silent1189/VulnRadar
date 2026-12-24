@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:59:44+00:00",
+  "generated_at": "2026-12-24T02:28:54+00:00",
   "vendor": "curl",
-  "count": 61,
+  "count": 76,
   "items": [
     {
       "cve_id": "CVE-2023-38039",
@@ -2457,6 +2457,2026 @@
       }
     },
     {
+      "cve_id": "CVE-2026-111483",
+      "description": "curl built with GnuTLS, `--cert-status` (`CURLOPT_SSL_VERIFYSTATUS`) only\nchecks that some stapled OCSP response was received. It no longer checks the\nresponse status or the certificate status inside it. A server presenting a\nrevoked certificate can staple a bogus, unsigned 5-byte OCSP response and curl\ncompletes the transfer.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00384,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111484",
+      "description": "When Apple SecTrust handles certificate chain verification during OCSP\nstapling, curl skips its internal check and defers staple evaluation entirely\nto SecTrust. A staple it cannot validate counts as 'no information' and the\nhandshake succeeds. This makes curl wrongly accept a staple with a forged\nsignature, a stale 'good' staple and an 'unknown' staple.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00384,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111878",
+      "description": "A mistake in libcurl made it do a Use-After-Free in some circumstances with\nthe libcurl multi interface when tearing down a connection that used an\nOpenSSL provider.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00604,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111950",
+      "description": "curl can reuse a TLS session created for a transfer using a particular scheme\nwhen opening a new connection to the same hostname and port using a different\nscheme. The TLS session-cache key contains the hostname, port, transport, TLS\nbackend, and TLS configuration, but it does not contain the URL scheme or\napplication protocol family.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00575,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111951",
+      "description": "When `curl -O -J` encounters a `Content-Disposition:` header lacking a usable\n`filename=`, it can prematurely open and truncate an existing file whose name\nmatches the URL-derived output filename. If a later `Content-Disposition:`\nheader specifies that same filename, curl terminates with return code 23,\nbut the file has already been truncated, violating its documented no-overwrite\nbehavior.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.6.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.5.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.4.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.3.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.2",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.87.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.87.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.86.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.86.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.85.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.85.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.84.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.84.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.82.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.82.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.81.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.81.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.80.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.80.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.78.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.78.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.77.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.77.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.75.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.75.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.74.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.74.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.73.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.73.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.72.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.72.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.70.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.70.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.68.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.68.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.67.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.67.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.66.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.66.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.63.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.63.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.62.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.62.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.61.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.61.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00621,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111952",
+      "description": "When performing transfers using OpenSSL 3 providers, libcurl can cache a CA\ncertificate store on the multi handle. Certificates loaded under a provider\nlibrary context can remain in this shared store after the context is freed,\nleaving dangling references and causing a heap-use-after-free upon a\nsubsequent connection shutdown.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00398,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111953",
+      "description": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling\nlogic makes curl accept some staples as fine when it should not.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00554,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-299"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-111954",
+      "description": "When resetting the request state between two requests, the function does not\nproperly clear the pending rewind flag, which leaves an outdated client reader\nstack attached to the session handle.\n\nIf a redirected request fails because of for example an invalid URL, the\norphaned stack persists into subsequent transfers instead of being\nreinitialized or freed.\n\nWhen a subsequent non-HTTP protocol transfer reuses the same handle, it might\nread already freed memory.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00599,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-115528",
+      "description": "With curl built against wolfSSL, curl successfully and without complaints\ncompletes a TLS 1.2 handshake with a server that sends no certificate at all\n(anonymous DH suite), without using `--insecure` or similar.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.6.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.5.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.4.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.3.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.2",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.87.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.87.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.86.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.86.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.85.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.85.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.84.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.84.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.82.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.82.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.81.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.81.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.80.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.80.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.78.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.78.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.77.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.77.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.75.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.75.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.74.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.74.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.73.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.73.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.72.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.72.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.70.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.70.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.68.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.68.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.67.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.67.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.66.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.66.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.63.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.63.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.62.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.62.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.61.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.61.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.61.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.61.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.60.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.60.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.59.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.59.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.58.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.58.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.57.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.57.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.56.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.56.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.56.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.56.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.55.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.55.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.55.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.55.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.54.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.54.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.54.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.54.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.53.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.53.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.53.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.53.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.52.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.52.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.52.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.52.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.51.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.51.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.49.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.49.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.49.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.49.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.48.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.48.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.47.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.47.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.47.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.47.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.46.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.46.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.45.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.45.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.44.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.44.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.43.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.43.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.42.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.42.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.42.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.42.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.41.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.41.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.40.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.40.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.39.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.39.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.38.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.38.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.37.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.37.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.37.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.37.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.36.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.36.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.35.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.35.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.34.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.34.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.33.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.33.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.32.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.32.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.31.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.31.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.30.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.30.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.29.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.29.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.28.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.28.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.28.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.28.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.27.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.27.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.26.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.26.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.25.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.25.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.24.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.24.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.23.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.23.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.7",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.7",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.6",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.6",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.5",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.5",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0037,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-115529",
+      "description": "Using curl with Schannel, a TLS session resumption preserved the same cache\nkey even after automatic client certificate selection was toggled.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00394,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-201"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-11352",
       "description": "An issue in curl\u2019s QUIC UDP receive function allows a malicious HTTP/3 server\nto trigger a remote denial of service against a curl or libcurl client.\nBecause the helper function discards zero-length UDP datagrams before counting\nthem toward the per-call packet budget, a connected QUIC peer can continuously\nstream empty datagrams to indefinitely stall the client.",
       "cvss_score": 7.5,
@@ -3452,6 +5472,1787 @@
         ],
         "cpe_count": 1,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-124332",
+      "description": "In old versions of Windows, libcurl with Schannel may ignore a user-specified\nTLS 1.3 minimum version requirement.\n\nIn Windows 10 and earlier, and in Windows Server 2019 and earlier, when\nlibcurl is built to use the native Windows TLS backend Schannel, and when\n`CURLOPT_SSLVERSION` or `CURLOPT_PROXY_SSLVERSION` is set to\n`CURL_SSLVERSION_TLSv1_3` without a maximum TLS version also set (or the\ncommand line tool's --tlsv1.3 without a maximum TLS version also set), then\nWindows Schannel attempts to negotiate the connection with any version of TLS\nthat is supported by Windows.\n\nThe most likely scenario here is that Schannel makes the connection with TLS\n1.2, but it may choose any other TLS version that it supports.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.6.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.5.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.4.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.3.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.2",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.87.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.87.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.86.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.86.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.85.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.85.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.84.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.84.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.82.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.82.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.81.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.81.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.80.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.80.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.78.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.78.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.77.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.77.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.75.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.75.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.74.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.74.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.73.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.73.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.72.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.72.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.70.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.70.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.68.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.68.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.67.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.67.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.66.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.66.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.63.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.63.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.62.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.62.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00882,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-757"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-124334",
+      "description": "With the libssh2 backend, an on-path attacker who holds no keys can cut the\nend off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`\nreturns CURLE_OK, even with host key verification on.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.6.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.5.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.4.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.3.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.2.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.2.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.2",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.1.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.1.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.0.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.88.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.88.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.87.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.87.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.86.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.86.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.85.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.85.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.84.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.84.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.83.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.83.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.82.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.82.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.81.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.81.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.80.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.80.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.79.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.79.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.78.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.78.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.77.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.77.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.76.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.76.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.75.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.75.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.74.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.74.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.73.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.73.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.72.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.72.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.71.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.71.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.70.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.70.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.69.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.69.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.68.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.68.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.67.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.67.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.66.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.66.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.65.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.65.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.64.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.64.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.63.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.63.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.62.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.62.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.61.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.61.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.61.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.61.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.60.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.60.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.59.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.59.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.58.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.58.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.57.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.57.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.56.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.56.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.56.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.56.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.55.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.55.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.55.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.55.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.54.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.54.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.54.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.54.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.53.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.53.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.53.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.53.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.52.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.52.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.52.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.52.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.51.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.51.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.50.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.50.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.49.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.49.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.49.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.49.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.48.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.48.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.47.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.47.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.47.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.47.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.46.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.46.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.45.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.45.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.44.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.44.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.43.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.43.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.42.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.42.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.42.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.42.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.41.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.41.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.40.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.40.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.39.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.39.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.38.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.38.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.37.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.37.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.37.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.37.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.36.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.36.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.35.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.35.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.34.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.34.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.33.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.33.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.32.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.32.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.31.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.31.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.30.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.30.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.29.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.29.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.28.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.28.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.28.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.28.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.27.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.27.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.26.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.26.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.25.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.25.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.24.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.24.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.23.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.23.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.7",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.7",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.6",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.6",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.5",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.5",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.4",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.4",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.20.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.20.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.7",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.7",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.6",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.6",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.5",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.5",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.4",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.4",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.18.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.18.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.18.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.18.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.17.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.17.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "7.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.16.4",
+              "status": "affected",
+              "lessThanOrEqual": "7.16.4",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.16.3",
+              "status": "affected",
+              "lessThanOrEqual": "7.16.3",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.16.2",
+              "status": "affected",
+              "lessThanOrEqual": "7.16.2",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.16.1",
+              "status": "affected",
+              "lessThanOrEqual": "7.16.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00975,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-390"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-124335",
+      "description": "In Schannel builds of libcurl, multi-threaded applications that share the TLS\nsession cache between threads can hit a heap use-after-free, and later a\ndouble free.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00857,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125700",
+      "description": "A flaw in libcurl makes use an already freed list of headers when the transfer\nfirst sent an email over SMTP or IMAP, the header list is cleared and then the\ncurl handle is duplicated.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.20.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.20.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.19.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.19.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.18.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.18.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.17.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.17.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.16.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.16.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.15.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.15.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.14.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.14.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.13.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.13.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.12.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.12.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.11.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.11.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.10.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.10.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.9.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.9.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.8.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.8.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.1",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.1",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.7.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.7.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.6.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.6.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.5.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.5.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.4.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.4.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.3.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00621,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125701",
+      "description": "A malicious HTTPS origin can unexpectedly receive the username and password a \ncurl user has configured for their HTTPS proxy. This only happens when curl\nreaches that origin over HTTP/3 through an HTTP/2 proxy.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "curl",
+          "product": "curl",
+          "versions": [
+            {
+              "version": "8.23.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.23.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.22.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.22.0",
+              "versionType": "semver"
+            },
+            {
+              "version": "8.21.0",
+              "status": "affected",
+              "lessThanOrEqual": "8.21.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:curl",
+        "vendor:curl"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00525,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
