@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-24T17:19:00+00:00`
+Generated: `2026-12-24T22:49:34+00:00`
 
 ## Executive Summary
 
@@ -303,4 +303,4 @@ Top critical items:
 | Dec 24 | [CVE-2026-132337](https://www.cve.org/CVERecord?id=CVE-2026-132337) | 🆕 New |
 | Dec 24 | [CVE-2026-132342](https://www.cve.org/CVERecord?id=CVE-2026-132342) | 🆕 New |
 | Dec 24 | [CVE-2026-132352](https://www.cve.org/CVERecord?id=CVE-2026-132352) | 🆕 New |
-| ... | | _and 1043 more_ |
+| ... | | _and 1042 more_ |
