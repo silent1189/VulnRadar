@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:49:31+00:00",
+  "generated_at": "2026-12-25T03:05:58+00:00",
   "vendor": "_other",
-  "count": 3643,
+  "count": 3656,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -63921,14 +63921,14 @@
       "active_threat": false,
       "probability_score": 0.00543,
       "nvd": {
-        "cvss_v3_score": 7.5,
+        "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
+        "cpe_count": 5,
         "reference_count": 5
       }
     },
@@ -64830,6 +64830,126 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140323",
+      "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly.\n\nAn application that revokes a cached session or permission with expire() continues to accept it until its original expiration time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00527,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-672"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140324",
+      "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache.\n\nCHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface.\n\nWhen max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code.\n\nAn attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00488,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140326",
+      "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.63",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-176"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-144506",
       "description": "CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nBrowsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.",
       "cvss_score": 7.5,
@@ -65687,6 +65807,126 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149785",
+      "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.\n\nMail::Make is a strict, fluent MIME email builder.\n\nsmtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as \"Alice <attacker@example.com>\" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.\n\nAn attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-436"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149786",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt.\n\nMail::Make is a strict, fluent MIME email builder.\n\nThe S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149788",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added.\n\nMail::Make is a strict, fluent MIME email builder.\n\nFor a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -66696,6 +66936,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-151777",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nThe bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.\n\nAn attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0063,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
       "cve_id": "CVE-2026-151779",
       "description": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.\n\nCache::FileCache implements the Cache::Cache interface with entries stored as files.\n\nget_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.\n\nAny local user who can create a file in the cache tree can run commands as the account that uses the cache.",
       "cvss_score": 7.8,
@@ -67174,6 +67454,46 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156512",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.\n\nAn attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00386,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -95671,7 +95991,18 @@
         "vendor:huggingface"
       ],
       "active_threat": false,
-      "probability_score": 0.00318
+      "probability_score": 0.00318,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-12498",
@@ -95703,7 +96034,18 @@
         "vendor:huggingface"
       ],
       "active_threat": false,
-      "probability_score": 0.00211
+      "probability_score": 0.00211,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-12499",
@@ -95735,7 +96077,18 @@
         "vendor:huggingface"
       ],
       "active_threat": false,
-      "probability_score": 0.00206
+      "probability_score": 0.00206,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-829"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-145808",
@@ -164237,7 +164590,18 @@
         "vendor:linuxserver"
       ],
       "active_threat": false,
-      "probability_score": 0.00614
+      "probability_score": 0.00614,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2025-55008",
@@ -172699,7 +173063,18 @@
         "vendor:virattt"
       ],
       "active_threat": false,
-      "probability_score": 0.00532
+      "probability_score": 0.00532,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2025-8088",
@@ -192326,6 +192701,134 @@
       }
     },
     {
+      "cve_id": "CVE-2026-159036",
+      "description": "These cases affect Windows. The first group concerns two things: connections enlisted in an MSDTC distributed transaction, and the XA library pgxalib that MSDTC loads. The second concerns the driver's log files.\n\nWork committed after the distributed transaction was aborted. When a distributed transaction was aborted before it was prepared, for example by an MSDTC timeout, the driver put the enlisted connection back into autocommit mode. The statements that the application then executed for the aborted transaction succeeded and were committed one by one, while the statements before the abort were rolled back. Another database user who can lock a table that the application reads in the transaction could choose when this happened.\n\nRecovery reads memory of the MSDTC service. pgxalib accepted a prepared transaction whose name has an empty part before the - as one of its own. When MSDTC resolved it, pgxalib sent uninitialized bytes of the stack of the MSDTC service to the server and could write past the end of a stack buffer. A hostile server could send such names, and an ordinary database role can prepare a transaction with such a name.\n\nRecovery fails for every transaction. pgxalib read the names of all prepared transactions of the cluster, and one name that the server could not convert to the client encoding failed the whole recovery. For almost any failed connection, pgxalib also reported an empty list of prepared transactions. In both cases the transactions left in doubt stayed prepared on the server and kept their locks. Any role that can connect to a database of the cluster could cause the first, and a role that holds all connection slots could cause the second.\n\nA log file owned by an impersonated client. In a service that makes ODBC calls while it impersonates its clients, a log file was created with a client as its owner when that client's request was the first to write to the log. That client could then read the statements, and with Debug the fetched values, that the driver logged for every other client of the service. This needs Debug or CommLog switched on and a log folder in which clients can create files.\n\nA log file that another user holds an oplock on. The call that opens such a log file waited for as long as that user kept the oplock, so the application hung at its first log line, and with MsdtcLog the MSDTC service stopped resolving transactions through pgxalib. This needs logging switched on and a log folder in which other users can create files.\n\nThis is fixed in psqlODBC 18.00.0010.",
+      "cvss_score": 7.0,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "postgresql",
+          "product": "psqlodbc",
+          "versions": [
+            {
+              "status": "affected",
+              "versionType": "custom",
+              "version": "0",
+              "lessThan": "18.00.0010"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:psqlodbc",
+        "vendor:postgresql"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159037",
+      "description": "An application that binds a result column as SQL_C_DEFAULT sizes its buffer from the type the driver described for the column. In the cases below the driver wrote a wider type into that buffer, or read a wider type from it. The bytes written past the buffer come from the type and the value of the column. The owner of a table, view or function that the application reads chooses them. So does a hostile server. The application can crash, and its memory can be changed. The check that 18.00.0007 added for CVE-2026-136512 did not cover these cases.\n\nA column that became wider after it was bound. The check added in 18.00.0007 compared a column only with the last description of the statement's current result. An application could run its query again, move to the next result with SQLMoreResults, or fetch rows by bookmark with SQLBulkOperations, and not bind the column again. If the table's owner had changed the column's type, the wider value was written past the buffer. SQLGetData with SQL_C_DEFAULT was affected in the same way.\n\nA procedure call with an output parameter. A call such as {? = call f()} stored its result row into the column bindings left on the statement handle from an earlier query, as soon as it was executed. A function that returns a wider type than the bound column wrote past the buffer, and the function's owner chose the bytes.\n\nA constant in the select list, and columns described before execution. On an updatable static or keyset-driven cursor, or with Parse=1, the driver could describe a string constant in the select list, or a table column, with a type other than the one the server returned. After the table's owner added or changed a column in another session, the fetch stored the other column's value into the buffer sized for the described type.\n\nOld lengths for a changed column (since 18.00.0007). After the owner of a table changed the types of two or more of its columns in another session, the driver reported the new type with the old type's lengths for some of them. An application that sized its buffer from that length had the fetched value written past it.\n\nbit(n) columns. The driver described a bit(5) column as SQL_BIT while it fetched it as a string. An application that bound such a column as an array of one-byte values had each row's string written past the array. The owner of a table could cause this by changing a column's type.\n\nSQLSetPos and SQLBulkOperations read past the buffer. SQLSetPos with SQL_UPDATE and SQLBulkOperations with SQL_ADD read a column bound as SQL_C_DEFAULT as a different C type from the one the fetch stores into it. This happened for a money column and for a column whose type the table's owner changed in another session. They sent the bytes after the buffer to the server, where the owner could read them back from the table.\n\nNULL dates in a row array. With the NULL date option (AB=0x8), the driver fetched a NULL date into a column-wise bound array. It found each row's element from BufferLength, not from the element size. A NULL in the second or a later row wrote zeros past the array or over another row. Any user who can store a NULL date in a table the application reads could cause this.\n\nNULL timestamps as SQL_C_DEFAULT. With the same option, a NULL in a timestamp column bound as SQL_C_DEFAULT cleared only the date fields of the structure. The time fields kept the bytes the buffer held before, such as the values of an earlier row. This case does not write past the buffer.\n\nSQLSpecialColumns. With SQL_BEST_ROWID, two result columns that ODBC defines as Smallint were returned as 4-byte integers. An application that bound them as SQL_C_DEFAULT to SQLSMALLINT variables had 2 bytes written past each variable. A hostile server could write more.\n\nThis is fixed in psqlODBC 18.00.0010.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "postgresql",
+          "product": "psqlodbc",
+          "versions": [
+            {
+              "status": "affected",
+              "versionType": "custom",
+              "version": "0",
+              "lessThan": "18.00.0010"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:psqlodbc",
+        "vendor:postgresql"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159038",
+      "description": "An application may use one connection from several threads, each with its own statement handle. In the cases below the driver did not lock the data that the threads share. Two threads could free the same memory, or one could read memory that the other had freed, so the application could crash or have its memory changed. In two cases rows were lost while every call and the commit reported success. These cases need a driver manager that does not serialize the calls on a connection, such as unixODBC without Threading=2.\n\nAnother thread's rollback state. A call that does not send a query, such as SQLGetData on a row already fetched, took the rollback state of the statement another thread was executing. When the call failed, it could roll back the other thread's transaction while that thread's calls and its commit returned success, or send its rollback while the other thread was using the connection.\n\nDiagnostics after a lost connection. After the connection was lost, SQLCancel and other statement functions replaced a statement's diagnostics without the statement's lock, and two threads could free the same message. A server or a network peer that closes the connection could cause this in an application that calls SQLCancel from another thread.\n\nThe cached column list of a table. With Parse=1, the driver replaced its cached column list for a table while statements on other threads read it. A statement on another thread could then write past the memory it had allocated for its columns. The owner of such a table could cause this by adding columns to it.\n\nSettings that the server reports. A statement was scanned for parameter markers while another thread's query could receive a new value of a reported setting, which freed the memory being read. A view or function that changes such a setting could cause this.\n\nClosing cursors at the end of a transaction. A commit or rollback closes the cursors of every statement of the connection, while the thread that owns a statement could be closing the same cursor. Both threads then freed the cursor's name, which could fail the commit and crash the application.\n\nThe connection's error message. A statement's diagnostics copied the connection's error message while another thread freed it. SQLGetDiagRec could return text from another use of that memory, such as the SQL of another thread's statement.\n\nA parameter array interleaved with another thread's statement. With autocommit off, SQLExecute released the connection while its savepoint stayed in use. A statement on another thread could run between two rows of a parameter array. When it failed, its rollback removed the rows inserted so far, although SQLExecute reported every row as inserted and the commit succeeded.\n\nThe table name kept for SELECT @@IDENTITY. Two threads that inserted at the same time could free the same memory twice.\n\nThe XA library for MSDTC (Windows). pgxalib searched its table of resource managers without the lock that guards it, and could read freed memory or crash the MSDTC process. xa_close could also free the entry of a resource manager while a call on another thread was using it.\n\nThis is fixed in psqlODBC 18.00.0010.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "postgresql",
+          "product": "psqlodbc",
+          "versions": [
+            {
+              "status": "affected",
+              "versionType": "custom",
+              "version": "0",
+              "lessThan": "18.00.0010"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:psqlodbc",
+        "vendor:postgresql"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-159039",
+      "description": "The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own. In the cases below it read or wrote outside those caches, freed one of them twice, or used one after it was freed. The application can crash, its memory can be changed, and a fetch can return other memory of the process as column data. Some cases need a hostile server, or someone on the network who poses as the server on a connection without sslmode=verify-full. Others need only a database user who can change the tables that the application reads.\n\nA forged row count for a backward scroll. With UseDeclareFetch=1, the driver accepted a reply in which the cursor had moved more rows than the driver asked for. A hostile server could make SQLFetchScroll return wrong rows or other memory of the process as column data, or crash the application.\n\nA failed move to the end of a result. With UseDeclareFetch=1, when the move that finds the end of a result failed, the driver continued as if it had succeeded. A hostile server could make the driver write past its row cache or free it twice. Without a hostile server, a query that failed at a later row returned the last row read so far as the last row of the result.\n\nGoing back to the first rowset of a keyset-driven cursor. After an update or delete through the cursor was rolled back, a fetch of the first rowset could write before the start of the driver's row cache and free a value it read from there. This needs a table whose rows the driver caches only in part: one with an int4 serial or identity key, with OIDs, or with an inheritance child.\n\nA cursor that a rollback closed after rows were added through it. With UseDeclareFetch=1, the driver could keep using a cursor that a rollback of the whole transaction had closed. A later SQL_ADD wrote past the end of the driver's keyset, and SQL_UPDATE or SQL_DELETE changed a different row from the one the application showed.\n\nA result without data columns. When the result of a keyset-driven cursor had only the key columns that the driver adds, a fetch freed the row cache twice and aborted the application. Another session can cause this by dropping all columns of a table with an inheritance child, and so can a hostile server.\n\nSQLSetPos after a change of the rowset size. When the application changed the rowset size after a fetch, SQLSetPos used the new size. SQL_REFRESH wrote past the application's bound arrays, and SQL_UPDATE and SQL_DELETE changed rows outside the rowset.\n\nSQLBulkOperations on a read-only cursor. SQL_ADD and SQL_UPDATE_BY_BOOKMARK on a cursor that the driver had made read-only, such as one for a query that starts with WITH, could crash the application, or could send the INSERT or UPDATE before they failed.\n\nA failed reload of the rows of a keyset-driven cursor. When the driver failed to read some rows again, the cursor was left with only the rows of the failed reply. Positioned operations then acted on rows other than the ones the application had been shown, and a later fetch could read past the driver's keyset and crash the application. A database user who can insert a row that makes an expression of the query fail could cause this.\n\nThis is fixed in psqlODBC 18.00.0010.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "postgresql",
+          "product": "psqlodbc",
+          "versions": [
+            {
+              "status": "affected",
+              "versionType": "custom",
+              "version": "0",
+              "lessThan": "18.00.0010"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:psqlodbc",
+        "vendor:postgresql"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-120627",
       "description": "The Private Internet Access Extension for Firefox contains an unguarded onAuthRequired authentication handler, leading to leakage of PIA proxy credentials when a user visits any malicious website that issues a Basic auth challenge. This issue was fixed in version 3.2.5, but reintroduced in later versions.",
       "cvss_score": 7.5,
@@ -193555,8 +194058,8 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
-        "reference_count": 6
+        "cpe_count": 15,
+        "reference_count": 7
       }
     },
     {
@@ -193666,8 +194169,8 @@
         "cwe_ids": [
           "CWE-203"
         ],
-        "cpe_count": 0,
-        "reference_count": 3
+        "cpe_count": 12,
+        "reference_count": 4
       }
     },
     {
@@ -200766,8 +201269,8 @@
         "cwe_ids": [
           "CWE-306"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -200810,15 +201313,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": 7.7,
+        "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -200849,7 +201352,18 @@
         "vendor:soldevelo"
       ],
       "active_threat": false,
-      "probability_score": 0.00414
+      "probability_score": 0.00414,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-157031",
@@ -200893,6 +201407,38 @@
         "cpe_count": 0,
         "reference_count": 6
       }
+    },
+    {
+      "cve_id": "CVE-2026-159430",
+      "description": "phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "erikdubbelboer",
+          "product": "phpredisadmin",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "1.29.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:phpredisadmin",
+        "vendor:erikdubbelboer"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15183",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:49:31+00:00",
+  "generated_at": "2026-12-25T03:05:58+00:00",
   "vendor": "d_link",
-  "count": 596,
+  "count": 599,
   "items": [
     {
       "cve_id": "CVE-2022-26670",
@@ -20942,6 +20942,147 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146421",
+      "description": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formPingDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-825m",
+          "versions": [
+            {
+              "version": "IQ_V1.1.4",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "IQ_V1.1.6",
+              "status": "unaffected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-825m",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.013,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146422",
+      "description": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formTracerouteDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-825m",
+          "versions": [
+            {
+              "version": "IQ_V1.1.4",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "IQ_V1.1.6",
+              "status": "unaffected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-825m",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.013,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146423",
+      "description": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image. An attacker who extracts the key from the firmware and can intercept network traffic can impersonate the administration interface and read or change administrator traffic. The two firmware versions contain different keys, but each key is static. The product is no longer supported by the vendor.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "d-link",
+          "product": "dir-825m",
+          "versions": [
+            {
+              "version": "IQ_V1.1.4",
+              "status": "affected",
+              "versionType": "custom"
+            },
+            {
+              "version": "IQ_V1.1.6",
+              "status": "affected",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:dir-825m",
+        "vendor:d-link"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00435,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-321"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-146728",
       "description": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.",
       "cvss_score": 9.4,
@@ -23013,7 +23154,19 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.0179
+      "probability_score": 0.0179,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-306"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-158716",
@@ -23045,7 +23198,18 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.04231
+      "probability_score": 0.04231,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-158774",
@@ -23077,7 +23241,18 @@
         "vendor:d-link"
       ],
       "active_threat": false,
-      "probability_score": 0.00435
+      "probability_score": 0.00435,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-15270",
