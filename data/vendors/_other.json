@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T23:44:34+00:00",
+  "generated_at": "2026-12-28T05:57:42+00:00",
   "vendor": "_other",
-  "count": 3661,
+  "count": 3666,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -175098,7 +175098,7 @@
           "CWE-639"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -186990,6 +186990,815 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-145734",
+      "description": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAProxy Enterprise, HAProxy ALOHA, the HAProxy Kubernetes Ingress Controller, and HAProxy Unified Gateway.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThanOrEqual": "2.8.32",
+              "status": "affected",
+              "version": "2.8.29",
+              "versionType": "semver"
+            },
+            {
+              "lessThanOrEqual": "3.0.31",
+              "status": "affected",
+              "version": "3.0.28",
+              "versionType": "semver"
+            },
+            {
+              "lessThanOrEqual": "3.2.27",
+              "status": "affected",
+              "version": "3.2.24",
+              "versionType": "semver"
+            },
+            {
+              "lessThanOrEqual": "3.3.18",
+              "status": "affected",
+              "version": "3.3.15",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "3.4.9",
+              "status": "affected",
+              "version": "3.4.5",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise",
+          "versions": [
+            {
+              "lessThan": "2.8r1-343.1841",
+              "status": "affected",
+              "version": "2.8r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0r1-362.1679",
+              "status": "affected",
+              "version": "3.0r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2r1-379.1538",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3r1-378.1340",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4r1-382.884",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "15.5.55",
+              "status": "affected",
+              "version": "15.5.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "16.5.49",
+              "status": "affected",
+              "version": "16.5.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "17.5.39",
+              "status": "affected",
+              "version": "17.5.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.18",
+              "status": "affected",
+              "version": "18.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.3",
+              "status": "affected",
+              "version": "18.5.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy community edition kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "v3.2.21",
+              "status": "affected",
+              "version": "v3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "v3.4.2",
+              "status": "affected",
+              "version": "v3.4.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "v3.0.17-ee1",
+              "status": "affected",
+              "version": "v3.0.0-ee1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "v3.2.21-ee1",
+              "status": "affected",
+              "version": "v3.2.0-ee1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "v1.0.13",
+              "status": "affected",
+              "version": "v1.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "v1.1.3",
+              "status": "affected",
+              "version": "v1.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy community edition kubernetes ingress controller",
+        "product:haproxy enterprise kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-145756",
+      "description": "HAProxy before 3.4.8, when a QUIC listener is configured, allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending an HTTP/3 request whose trailers cannot be moved into the channel buffer because of the buffer reserve.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "3.2.27",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3.18",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.8",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.5-dev13",
+              "status": "affected",
+              "version": "3.5-dev0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise edition",
+          "versions": [
+            {
+              "lessThan": "2.6r1-308.2040",
+              "status": "affected",
+              "version": "2.6r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.8r1-343.1716",
+              "status": "affected",
+              "version": "2.8r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0r1-362.1534",
+              "status": "affected",
+              "version": "3.0r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2r1-379.1366",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3r1-378.1138",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4r1-382.645",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "14.5.55",
+              "status": "affected",
+              "version": "14.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "15.5.54",
+              "status": "affected",
+              "version": "15.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "16.5.48",
+              "status": "affected",
+              "version": "16.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "17.5.38",
+              "status": "affected",
+              "version": "17.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.17",
+              "status": "affected",
+              "version": "18.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.2",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "3.2.20",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.1",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "kubernetes ingress controller enterprise",
+          "versions": [
+            {
+              "lessThan": "3.2.20-ee1",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0.16-ee20",
+              "status": "affected",
+              "version": "3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.11.15-ee3",
+              "status": "affected",
+              "version": "1.11",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "1.0.12",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.1.2",
+              "status": "affected",
+              "version": "1.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "product:kubernetes ingress controller enterprise",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-145758",
+      "description": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending an HTTP/2 request whose trailers fill the receive buffer. The stream cannot recover from this state, and an internal consistency check aborts the process, dropping every connection it was handling.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "2.6.36",
+              "status": "affected",
+              "version": "2.6.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.8.32",
+              "status": "affected",
+              "version": "2.8.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0.31",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2.27",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3.18",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.8",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.5-dev13",
+              "status": "affected",
+              "version": "3.5-dev0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise edition",
+          "versions": [
+            {
+              "lessThan": "2.6r1-308.2040",
+              "status": "affected",
+              "version": "2.6r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.8r1-343.1716",
+              "status": "affected",
+              "version": "2.8r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0r1-362.1534",
+              "status": "affected",
+              "version": "3.0r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2r1-379.1366",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3r1-378.1138",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4r1-382.645",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "14.5.55",
+              "status": "affected",
+              "version": "14.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "15.5.54",
+              "status": "affected",
+              "version": "15.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "16.5.48",
+              "status": "affected",
+              "version": "16.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "17.5.38",
+              "status": "affected",
+              "version": "17.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.17",
+              "status": "affected",
+              "version": "18.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.2",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "3.2.20",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.1",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy technologies",
+          "product": "kubernetes ingress controller enterprise",
+          "versions": [
+            {
+              "lessThan": "3.2.20-ee1",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0.16-ee20",
+              "status": "affected",
+              "version": "3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.11.15-ee3",
+              "status": "affected",
+              "version": "1.11",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "1.0.12",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.1.2",
+              "status": "affected",
+              "version": "1.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "product:kubernetes ingress controller enterprise",
+        "vendor:haproxy",
+        "vendor:haproxy technologies"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-145759",
+      "description": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending crafted HTTP/2 CONTINUATION frames. While handling them, HAProxy calls b_move() but an overly strict BUG_ON() check on the shift distance treats the move as impossible and aborts the process, dropping every connection it was handling.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "haproxy",
+          "product": "haproxy",
+          "versions": [
+            {
+              "lessThan": "2.6.36",
+              "status": "affected",
+              "version": "2.6.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.8.32",
+              "status": "affected",
+              "version": "2.8.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0.31",
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2.27",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3.18",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.8",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.5-dev13",
+              "status": "affected",
+              "version": "3.5-dev0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy enterprise edition",
+          "versions": [
+            {
+              "lessThan": "2.6r1-308.2040",
+              "status": "affected",
+              "version": "2.6r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.8r1-343.1716",
+              "status": "affected",
+              "version": "2.8r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0r1-362.1534",
+              "status": "affected",
+              "version": "3.0r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.2r1-379.1366",
+              "status": "affected",
+              "version": "3.2r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.3r1-378.1138",
+              "status": "affected",
+              "version": "3.3r1",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4r1-382.645",
+              "status": "affected",
+              "version": "3.4r1",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy aloha",
+          "versions": [
+            {
+              "lessThan": "14.5.55",
+              "status": "affected",
+              "version": "14.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "15.5.54",
+              "status": "affected",
+              "version": "15.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "16.5.48",
+              "status": "affected",
+              "version": "16.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "17.5.38",
+              "status": "affected",
+              "version": "17.5",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.0.17",
+              "status": "affected",
+              "version": "18.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "18.5.2",
+              "status": "affected",
+              "version": "18.5",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy kubernetes ingress controller",
+          "versions": [
+            {
+              "lessThan": "3.2.20",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.4.1",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "kubernetes ingress controller enterprise",
+          "versions": [
+            {
+              "lessThan": "3.2.20-ee1",
+              "status": "affected",
+              "version": "3.2.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.0.16-ee20",
+              "status": "affected",
+              "version": "3.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.11.15-ee3",
+              "status": "affected",
+              "version": "1.11",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "haproxy",
+          "product": "haproxy unified gateway for kubernetes",
+          "versions": [
+            {
+              "lessThan": "1.0.12",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "1.1.2",
+              "status": "affected",
+              "version": "1.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:haproxy kubernetes ingress controller",
+        "product:haproxy unified gateway for kubernetes",
+        "product:kubernetes ingress controller enterprise",
+        "vendor:haproxy"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-155439",
@@ -201761,7 +202570,18 @@
         "vendor:mysql-net"
       ],
       "active_threat": false,
-      "probability_score": 0.00471
+      "probability_score": 0.00471,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-160329",
@@ -201793,7 +202613,18 @@
         "vendor:djangocrm"
       ],
       "active_threat": false,
-      "probability_score": 0.00539
+      "probability_score": 0.00539,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1336"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-71238",
@@ -201876,6 +202707,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-160572",
+      "description": "Flask-CORS through 6.0.5 contains an incorrect regular expression vulnerability in try_match_pattern() that allows attackers to bypass origin restrictions because re.Pattern.match() anchors only the start of the Origin header. Attackers can host pages on domains beginning with an allowed origin pattern to get reflected in Access-Control-Allow-Origin and read credentialed cross-origin responses when supports_credentials is enabled.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "corydolphin",
+          "product": "flask-cors",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "6.0.5",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:flask-cors",
+        "vendor:corydolphin"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-16610",
