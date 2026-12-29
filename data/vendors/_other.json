@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:16:39+00:00",
+  "generated_at": "2026-12-29T01:01:02+00:00",
   "vendor": "_other",
-  "count": 3666,
+  "count": 3673,
   "items": [
     {
       "cve_id": "CVE-2022-0070",
@@ -107740,6 +107740,66 @@
       }
     },
     {
+      "cve_id": "CVE-2026-161185",
+      "description": "Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealthCheck endpoint at POST /api/site_navigation/test_health_check/:id does not enforce the secure-session check used by other privileged health-check routes. An authenticated interactive session that has not completed the required step-up check can initiate a server-side health-check request. The proxy also fails to enforce the original caller's authorization before forwarding the request. Authorized private-network health checks and response-content matching are intended functionality. This issue is fixed in version 2.9.0.",
+      "cvss_score": 7.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "0xjacky",
+          "product": "nginx-ui",
+          "versions": [
+            {
+              "version": "< 2.9.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx-ui",
+        "vendor:0xjacky"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-161188",
+      "description": "Nginx UI is a web user interface for the Nginx web server. From 2.5.3 until 3.0.0, the authenticated /api/debug router exposes an in-memory store of audited requests and responses to callers including read-only api:read service tokens, while the audit sanitizer redacts only login and second-factor bodies. Credentials submitted through other administrative routes can remain in that trace store, allowing a token holder to obtain secrets submitted while the token was valid that may enable account or provider compromise. The same incomplete sanitization can separately retain sensitive values in the configured audit log sink, but the advisory does not establish that the read-only token can access that sink. This issue is fixed in version 3.0.0.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "0xjacky",
+          "product": "nginx-ui",
+          "versions": [
+            {
+              "version": ">= 2.5.3, < 3.0.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:nginx-ui",
+        "vendor:0xjacky"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-27944",
       "description": "Nginx UI is a web user interface for the Nginx web server. Prior to version 2.3.3, the /api/backup endpoint is accessible without authentication and discloses the encryption keys required to decrypt the backup in the X-Backup-Security response header. This allows an unauthenticated attacker to download a full system backup containing sensitive data (user credentials, session tokens, SSL private keys, Nginx configurations) and decrypt it immediately. This issue has been patched in version 2.3.3.",
       "cvss_score": 9.8,
@@ -170233,6 +170293,44 @@
       }
     },
     {
+      "cve_id": "CVE-2026-160880",
+      "description": "MCP TypeScript SDK 1.10.0 before 1.30.1 and 2.0.0 before 2.1.0 contains a resource allocation without limits vulnerability in the Streamable HTTP server transport's handlePostRequest(). Unauthenticated remote attackers can send oversized POST bodies or very long JSON-RPC batch arrays to exhaust server memory and deny service to other clients.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "modelcontextprotocol",
+          "product": "typescript-sdk",
+          "versions": [
+            {
+              "version": "1.10.0",
+              "lessThan": "1.30.1",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "2.0.0",
+              "lessThan": "2.1.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:typescript-sdk",
+        "vendor:modelcontextprotocol"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-25536",
       "description": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. From version 1.10.0 to 1.25.3, cross-client response data leak when a single McpServer/Server and transport instance is reused across multiple client connections, most commonly in stateless StreamableHTTPServerTransport deployments. This issue has been patched in version 1.26.0.",
       "cvss_score": 7.1,
@@ -194387,6 +194485,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-161184",
+      "description": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok and use of the wrong principal for cache initialization.",
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "openbsd",
+          "product": "openssh",
+          "versions": [
+            {
+              "lessThan": "10.7",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:openssh",
+        "vendor:openbsd"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-35385",
       "description": "In OpenSSH before 10.3, a file downloaded by scp may be installed setuid or setgid, an outcome contrary to some users' expectations, if the download is performed as root with -O (legacy scp protocol) and without -p (preserve mode).",
       "cvss_score": 7.5,
@@ -194970,6 +195100,117 @@
         ],
         "cpe_count": 15,
         "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-139968",
+      "description": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type advanced",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium advanced edition",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02231,
+      "kev": {
+        "cveID": "CVE-2026-139968",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -201753,6 +201994,58 @@
       }
     },
     {
+      "cve_id": "CVE-2026-155261",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "rocket software",
+          "product": "rocket terminal emulator web edition (rte web)",
+          "versions": [
+            {
+              "version": "10.0.0",
+              "status": "affected",
+              "lessThan": "*",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00584,
+      "kev": {
+        "cveID": "CVE-2026-155261",
+        "vendorProject": "Rocket Software",
+        "product": "Rocket Terminal Emulator",
+        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306",
+          "CWE-441"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-155820",
       "description": "StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of the guru/profile/update teacher profile endpoint, which does not validate the extension or content of uploaded files and stores them in a web-accessible location where the web server executes them. Authenticated attackers with a teacher account can upload a PHP file as their profile photo and request its stored path to execute arbitrary code on the server.",
       "cvss_score": 8.7,
@@ -202317,6 +202610,38 @@
         "cpe_count": 0,
         "reference_count": 6
       }
+    },
+    {
+      "cve_id": "CVE-2026-157204",
+      "description": "Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX allows Accessing/Intercepting/Modifying HTTP Cookies.\n\nThis issue affects OfficeHARD VEX: from 3.0.06-18 through 3.0.06-36.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "jiransecurity",
+          "product": "officehard vex",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.06-18",
+              "lessThanOrEqual": "3.0.06-36",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:officehard vex",
+        "vendor:jiransecurity"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00205
     },
     {
       "cve_id": "CVE-2026-159430",

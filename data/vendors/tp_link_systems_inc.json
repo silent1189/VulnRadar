@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:16:39+00:00",
+  "generated_at": "2026-12-29T01:01:02+00:00",
   "vendor": "tp_link_systems_inc",
-  "count": 146,
+  "count": 148,
   "items": [
     {
       "cve_id": "CVE-2025-10991",
@@ -8608,6 +8608,70 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-158185",
+      "description": "A path traversal vulnerability exists in the ISP profile upgrade function of Deco X50-5G v1.0. An authenticated attacker with access to the management interface on the adjacent network may upload a crafted ZIP archive through the ISP profile upgrade function due to insufficient input validation.\u00a0\n\n\n\nSuccessful exploitation may allow an authenticated attacker to overwrite privileged system files or executables and achieve arbitrary code execution as root, potentially resulting in full device compromise.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "deco x50-5g v1",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "V1.0",
+              "lessThan": "1.4.1 Build 20261204",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:deco x50-5g v1",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158422",
+      "description": "A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100 V1.6. An authenticated administrator can exploit this vulnerability by injecting shell syntax into a firewall rule's protocol field and subsequently modifying or deleting the rule.\u00a0Successful exploitation may allow arbitrary OS command execution with root privileges.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "deco w8100 v1.6",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.8.5 Build 26101513",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:deco w8100 v1.6",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15314",
