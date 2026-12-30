@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T22:45:18+00:00",
+  "generated_at": "2026-12-30T03:30:15+00:00",
   "vendor": "tp_link_systems_inc",
-  "count": 148,
+  "count": 152,
   "items": [
     {
       "cve_id": "CVE-2025-10991",
@@ -8024,6 +8024,342 @@
         "cpe_count": 0,
         "reference_count": 8
       }
+    },
+    {
+      "cve_id": "CVE-2026-126502",
+      "description": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation.\u00a0Successful exploitation may allow an attacker with access to the affected service to execute arbitrary code on the Controller.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada software controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "6.3.0.111",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada software controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "6.4.0.53",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.8.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.7.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.37.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:omada hardware controller",
+        "product:omada software controller",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-126504",
+      "description": "The Omada Controller contains a missing authentication vulnerability in its internal cluster gRPC service. The affected service allows inter-node coordination functions to be invoked without verifying the caller's identity or authorization.\u00a0Successful exploitation may allow an unauthenticated attacker with network access to the service to execute unauthorized cluster-coordination operations.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada software controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "6.3.0.111",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.7.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.6.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.36.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.14.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:omada hardware controller",
+        "product:omada software controller",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-126505",
+      "description": "The Omada Controller contains a sensitive information exposure vulnerability that causes session-identifying data to be logged in plaintext at the default logging level.\u00a0Successful exploitation may allow an attacker with access to the application logs to obtain sensitive session information, potentially leading to unauthorized disclosure of session data.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada software controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "6.3.0.111",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.7.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.6.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.36.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.14.25 Build 20261013",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:omada hardware controller",
+        "product:omada software controller",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-126506",
+      "description": "The Omada Controller contains a cryptographic vulnerability in its internal cluster communication channel due to missing ciphertext integrity verification and reuse of initialization vector (IV) material.\u00a0Successful exploitation may allow an attacker to manipulate encrypted communications or potentially disclose sensitive information.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada software controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "6.4.0.53",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.8.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2.7.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.37.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "tp-link systems inc.",
+          "product": "omada hardware controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.12 Build 20261212",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:omada hardware controller",
+        "product:omada software controller",
+        "vendor:tp-link systems inc."
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-126538",
