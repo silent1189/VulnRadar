@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:32:07+00:00",
+  "generated_at": "2026-12-31T01:04:53+00:00",
   "vendor": "_other",
   "count": 3694,
   "items": [
@@ -20735,7 +20735,8 @@
             {
               "status": "affected",
               "version": "2.16.0",
-              "versionType": "custom"
+              "versionType": "semver",
+              "lessThanOrEqual": "2.16.1"
             }
           ]
         }
@@ -32229,47 +32230,6 @@
       }
     },
     {
-      "cve_id": "CVE-2025-0041",
-      "description": "Uncontrolled search paths in the Vitis\u2122 Embedded Single File Download (SFD) for local Windows installation could allow a low-privileged user to create arbitrary code execution.",
-      "cvss_score": 7.3,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L",
-      "affected": [
-        {
-          "vendor": "amd",
-          "product": "vitis\u2122 embedded single file download (sfd) for windows",
-          "versions": [
-            {
-              "version": "2026.1",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:vitis\u2122 embedded single file download (sfd) for windows",
-        "vendor:amd"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00138,
-      "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-427"
-        ],
-        "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
       "cve_id": "CVE-2025-0046",
       "description": "Incorrect directory permissions could allow a local user to escalate their privileges, potentially resulting in arbitrary code execution.",
       "cvss_score": 7.0,
@@ -32305,88 +32265,6 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-732"
-        ],
-        "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2025-48505",
-      "description": "Weak permissions in the Vitis\u2122 Unified installation path on local Windows machines could allow a low-privileged user to achieve privileged escalation, potentially resulting in arbitrary code execution.",
-      "cvss_score": 7.3,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:L/VI:L/VA:L/SC:L/SI:L/SA:N",
-      "affected": [
-        {
-          "vendor": "amd",
-          "product": "vitis\u2122 unified installer for fpgas & adaptive socs in windows",
-          "versions": [
-            {
-              "version": "2026.1",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:vitis\u2122 unified installer for fpgas & adaptive socs in windows",
-        "vendor:amd"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00113,
-      "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-276"
-        ],
-        "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2025-48506",
-      "description": "Uncontrolled search paths in Vitis\u2122 Unified installation path on local Windows machines could allow DLL injection into these install paths, potentially resulting in arbitrary code execution.",
-      "cvss_score": 7.3,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L",
-      "affected": [
-        {
-          "vendor": "amd",
-          "product": "vitis\u2122 unified installer for fpgas & adaptive socs in windows",
-          "versions": [
-            {
-              "version": "2026.1",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:vitis\u2122 unified installer for fpgas & adaptive socs in windows",
-        "vendor:amd"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00148,
-      "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-427"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -32469,48 +32347,6 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-427"
-        ],
-        "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2025-61970",
-      "description": "Weak permissions in the Vitis\u2122 Unified installation path on local Windows machines could allow a low-privileged user to create arbitrary code, potentially resulting in binary hijacking.",
-      "cvss_score": 7.3,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:L/VI:L/VA:L/SC:L/SI:L/SA:N",
-      "affected": [
-        {
-          "vendor": "amd",
-          "product": "vitis\u2122 embedded single file download (sfd) for windows",
-          "versions": [
-            {
-              "version": "2026.1",
-              "status": "unaffected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:vitis\u2122 embedded single file download (sfd) for windows",
-        "vendor:amd"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00103,
-      "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-276",
-          "CWE-732"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -32642,7 +32478,7 @@
     {
       "cve_id": "CVE-2026-43606",
       "description": "Observable Timing Discrepancy in the AMD Vitis Libraries ECDSA secp256k1 component could allow attackers with local access to potentially perform timing analysis or electromagnetic emanation attacks, resulting in high confidentiality and integrity impact due to the exposure of private cryptographic keys.",
-      "cvss_score": 7.7,
+      "cvss_score": 8.5,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
       "affected": [
@@ -38453,7 +38289,7 @@
     },
     {
       "cve_id": "CVE-2026-160795",
-      "description": "SOPE through 5.12.14, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
+      "description": "SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.",
       "cvss_score": 8.7,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
@@ -38466,7 +38302,7 @@
               "version": "0",
               "status": "affected",
               "versionType": "semver",
-              "lessThanOrEqual": "5.12.14"
+              "lessThan": "5.12.15"
             }
           ]
         },
@@ -38478,7 +38314,7 @@
               "version": "0",
               "status": "affected",
               "versionType": "semver",
-              "lessThanOrEqual": "5.12.14"
+              "lessThan": "5.12.15"
             }
           ]
         },
@@ -120315,6 +120151,50 @@
       }
     },
     {
+      "cve_id": "CVE-2026-162562",
+      "description": "PHPOffice PhpSpreadsheet through 2.4.10, 3.0.0 before 3.10.10, and 4.0.0 before 5.12.0 contains a denial of service vulnerability in Reader\\Html because colspan and rowspan attribute values are used as loop bounds without any limit. Attackers can supply a small HTML table with an enormous colspan value, triggering billions of stringIncrement calls that exhaust CPU.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "phpoffice",
+          "product": "phpspreadsheet",
+          "versions": [
+            {
+              "version": "0",
+              "lessThanOrEqual": "2.4.10",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "3.0.0",
+              "lessThan": "3.10.10",
+              "status": "affected",
+              "versionType": "semver"
+            },
+            {
+              "version": "4.0.0",
+              "lessThan": "5.12.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:phpspreadsheet",
+        "vendor:phpoffice"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-34084",
       "description": "PhpSpreadsheet is a library for reading and writing spreadsheet files. In versions 1.30.2 and earlier, 2.0.0 through 2.1.14, 2.2.0 through 2.4.3, 3.3.0 through 3.10.3, and 4.0.0 through 5.5.0, when the filename argument to IOFactory::load() is user-controlled, an attacker can supply a PHP stream wrapper path (such as phar://, ftp://, or ssh2.sftp://) that passes the is_file() check in File::assertFile(). The phar:// wrapper triggers deserialization of the PHAR metadata, which can lead to remote code execution if a suitable gadget chain is available in the application. The ftp:// and ssh2.sftp:// wrappers can be used for server-side request forgery. This issue has been fixed in versions 1.30.3, 2.1.15, 2.4.4, 3.10.4, and 5.6.0.",
       "cvss_score": 9.2,
@@ -176484,6 +176364,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-162434",
+      "description": "Budibase before 4.4.0 contains a missing authorization vulnerability in the public API table write endpoints that allows BASIC app users to modify tables by using an API key. Attackers holding a key minted while a builder elsewhere can create, rewrite, or delete tables and rows, including issuing DROP TABLE against external SQL datasources.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "budibase",
+          "product": "server",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "4.4.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:server",
+        "vendor:budibase"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-72849",
       "description": "Budibase before 3.40.0 contains a cross-site request forgery vulnerability in the chat-link handoff endpoint that allows attackers to bind an external chat identity to a victim's account. Attackers can craft a phishing page that auto-submits a POST request with a leaked confirmation token to bind their chat identity to a victim user's account, enabling impersonation within agent operations and inheritance of victim permissions.",
       "cvss_score": 8.7,
@@ -193482,6 +193394,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-156608",
+      "description": "Improper verification of a communication endpoint in the web experience auto-discovery feature in the Amazon Q Business browser extension for Chrome and Firefox before 1.0.2003.0 might allow a remote unauthenticated actor to obtain the credentials issued for a user's Amazon Q Business session and access the data that user is entitled to via a crafted web page that the extension presents as a trusted web experience.\n\n\n\nTo remediate this issue, users should upgrade to version 1.0.2003.0 or later. Users who signed in through a suggested web experience on an affected version should also reset the web experience URL stored in the extension, because upgrading does not clear a previously stored URL.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "amazon",
+          "product": "amazon q business browser extension for chrome and firefox",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.0.2003.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:amazon q business browser extension for chrome and firefox",
+        "vendor:amazon"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-85656",
       "description": "An OS command injection issue in the log4j-cve-2021-44228-hotpatch package in Amazon Linux before 1.3-9 might allow a local user to execute arbitrary commands with root privileges via a Java process whose executable path contains embedded newline characters.",
       "cvss_score": 8.5,
@@ -204099,6 +204043,79 @@
       "probability_score": 0.00799
     },
     {
+      "cve_id": "CVE-2026-162583",
+      "description": "Feathers @feathersjs/mongodb before 5.1.0 contains an information disclosure vulnerability that allows authenticated users to read hidden fields by passing projection expressions in $select. Attackers can supply values like '$password' or '$$ROOT' under new keys to expose fields hidden by resolveExternal or protect, or the raw document.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "feathersjs",
+          "product": "@feathersjs/mongodb",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "5.1.0",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:@feathersjs/mongodb",
+        "vendor:feathersjs"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-29793",
+      "description": "Feathersjs is a framework for creating web APIs and real-time applications with TypeScript or JavaScript.  From 5.0.0 to before 5.0.42, Socket.IO clients can send arbitrary JavaScript objects as the id argument to any service method (get, patch, update, remove). The transport layer performs no type checking on this argument. When the service uses the MongoDB adapter, these objects pass through getObjectId() and land directly in the MongoDB query as operators. Sending {$ne: null} as the id matches every document in the collection. This vulnerability is fixed in 5.0.42.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "@feathersjs",
+          "product": "mongodb",
+          "versions": [
+            {
+              "version": ">= 5.0.0, < 5.0.42",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:mongodb",
+        "vendor:@feathersjs"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00505,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-16610",
       "description": "The Admin and Site Enhancements (ASE) Pro plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 8.9.0 via the recursive_html function. This is due to the frontend save handler enforces only a publicly emitted nonce with no authentication check, CAPTCHA validation is bypassable by omitting an attacker-supplied key, and repeater row keys from cfgroup[input] are stored verbatim and later spliced into an eval() call in recursive_html without any sanitization or identifier validation. This makes it possible for unauthenticated attackers to execute code on the server. This requires the [post_cf_form] shortcode to be present on at least one publicly accessible page, as the nonce and session ID needed to reach the vulnerable save handler are emitted to unauthenticated visitors by that shortcode.",
       "cvss_score": 9.8,
@@ -207588,47 +207605,6 @@
           "CWE-79"
         ],
         "cpe_count": 0,
-        "reference_count": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2026-29793",
-      "description": "Feathersjs is a framework for creating web APIs and real-time applications with TypeScript or JavaScript.  From 5.0.0 to before 5.0.42, Socket.IO clients can send arbitrary JavaScript objects as the id argument to any service method (get, patch, update, remove). The transport layer performs no type checking on this argument. When the service uses the MongoDB adapter, these objects pass through getObjectId() and land directly in the MongoDB query as operators. Sending {$ne: null} as the id matches every document in the collection. This vulnerability is fixed in 5.0.42.",
-      "cvss_score": 9.3,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-      "affected": [
-        {
-          "vendor": "@feathersjs",
-          "product": "mongodb",
-          "versions": [
-            {
-              "version": ">= 5.0.0, < 5.0.42",
-              "status": "affected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:mongodb",
-        "vendor:@feathersjs"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00505,
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-943"
-        ],
-        "cpe_count": 1,
         "reference_count": 1
       }
     },

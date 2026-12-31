@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T23:32:07+00:00",
+  "generated_at": "2026-12-31T01:04:53+00:00",
   "vendor": "progress",
-  "count": 58,
+  "count": 59,
   "items": [
     {
       "cve_id": "CVE-2024-1403",
@@ -3089,6 +3089,50 @@
         "cpe_count": 2,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-160458",
+      "description": "oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the secret generated for each server. The public server installer code does not override that default. A remote, unauthenticated attacker who knows a user's username and email address and can reach the server's /id/ pages can produce a valid reset link without access to the user's mailbox, and use it to set that user's password. The built-in superuser account appears to be exposed in the same way, which would give the attacker control of the whole server; this was found by reading the source and has not been tested. The email-change links added in 12.9.0 are also signed with the default key that leads to this vulnerability. NOTE: products announced elsewhere as EOL are reportedly also affected.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "progress",
+          "product": "chef infra server",
+          "versions": [
+            {
+              "lessThanOrEqual": "15.10.137",
+              "status": "affected",
+              "version": "12.1.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "cinc",
+          "product": "cinc server",
+          "versions": [
+            {
+              "lessThan": "15.10.136",
+              "status": "affected",
+              "version": "14.14.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:chef infra server",
+        "vendor:progress"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00991
     },
     {
       "cve_id": "CVE-2026-16137",
