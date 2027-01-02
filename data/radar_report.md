@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2027-01-02T02:02:55+00:00`
+Generated: `2027-01-02T09:06:28+00:00`
 
 ## Executive Summary
 
@@ -253,6 +253,13 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Jan 02 | [CVE-2026-149358](https://www.cve.org/CVERecord?id=CVE-2026-149358) | 🔴 In CISA KEV |
+| Jan 02 | [CVE-2026-163755](https://www.cve.org/CVERecord?id=CVE-2026-163755) | 🆕 New |
+| Jan 02 | [CVE-2026-163900](https://www.cve.org/CVERecord?id=CVE-2026-163900) | 🆕 New |
+| Jan 02 | [CVE-2026-43923](https://www.cve.org/CVERecord?id=CVE-2026-43923) | 🆕 New |
+| Jan 02 | [CVE-2026-163799](https://www.cve.org/CVERecord?id=CVE-2026-163799) | 🆕 New |
+| Jan 02 | [CVE-2026-163801](https://www.cve.org/CVERecord?id=CVE-2026-163801) | 🆕 New |
+| Jan 02 | [CVE-2026-163802](https://www.cve.org/CVERecord?id=CVE-2026-163802) | 🆕 New |
 | Jan 01 | [CVE-2026-163486](https://www.cve.org/CVERecord?id=CVE-2026-163486) | 🆕 New |
 | Jan 01 | [CVE-2026-163510](https://www.cve.org/CVERecord?id=CVE-2026-163510) | 🆕 New |
 | Jan 01 | [CVE-2026-163632](https://www.cve.org/CVERecord?id=CVE-2026-163632) | 🆕 New |
@@ -296,11 +303,4 @@ Top critical items:
 | Dec 31 | [CVE-2026-157813](https://www.cve.org/CVERecord?id=CVE-2026-157813) | 🆕 New |
 | Dec 31 | [CVE-2026-157818](https://www.cve.org/CVERecord?id=CVE-2026-157818) | 🆕 New |
 | Dec 31 | [CVE-2026-157821](https://www.cve.org/CVERecord?id=CVE-2026-157821) | 🆕 New |
-| Dec 31 | [CVE-2026-157834](https://www.cve.org/CVERecord?id=CVE-2026-157834) | 🆕 New |
-| Dec 31 | [CVE-2026-157835](https://www.cve.org/CVERecord?id=CVE-2026-157835) | 🆕 New |
-| Dec 31 | [CVE-2026-157836](https://www.cve.org/CVERecord?id=CVE-2026-157836) | 🆕 New |
-| Dec 31 | [CVE-2026-157839](https://www.cve.org/CVERecord?id=CVE-2026-157839) | 🆕 New |
-| Dec 31 | [CVE-2026-157840](https://www.cve.org/CVERecord?id=CVE-2026-157840) | 🆕 New |
-| Dec 31 | [CVE-2026-157841](https://www.cve.org/CVERecord?id=CVE-2026-157841) | 🆕 New |
-| Dec 31 | [CVE-2026-161597](https://www.cve.org/CVERecord?id=CVE-2026-161597) | 🆕 New |
-| ... | | _and 283 more_ |
+| ... | | _and 284 more_ |
